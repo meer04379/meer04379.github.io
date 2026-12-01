@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T06:39:32.218Z",
+  "updated_at": "2026-12-01T14:43:17.764Z",
   "total_count": 33,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-11-30T06:39:32.217Z",
+      "published_at": "2026-12-01T14:43:17.764Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-11-30T06:39:32.217Z",
+      "published_at": "2026-12-01T14:43:17.764Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-11-30T06:39:32.217Z",
+      "published_at": "2026-12-01T14:43:17.764Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -61,6 +61,27 @@
       "description": "Recruitment of Junior Engineers in Civil, Electrical, Mechanical and IT cadres.",
       "verified": true,
       "source": "Railway Recruitment"
+    },
+    {
+      "id": "remotive-2091165",
+      "title": "Full-Stack Developer",
+      "company": "Fluence International, Inc.",
+      "company_logo": "https://remotive.com/job/2091165/logo",
+      "category": "tech",
+      "location": "Worldwide",
+      "type": "Remote",
+      "salary": "$3.5k–$5k/month",
+      "published_at": "2026-11-29T18:56:57",
+      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "tags": [
+        "admin",
+        "api",
+        "AWS",
+        "backend"
+      ],
+      "description": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organiza...",
+      "verified": true,
+      "source": "Remotive Verified"
     },
     {
       "id": "remotive-2091212",
@@ -352,297 +373,273 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-1749306",
-      "title": "Freelance Copywriter",
-      "company": "Coalition Technologies ",
-      "company_logo": "https://remotive.com/job/1749306/logo",
+      "id": "arbeit-payload-flight-software-engineer-72157",
+      "title": "Payload Flight Software Engineer",
+      "company": "Constellrgmbh",
+      "company_logo": "",
       "category": "tech",
-      "location": "Worldwide",
-      "type": "Remote",
-      "salary": "$20k -$35k",
-      "published_at": "2026-11-02T20:01:00",
-      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+      "location": "Europe/Global",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-01T12:55:18.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/constellrgmbh/payload-flight-software-engineer-72157",
       "tags": [
-        "accounting",
-        "excel",
-        "research",
-        "data analysis"
+        "Imaging Operations"
       ],
-      "description": "CT Marketing Agency is seeking skilled Freelance Copywriters to write high-quality, SEO-driven content for eCommerce and lead generation websites. This is a fre...",
+      "description": "&lt;h2 class=&quot;sc-1npqnwg-4 sc-1npqnwg-5 sc-1uwf3m5-0 ghXWGq custom-css-style-job-description&quot;&gt;Job description&lt;/h2&gt;\n&lt;p&gt;&lt;strong&gt;Tea...",
       "verified": true,
-      "source": "Remotive Verified"
+      "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-forward-deployed-engineering-manager-munich-76199",
-      "title": "Forward Deployed Engineering Manager",
-      "company": "Auterion",
+      "id": "arbeit-working-student-packaging-engineering-all-genders-barleben-saxony-anhalt-183333",
+      "title": "Working Student Packaging Engineering (all genders)",
+      "company": "hellofresh",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Barleben, Saxony-Anhalt",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-01T12:55:18.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/working-student-packaging-engineering-all-genders-barleben-saxony-anhalt-183333",
+      "tags": [
+        "Supply Chain Management & Operations"
+      ],
+      "description": "&lt;h2&gt;&lt;strong&gt;About the role: What&#39;s in the Box&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Do you enjoy getting hands-on, have an interest in technology, ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-staff-engineer-behavioral-data-experimentation-platform-intelligent-platforms-all-genders-berlin-berlin-75647",
+      "title": "Staff Engineer, Behavioral Data & Experimentation Platform, Intelligent Platforms (all genders)",
+      "company": "hellofresh",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin, Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-01T12:55:18.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/staff-engineer-behavioral-data-experimentation-platform-intelligent-platforms-all-genders-berlin-berlin-75647",
+      "tags": [
+        "Tech"
+      ],
+      "description": "&lt;h2&gt;&lt;strong&gt;About the role: What&#39;s in the Box&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Behavioral Data &amp;amp; Experimentation Platform is a cross-f...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-crm-manager-transformation-all-genders-berlin-berlin-244790",
+      "title": "Senior CRM Manager - Transformation (all genders)",
+      "company": "hellofresh",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin, Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-01T12:55:18.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-crm-manager-transformation-all-genders-berlin-berlin-244790",
+      "tags": [
+        "Tech"
+      ],
+      "description": "&lt;h2&gt;&lt;strong&gt;The role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;We are looking for a &lt;em&gt;Senior CRM Manager - Transformation &lt;/em&gt;to make CRM Se...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-solutions-architect-munich-98730",
+      "title": "Solutions Architect",
+      "company": "databricks",
       "company_logo": "",
       "category": "tech",
       "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-11-30T03:55:29.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineering-manager-munich-76199",
+      "published_at": "2026-12-01T12:55:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/databricks/solutions-architect-munich-98730",
       "tags": [
-        "Engineering"
+        "Field Engineering - Other"
       ],
-      "description": "&lt;p&gt;As the Forward Deployed Engineering Manager, you will lead the team that puts Auterion&#39;s robotic systems to work with customers in the field. We bu...",
+      "description": "&lt;p data-renderer-start-pos=&quot;4616&quot;&gt;FEQ427R153&lt;/p&gt;\n&lt;p data-renderer-start-pos=&quot;4616&quot;&gt;At Databricks, our core principles are ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-founding-account-executive-dach-germany-171298",
-      "title": "Founding Account Executive (DACH)",
-      "company": "Condukt",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-30T03:44:01.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-171298",
-      "tags": [
-        "GTM"
-      ],
-      "description": "About UsCondukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity....",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-141144",
-      "title": "Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)",
-      "company": "Lamm HR GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Landkreis Bergstraße, Hessen, Deutschland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-30T03:31:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-141144",
-      "tags": [
-        "Quality"
-      ],
-      "description": "💡 Du denkst in Prozessen, hast ein Auge fürs Detail und liebst es, wenn alles nach Plan läuft? Dann bist du hier genau richtig! Unser Kunde, ein pharmazeutisch...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-international-marketing-manager-southern-europe-munchen-409491",
-      "title": "(Senior) International Marketing Manager (m/f/d) -Southern Europe",
-      "company": "Wellster Healthtech Group",
+      "id": "arbeit-founding-account-executive-dach-munich-380982",
+      "title": "Founding Account Executive, DACH",
+      "company": "Telnyx",
       "company_logo": "",
       "category": "marketing",
-      "location": "München, Bayern, Germany",
+      "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-11-30T03:31:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/wellster-healthtech-group/senior-international-marketing-manager-southern-europe-munchen-409491",
+      "published_at": "2026-12-01T12:55:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/telnyx/founding-account-executive-dach-munich-380982",
       "tags": [
-        "Marketing"
+        "Sales"
       ],
-      "description": "GoLighter is scaling fast across Southern Europe — and we’re looking for a dedicated, hands-on operator to drive our regional growth. In this role, you will be ...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Telnyx&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;&lt;span style=&quot;font-weight: 400...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-security-engineer-berlin-38643",
-      "title": "Security Engineer",
-      "company": "Prior Labs",
+      "id": "arbeit-working-student-electrical-engineering-all-genders-436985",
+      "title": "Working Student - Electrical Engineering (All Genders)",
+      "company": "Skdse",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Europe/Global",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-01T12:55:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/working-student-electrical-engineering-all-genders-436985",
+      "tags": [
+        "Electronic Warfare"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-ux-ui-designer-all-genders-berlin-226411",
+      "title": "UX/UI Designer (All Genders)",
+      "company": "Skdse",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-11-30T00:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/prior-labs/security-engineer-berlin-38643",
+      "published_at": "2026-12-01T12:55:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/ux-ui-designer-all-genders-berlin-226411",
       "tags": [
-        "Engineering & Science"
+        "Minerva Frontline"
       ],
-      "description": "Who we areFoundation models transformed text and images. Structured data - the largest and most consequential data format in the world - stayed untouched, until...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-gtm-talent-partner-berlin-146466",
-      "title": "Senior GTM Talent Partner - Berlin",
-      "company": "The Rec Hub",
+      "id": "arbeit-technical-product-manager-gnss-denied-navigation-all-genders-berlin-munich-bavaria-52518",
+      "title": "Technical Product Manager - GNSS-Denied Navigation  (All Genders)",
+      "company": "Skdse",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin - Hybrid",
+      "location": "Berlin; Munich, Bavaria",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-11-30T00:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-rec-hub/senior-gtm-talent-partner-berlin-146466",
+      "published_at": "2026-12-01T12:55:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/technical-product-manager-gnss-denied-navigation-all-genders-berlin-munich-bavaria-52518",
       "tags": [
-        "Partnerships & Delivery"
+        "Minerva Edge"
       ],
-      "description": "🚀 Senior Talent Acquisition Partner - German + English Speaking📄 Fixed Term Contract - 6 months📍 Hybrid in Berlin We’re hiring a Senior Talent Acquisition Pa...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-werkstudent-praktikant-in-digitalisierung-projektmanagement-kaufmannischer-bereich-aichach-19791",
-      "title": "Werkstudent/Praktikant/in – Digitalisierung, Projektmanagement & kaufmännischer Bereich (m/w/d)",
-      "company": "Digitalagentur1 GmbH",
+      "id": "arbeit-systems-integration-qa-engineer-all-genders-munich-bavaria-248956",
+      "title": "Systems Integration & QA Engineer (All Genders)",
+      "company": "Skdse",
       "company_logo": "",
       "category": "tech",
-      "location": "Aichach, Bayern, Deutschland",
+      "location": "Munich, Bavaria",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-11-30T00:31:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/werkstudent-praktikant-in-digitalisierung-projektmanagement-kaufmannischer-bereich-aichach-19791",
+      "published_at": "2026-12-01T12:55:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/systems-integration-qa-engineer-all-genders-munich-bavaria-248956",
       "tags": [
-        "IT & Digitalisierung"
+        "Mission Simulation"
       ],
-      "description": "Du bist kommunikativ, arbeitest gerne mit Menschen und interessierst dich für den Digitalbereich?Du möchtest neben deinem Studium etwas verdienen, hast aber kei...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-it-administrator-fachinformatiker-systemintegration-aichach-290655",
-      "title": "IT-Administrator / Fachinformatiker Systemintegration m/w/d",
-      "company": "Digitalagentur1 GmbH",
+      "id": "arbeit-software-release-manager-all-genders-berlin-munich-bavaria-421281",
+      "title": "Software Release Manager (All Genders)",
+      "company": "Skdse",
       "company_logo": "",
       "category": "tech",
-      "location": "Aichach, Bayern, Deutschland",
+      "location": "Berlin; Munich, Bavaria",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-11-30T00:31:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/it-administrator-fachinformatiker-systemintegration-aichach-290655",
+      "published_at": "2026-12-01T12:55:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/software-release-manager-all-genders-berlin-munich-bavaria-421281",
       "tags": [
-        "IT & Digitalisierung"
+        "Minerva Edge"
       ],
-      "description": "Wir suchen neue Mitarbeiter (m/w/d) für den Bereich IT-Management, Digitalisierung &amp; Prozesse, die uns bei der Planung und Umsetzung der IT-Projekte, bei un...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-umschulung-zum-fachinformatiker-fur-systemintegration-mit-fokus-auf-die-betriebliche-lernphase-praxispraktikum-aichach-367347",
-      "title": "Umschulung zum Fachinformatiker für Systemintegration (m/w/d) mit Fokus auf die betriebliche Lernphase/Praxispraktikum",
-      "company": "Digitalagentur1 GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Aichach, Bayern, Deutschland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-30T00:31:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/umschulung-zum-fachinformatiker-fur-systemintegration-mit-fokus-auf-die-betriebliche-lernphase-praxispraktikum-aichach-367347",
-      "tags": [
-        "IT & Digitalisierung"
-      ],
-      "description": "Wir suchen neue Mitarbeiter (m/w/d) für den Bereich IT-Management, Digitalisierung &amp; Prozesse, die uns bei der Planung und Umsetzung der IT-Projekte, bei un...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-praktikant-werkstudent-founders-associate-munchen-berlin-remote-8195",
-      "title": "Praktikant / Werkstudent Founder's Associate (m/w/d) – München / Berlin / Remote",
-      "company": "Walter360 GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "München",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-30T00:20:10.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/walter360-gmbh/praktikant-werkstudent-founders-associate-munchen-berlin-remote-8195",
-      "tags": [
-        "Property",
-        "college coursework completed"
-      ],
-      "description": "Hausverwaltung mit 360°-Anspruch. Und Raum für eigene Ideen.Wir bei Walter360 wollen Hausverwaltung richtig gut machen – für unsere Kunden und für uns selbst. U...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-werkstudent-operations-munchen-berlin-404619",
-      "title": "Werkstudent Operations (m/w/d) – München / Berlin",
-      "company": "Walter360 GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "München",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-30T00:20:10.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/walter360-gmbh/werkstudent-operations-munchen-berlin-404619",
-      "tags": [
-        "Property",
-        "college coursework completed"
-      ],
-      "description": "Hausverwaltung mit 360°-Anspruch. Und Raum für eigene Ideen.Wir bei Walter360 wollen Hausverwaltung richtig gut machen – für unsere Kunden und für uns selbst. U...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-manager-business-biodiversity-referent-wirtschaft-biodiversitat-berlin-213685",
-      "title": "Senior Manager Business & Biodiversity / Referent Wirtschaft & Biodiversität (m/w/d)",
-      "company": "Biodiversity in Good Company",
+      "id": "arbeit-software-engineer-electronic-warfare-all-genders-berlin-362070",
+      "title": "Software Engineer Electronic Warfare (All Genders)",
+      "company": "Skdse",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-11-29T22:30:50.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/biodiversity-in-good-company/senior-manager-business-biodiversity-referent-wirtschaft-biodiversitat-berlin-213685",
+      "published_at": "2026-12-01T12:55:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/software-engineer-electronic-warfare-all-genders-berlin-362070",
       "tags": [
-        "Public Relations",
-        "Corporate Communication"
+        "Electronic Warfare"
       ],
-      "description": "Die 'Biodiversity in Good Company' Initiative e.V. (BiGCI) ist das nationale branchenübergreifende Unternehmensnetzwerk, dessen Mitglieder sich für die Erhaltun...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-werkstudent-affiliate-marketing-partner-management-nidderau-345047",
-      "title": "Werkstudent Affiliate Marketing & Partner Management (m/w/d)",
-      "company": "Nature Heart NEM GmbH",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Nidderau",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-29T22:30:50.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/werkstudent-affiliate-marketing-partner-management-nidderau-345047",
-      "tags": [
-        "Remote",
-        "Online Marketing"
-      ],
-      "description": "Werkstudent Affiliate Marketing & Partner Management (m/w/d)Werkstudententätigkeit · Teilzeit · Remote Gemeinsam für natürliche Gesundheit – von Herz zu HerzBei...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-kaufmannische-assistenz-in-teilzeit-kriftel-299684",
-      "title": "Kaufmännische Assistenz (m/w/d) in Teilzeit",
-      "company": "BSIK Engineering & Consulting GmbH",
-      "company_logo": "",
-      "category": "finance",
-      "location": "Kriftel",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-11-29T22:30:48.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/bsik-engineering-consulting-gmbh/kaufmannische-assistenz-in-teilzeit-kriftel-299684",
-      "tags": [
-        "Finance"
-      ],
-      "description": "Du siehst, wenn Zahlen nicht zusammenpassen. Und kümmerst dich darum.Ein Beleg fehlt. Eine Zahlung steht aus. In der Liquiditätsplanung zeichnet sich ein Engpas...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-process-manager-hamburg-229057",
-      "title": "Senior Process Manager (m/w/d)",
-      "company": "logistik-consultants.de | Baykolog GmbH",
+      "id": "arbeit-simulation-product-designer-all-genders-munich-bavaria-466309",
+      "title": "Simulation Product Designer (All Genders)",
+      "company": "Skdse",
       "company_logo": "",
       "category": "tech",
-      "location": "Hamburg",
+      "location": "Munich, Bavaria",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-11-29T22:30:48.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/logistik-consultantsde-baykolog-gmbh/senior-process-manager-hamburg-229057",
+      "published_at": "2026-12-01T12:55:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/simulation-product-designer-all-genders-munich-bavaria-466309",
       "tags": [
-        "Business Operations"
+        "Mission Simulation"
       ],
-      "description": "Unser Kunde ist ein weltweit operierender Full-Service-Logistikdienstleister. Innovationskraft, flache Hierarchien und neue Technologien zeichnen das moderne Un...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-systems-integration-engineer-all-genders-munich-bavaria-242109",
+      "title": "Senior Systems Integration Engineer (All Genders)",
+      "company": "Skdse",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich, Bavaria",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-01T12:55:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-systems-integration-engineer-all-genders-munich-bavaria-242109",
+      "tags": [
+        "Central System Eng",
+        "PMT"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-software-engineer-go-all-genders-berlin-357934",
+      "title": "Senior Software Engineer - GO (All Genders)",
+      "company": "Skdse",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-01T12:55:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-software-engineer-go-all-genders-berlin-357934",
+      "tags": [
+        "Corp IT Core"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
