@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T14:43:17.764Z",
+  "updated_at": "2026-12-02T20:27:48.017Z",
   "total_count": 33,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-01T14:43:17.764Z",
+      "published_at": "2026-12-02T20:27:48.017Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-01T14:43:17.764Z",
+      "published_at": "2026-12-02T20:27:48.017Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-01T14:43:17.764Z",
+      "published_at": "2026-12-02T20:27:48.017Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -373,273 +373,272 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-payload-flight-software-engineer-72157",
-      "title": "Payload Flight Software Engineer",
-      "company": "Constellrgmbh",
+      "id": "arbeit-business-development-oaas-manager-berlin-220649",
+      "title": "Business Development (OaaS) Manager (m/f/d)",
+      "company": "Terra One Climate Solutions GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-02T19:00:52.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/terra-one-climate-solutions-gmbh/business-development-oaas-manager-berlin-220649",
+      "tags": [
+        "Business Development"
+      ],
+      "description": "About UsWelcome to Terra One – an exciting-fast growing company focused on developing and operating large-scale battery storage systems in Germany. With a focus...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-consultant-sepa-payments-257563",
+      "title": "(Senior) Consultant* - SEPA-Payments",
+      "company": "capco",
       "company_logo": "",
       "category": "tech",
       "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T12:55:18.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/constellrgmbh/payload-flight-software-engineer-72157",
+      "published_at": "2026-12-02T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-sepa-payments-257563",
       "tags": [
-        "Imaging Operations"
+        "Business Consulting"
       ],
-      "description": "&lt;h2 class=&quot;sc-1npqnwg-4 sc-1npqnwg-5 sc-1uwf3m5-0 ghXWGq custom-css-style-job-description&quot;&gt;Job description&lt;/h2&gt;\n&lt;p&gt;&lt;strong&gt;Tea...",
+      "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Standort: Frankfurt, Düsseldorf, Berlin, München (Hybrid) | &lt;strong&gt;&lt;em&gt;Prac...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-working-student-packaging-engineering-all-genders-barleben-saxony-anhalt-183333",
-      "title": "Working Student Packaging Engineering (all genders)",
-      "company": "hellofresh",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Barleben, Saxony-Anhalt",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T12:55:18.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/working-student-packaging-engineering-all-genders-barleben-saxony-anhalt-183333",
-      "tags": [
-        "Supply Chain Management & Operations"
-      ],
-      "description": "&lt;h2&gt;&lt;strong&gt;About the role: What&#39;s in the Box&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Do you enjoy getting hands-on, have an interest in technology, ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-staff-engineer-behavioral-data-experimentation-platform-intelligent-platforms-all-genders-berlin-berlin-75647",
-      "title": "Staff Engineer, Behavioral Data & Experimentation Platform, Intelligent Platforms (all genders)",
-      "company": "hellofresh",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin, Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T12:55:18.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/staff-engineer-behavioral-data-experimentation-platform-intelligent-platforms-all-genders-berlin-berlin-75647",
-      "tags": [
-        "Tech"
-      ],
-      "description": "&lt;h2&gt;&lt;strong&gt;About the role: What&#39;s in the Box&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;Behavioral Data &amp;amp; Experimentation Platform is a cross-f...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-crm-manager-transformation-all-genders-berlin-berlin-244790",
-      "title": "Senior CRM Manager - Transformation (all genders)",
-      "company": "hellofresh",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin, Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T12:55:18.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-crm-manager-transformation-all-genders-berlin-berlin-244790",
-      "tags": [
-        "Tech"
-      ],
-      "description": "&lt;h2&gt;&lt;strong&gt;The role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;We are looking for a &lt;em&gt;Senior CRM Manager - Transformation &lt;/em&gt;to make CRM Se...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-solutions-architect-munich-98730",
-      "title": "Solutions Architect",
-      "company": "databricks",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T12:55:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/databricks/solutions-architect-munich-98730",
-      "tags": [
-        "Field Engineering - Other"
-      ],
-      "description": "&lt;p data-renderer-start-pos=&quot;4616&quot;&gt;FEQ427R153&lt;/p&gt;\n&lt;p data-renderer-start-pos=&quot;4616&quot;&gt;At Databricks, our core principles are ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-founding-account-executive-dach-munich-380982",
-      "title": "Founding Account Executive, DACH",
-      "company": "Telnyx",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T12:55:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/telnyx/founding-account-executive-dach-munich-380982",
-      "tags": [
-        "Sales"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Telnyx&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;&lt;span style=&quot;font-weight: 400...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-working-student-electrical-engineering-all-genders-436985",
-      "title": "Working Student - Electrical Engineering (All Genders)",
-      "company": "Skdse",
+      "id": "arbeit-senior-consultant-sepa-payments-261974",
+      "title": "(Senior) Consultant* - SEPA-Payments",
+      "company": "capco",
       "company_logo": "",
       "category": "tech",
       "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T12:55:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/working-student-electrical-engineering-all-genders-436985",
+      "published_at": "2026-12-02T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-sepa-payments-261974",
       "tags": [
-        "Electronic Warfare"
+        "Business Consulting"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
+      "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Standort: Frankfurt, Düsseldorf, Berlin, München (Hybrid) | &lt;strong&gt;&lt;em&gt;Prac...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-ux-ui-designer-all-genders-berlin-226411",
-      "title": "UX/UI Designer (All Genders)",
-      "company": "Skdse",
+      "id": "arbeit-senior-consultant-sepa-payments-9426",
+      "title": "(Senior) Consultant* - SEPA-Payments",
+      "company": "capco",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T12:55:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/ux-ui-designer-all-genders-berlin-226411",
+      "published_at": "2026-12-02T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-sepa-payments-9426",
       "tags": [
-        "Minerva Frontline"
+        "Business Consulting"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
+      "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Standort: Frankfurt, Düsseldorf, Berlin, München (Hybrid) | &lt;strong&gt;&lt;em&gt;Prac...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-technical-product-manager-gnss-denied-navigation-all-genders-berlin-munich-bavaria-52518",
-      "title": "Technical Product Manager - GNSS-Denied Navigation  (All Genders)",
-      "company": "Skdse",
+      "id": "arbeit-senior-consultant-payments-transformation-69730",
+      "title": "(Senior) Consultant* - Payments Transformation",
+      "company": "capco",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin; Munich, Bavaria",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T12:55:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/technical-product-manager-gnss-denied-navigation-all-genders-berlin-munich-bavaria-52518",
+      "published_at": "2026-12-02T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-payments-transformation-69730",
       "tags": [
-        "Minerva Edge"
+        "Business Consulting"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
+      "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Standort: Frankfurt, Düsseldorf, Berlin, München (Hybrid) | &lt;strong&gt;&lt;em&gt;Prac...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-systems-integration-qa-engineer-all-genders-munich-bavaria-248956",
-      "title": "Systems Integration & QA Engineer (All Genders)",
-      "company": "Skdse",
+      "id": "arbeit-senior-consultant-payments-transformation-349929",
+      "title": "(Senior) Consultant* - Payments Transformation",
+      "company": "capco",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich, Bavaria",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T12:55:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/systems-integration-qa-engineer-all-genders-munich-bavaria-248956",
+      "published_at": "2026-12-02T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-payments-transformation-349929",
       "tags": [
-        "Mission Simulation"
+        "Business Consulting"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
+      "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Standort: Frankfurt, Düsseldorf, Berlin, München (Hybrid) | &lt;strong&gt;&lt;em&gt;Prac...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-software-release-manager-all-genders-berlin-munich-bavaria-421281",
-      "title": "Software Release Manager (All Genders)",
-      "company": "Skdse",
+      "id": "arbeit-senior-consultant-payments-transformation-222125",
+      "title": "(Senior) Consultant* - Payments Transformation",
+      "company": "capco",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin; Munich, Bavaria",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T12:55:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/software-release-manager-all-genders-berlin-munich-bavaria-421281",
+      "published_at": "2026-12-02T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-payments-transformation-222125",
       "tags": [
-        "Minerva Edge"
+        "Business Consulting"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
+      "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Standort: Frankfurt, Düsseldorf, Berlin, München (Hybrid) | &lt;strong&gt;&lt;em&gt;Prac...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-software-engineer-electronic-warfare-all-genders-berlin-362070",
-      "title": "Software Engineer Electronic Warfare (All Genders)",
-      "company": "Skdse",
+      "id": "arbeit-senior-consultant-operational-cyber-resilience-53039",
+      "title": "(Senior) Consultant* – Operational & Cyber Resilience",
+      "company": "capco",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T12:55:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/software-engineer-electronic-warfare-all-genders-berlin-362070",
+      "published_at": "2026-12-02T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-operational-cyber-resilience-53039",
       "tags": [
-        "Electronic Warfare"
+        "Business Consulting"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
+      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Location:&lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt; Frankfurt, Dü...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-simulation-product-designer-all-genders-munich-bavaria-466309",
-      "title": "Simulation Product Designer (All Genders)",
-      "company": "Skdse",
+      "id": "arbeit-senior-consultant-operational-cyber-resilience-381155",
+      "title": "(Senior) Consultant* – Operational & Cyber Resilience",
+      "company": "capco",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich, Bavaria",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T12:55:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/simulation-product-designer-all-genders-munich-bavaria-466309",
+      "published_at": "2026-12-02T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-operational-cyber-resilience-381155",
       "tags": [
-        "Mission Simulation"
+        "Business Consulting"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
+      "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Location:&lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quo...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-systems-integration-engineer-all-genders-munich-bavaria-242109",
-      "title": "Senior Systems Integration Engineer (All Genders)",
-      "company": "Skdse",
+      "id": "arbeit-senior-consultant-operational-cyber-resilience-377164",
+      "title": "(Senior) Consultant* – Operational & Cyber Resilience",
+      "company": "capco",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich, Bavaria",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T12:55:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-systems-integration-engineer-all-genders-munich-bavaria-242109",
+      "published_at": "2026-12-02T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-operational-cyber-resilience-377164",
       "tags": [
-        "Central System Eng",
-        "PMT"
+        "Business Consulting"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
+      "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Location:&lt;/span&gt;&lt;/strong&...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-software-engineer-go-all-genders-berlin-357934",
-      "title": "Senior Software Engineer - GO (All Genders)",
-      "company": "Skdse",
+      "id": "arbeit-senior-consultant-operational-cyber-resilience-356939",
+      "title": "(Senior) Consultant* – Operational & Cyber Resilience",
+      "company": "capco",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-01T12:55:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-software-engineer-go-all-genders-berlin-357934",
+      "published_at": "2026-12-02T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-operational-cyber-resilience-356939",
       "tags": [
-        "Corp IT Core"
+        "Business Consulting"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
+      "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Location:&lt;/span&gt;&lt;/strong&gt;&lt;span data-contrast=&quo...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-managing-principal-insurance-320539",
+      "title": "Managing Principal* – Insurance (m/w/d)",
+      "company": "capco",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Europe/Global",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-02T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/capco/managing-principal-insurance-320539",
+      "tags": [
+        "Business Consulting"
+      ],
+      "description": "&lt;p&gt;&lt;strong&gt;Standort:&lt;/strong&gt; Frankfurt am Main (Hybrid) | &lt;strong&gt;Practice Area:&lt;/strong&gt; Insurance | &lt;strong&gt;Anstellungsar...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-managing-principal-insurance-164834",
+      "title": "Managing Principal* – Insurance (m/w/d)",
+      "company": "capco",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Europe/Global",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-02T18:55:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/capco/managing-principal-insurance-164834",
+      "tags": [
+        "Business Consulting"
+      ],
+      "description": "&lt;p&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Standort:&lt;/strong&gt; Düsseldorf (Hybrid) | &lt;strong&gt;Practice Area:&lt;/strong&gt; Insurance | &lt;strong&gt;...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-team-lead-talent-acquisition-berlin-298664",
+      "title": "Team Lead Talent Acquisition (f/m/d)",
+      "company": "Cosuno",
+      "company_logo": "",
+      "category": "design",
+      "location": "Berlin/Remote",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-02T18:40:14.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/team-lead-talent-acquisition-berlin-298664",
+      "tags": [
+        "Talent Acquisition"
+      ],
+      "description": "Your missionConstruction is one of the largest industries in the world and one of the least digitised. Cosuno is changing that: we are a B2B AI-marketplace conn...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-security-research-engineer-17910",
+      "title": "Security Research Engineer",
+      "company": "Artemis",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Remote",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-02T18:40:14.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-security-research-engineer-17910",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "Artemis is building the future of AI-driven defense - helping companies detect and defend themselves effectively in an era where AI is fighting AI on the cyber ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
