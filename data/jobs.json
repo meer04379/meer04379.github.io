@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T00:03:08.413Z",
+  "updated_at": "2026-12-05T06:25:36.318Z",
   "total_count": 33,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-04T00:03:08.412Z",
+      "published_at": "2026-12-05T06:25:36.318Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-04T00:03:08.412Z",
+      "published_at": "2026-12-05T06:25:36.318Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-04T00:03:08.412Z",
+      "published_at": "2026-12-05T06:25:36.318Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -61,6 +61,27 @@
       "description": "Recruitment of Junior Engineers in Civil, Electrical, Mechanical and IT cadres.",
       "verified": true,
       "source": "Railway Recruitment"
+    },
+    {
+      "id": "remotive-1749306",
+      "title": "Freelance Copywriter",
+      "company": "Coalition Technologies ",
+      "company_logo": "https://remotive.com/job/1749306/logo",
+      "category": "tech",
+      "location": "Worldwide",
+      "type": "Remote",
+      "salary": "$20k -$35k",
+      "published_at": "2026-12-02T20:02:27",
+      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+      "tags": [
+        "accounting",
+        "excel",
+        "research",
+        "data analysis"
+      ],
+      "description": "CT Marketing Agency is seeking skilled Freelance Copywriters to write high-quality, SEO-driven content for eCommerce and lead generation websites. This is a fre...",
+      "verified": true,
+      "source": "Remotive Verified"
     },
     {
       "id": "remotive-2091165",
@@ -352,294 +373,272 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2091166",
-      "title": "Content Reviewer - United States",
-      "company": "TELUS Digital",
-      "company_logo": "https://remotive.com/job/2091166/logo",
-      "category": "tech",
-      "location": "USA",
-      "type": "Remote",
-      "salary": "$14/hour",
-      "published_at": "2026-11-04T13:39:06",
-      "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091166",
-      "tags": [
-        "android",
-        "ios",
-        "social media",
-        "AI/ML"
-      ],
-      "description": " \nWe are looking for an independent, flexible, remote opportunity where you can help improve AI-powered search technology from the comfort of your home? If you'...",
-      "verified": true,
-      "source": "Remotive Verified"
-    },
-    {
-      "id": "arbeit-remote-ai-solution-architect-nurnberg-mittelfranken-327827",
-      "title": "AI Solution Architect (m/w/d)",
-      "company": "virtual7 GmbH",
+      "id": "arbeit-principal-business-development-manager-emea-dach-bremen-206164",
+      "title": "Principal Business Development Manager (EMEA + DACH)",
+      "company": "Constructor Labs",
       "company_logo": "",
       "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:51:48.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-327827",
-      "tags": [
-        "Customer Cluster Environment",
-        "Transportation & Energy",
-        "Remote"
-      ],
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir könn...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-senior-oracle-data-engineer-karlsruhe-38415",
-      "title": "Senior Oracle Data Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "company_logo": "",
-      "category": "finance",
-      "location": "Homeoffice",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:51:48.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-38415",
-      "tags": [
-        "Customer Cluster Finance",
-        "Remote"
-      ],
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir könn...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-detection-security-automation-engineer-bonn-78010",
-      "title": "Detection & Security Automation Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:51:48.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-78010",
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-183089",
-      "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-      "company": "virtual7 GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:51:48.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-183089",
-      "tags": [
-        "Customer Cluster Healthcare",
-        "Remote"
-      ],
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir könn...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-hr-business-partner-berlin-109534",
-      "title": "Senior HR Business Partner (m/f/d)",
-      "company": "TYTAN Technologies GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin, Berlin, Germany",
+      "location": "Bremen",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:51:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-hr-business-partner-berlin-109534",
+      "published_at": "2026-12-05T03:55:23.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/constructor-labs/principal-business-development-manager-emea-dach-bremen-206164",
       "tags": [
-        "People and Culture"
+        "Content Creation"
       ],
-      "description": "TYTAN TechnologiesThe PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundar...",
+      "description": "&lt;h2&gt;About us&lt;/h2&gt;\n&lt;p&gt;&lt;a href=&quot;https://constructorlabs.org/&quot;&gt;Constructor Labs&lt;/a&gt; is the research arm of Constructor Know...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-junior-solutions-architect-munich-218777",
-      "title": "Junior Solutions Architect (m/f/d)",
-      "company": "TYTAN Technologies GmbH",
+      "id": "arbeit-senior-crm-lifecycle-consultant-108814",
+      "title": "Senior CRM Lifecycle Consultant (d/f/m)",
+      "company": "dept",
       "company_logo": "",
       "category": "marketing",
-      "location": "Munich, Bayern, Germany",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:51:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/junior-solutions-architect-munich-218777",
+      "published_at": "2026-12-05T03:55:21.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/dept/senior-crm-lifecycle-consultant-108814",
       "tags": [
-        "Commercial and Sales"
+        "CRM/Marketing Automation"
       ],
-      "description": "TYTAN TechnologiesThe PACE is fast. The expectations are high. The contribution matters. Working at TYTAN is more than a job, this is a mission. We push boundar...",
+      "description": "&lt;p&gt;&lt;strong&gt;&lt;em&gt;Senior CRM Lifecycle Consultant (d/f/m)&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Germany, hybrid/remote&lt;/p&gt;\n&lt;p&gt;...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-account-executive-munich-432209",
-      "title": "Account Executive",
-      "company": "TechBiz Global GmbH",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Munich, Bayern, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:51:45.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/techbiz-global-gmbh/account-executive-munich-432209",
-      "tags": [
-        "Sales"
-      ],
-      "description": "At TechBiz Global, we are providing recruitment service to our TOP clients from our portfolio. We are currently seeking Account Executive to join one of our cli...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-account-executive-dach-germany-335761",
-      "title": "Senior Account Executive - DACH",
-      "company": "Veracode",
+      "id": "arbeit-senior-security-grc-engineer-76249",
+      "title": "Senior Security GRC Engineer",
+      "company": "mozilla",
       "company_logo": "",
       "category": "tech",
-      "location": "Germany",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:45:30.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/veracode/senior-account-executive-dach-germany-335761",
-      "tags": [],
-      "description": "Looking for an innovative, high-growth, multi-award-winning company in one of the hottest segments of the security market?  Look no further than Veracode!&nbsp;...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-backend-engineer-golang-business-account-berlin-164496",
-      "title": "Senior Backend Engineer (Golang) - Business Account",
-      "company": "SumUp",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:45:30.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sumup/senior-backend-engineer-golang-business-account-berlin-164496",
-      "tags": [],
-      "description": "In the Global Manage My Money Tribe, we are building the infrastructure and core services needed to provide our merchants with a business account that empowers ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-account-executive-enterprise-dach-germany-34350",
-      "title": "Account Executive (Enterprise), DACH",
-      "company": "Redis",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/redis/account-executive-enterprise-dach-germany-34350",
+      "published_at": "2026-12-05T03:55:19.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/mozilla/senior-security-grc-engineer-76249",
       "tags": [
-        "Sales"
+        "Core Services"
       ],
-      "description": "Who we areWe're Redis. We built the product that runs the fast apps our world runs on. (If you checked the weather, used your credit card, or looked at your fli...",
+      "description": "&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt;\n&lt;div&gt;\n&lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt;\n&lt;p&g...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-global-client-lead-hamburg-122327",
-      "title": "Global Client Lead",
-      "company": "Jellyfish",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Hamburg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/jellyfish/global-client-lead-hamburg-122327",
-      "tags": [
-        "Client Management"
-      ],
-      "description": "At Jellyfish, we believe in the power of diverse perspectives and inclusive collaboration. We welcome individuals who excel in collaborative, varied teams and v...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-senior-gtm-sourcer-246207",
-      "title": "Senior GTM Sourcer",
-      "company": "Listenlabs",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:40:14.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/listenlabs/remote-senior-gtm-sourcer-246207",
-      "tags": [
-        "HR"
-      ],
-      "description": "TL;DR: We’re looking for a contract Senior GTM Sourcer to build our sales pipeline from the ground up, starting with Account Executives. You’ll find and engage ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-ai-engineer-berlin-214580",
-      "title": "AI Engineer",
-      "company": "Knowunity GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/knowunity-gmbh/ai-engineer-berlin-214580",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "Every student on Earth deserves what only the lucky few get today: a brilliant tutor who knows them, believes in them and shows up every day. We are building th...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-manager-business-development-munich-393905",
-      "title": "Senior Manager – Business Development (f/m/d)",
-      "company": "Munich Electrification",
+      "id": "arbeit-cloud-native-senior-architect-portworx-emea-munich-127978",
+      "title": "Cloud Native Senior Architect, Portworx (EMEA)",
+      "company": "purestorage",
       "company_logo": "",
       "category": "tech",
       "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/munich-electrification/senior-manager-business-development-munich-393905",
+      "published_at": "2026-12-05T03:55:18.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/purestorage/cloud-native-senior-architect-portworx-emea-munich-127978",
       "tags": [
-        "Munich Electrification"
+        "Services & Support"
       ],
-      "description": "About Munich ElectrificationMunich Electrification is an innovative company founded with the aim of accelerating the transition to electric and connected mobili...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-customer-success-manager-berlin-472280",
-      "title": "Customer Success Manager",
-      "company": "Peec AI",
+      "id": "arbeit-remote-account-executive-commercial-east-germany-446792",
+      "title": "Account Executive, Commercial - East Germany",
+      "company": "purestorage",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Remote",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-05T03:55:18.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/purestorage/remote-account-executive-commercial-east-germany-446792",
+      "tags": [
+        "Sales"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-software-engineer-containers-120070",
+      "title": "Senior Software Engineer, Containers",
+      "company": "chainguard",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Europe/Global",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-05T03:55:17.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/chainguard/senior-software-engineer-containers-120070",
+      "tags": [
+        "R&D Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready build...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-working-student-intern-gtm-ai-growth-development-hamburg-411526",
+      "title": "Working Student / Intern GTM AI Growth Development (f/m/d)",
+      "company": "plancraft",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Hamburg (hybrid)",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-05T03:43:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/plancraft/working-student-intern-gtm-ai-growth-development-hamburg-411526",
+      "tags": [
+        "Revenue Operations"
+      ],
+      "description": "OUR PURPOSE AT PLANCRAFTBuilding the backbone of European trades – together, with modern software and smart AI solutions.We don’t just develop software – we’re ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-director-of-robotics-performance-eu-stuttgart-276012",
+      "title": "Director of Robotics Performance, EU",
+      "company": "Sereact GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Stuttgart Schockenriedstr. 17",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-05T03:43:09.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/director-of-robotics-performance-eu-stuttgart-276012",
+      "tags": [
+        "Operations"
+      ],
+      "description": "Director of Robotics Performance, EUDirector of Robotics Performance (m/f/d) · Stuttgart, with frequent travel to customer sites across Europe · Reports to the ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-account-executive-stuttgart-290989",
+      "title": "Account Executive (m/f/d)",
+      "company": "Sereact GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Stuttgart Schockenriedstr. 17",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-05T03:43:09.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/account-executive-stuttgart-290989",
+      "tags": [
+        "G2M"
+      ],
+      "description": "Accounts Executive (m/f/d) · Stuttgart, Reomte first/Hybrid · Reports to the: VP Sales · Full-timeWho We Are:We build the intelligence that lets robots sense, r...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-ai-systems-architect-munich-323170",
+      "title": "AI Systems Architect",
+      "company": "Sanovio",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-05T03:43:09.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/sanovio/ai-systems-architect-munich-323170",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "About SANOVIOSANOVIO is the collaborative AI platform for healthcare procurement. We connect healthcare providers, purchasing groups, and suppliers in a shared ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-devops-engineer-munich-184513",
+      "title": "DevOps Engineer",
+      "company": "Sanovio",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-05T03:43:09.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/sanovio/devops-engineer-munich-184513",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "About SANOVIOSANOVIO is the collaborative AI platform for healthcare procurement. We connect healthcare providers, purchasing groups, and suppliers in a shared ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-ux-designer-munich-6701",
+      "title": "UX Designer",
+      "company": "Sanovio",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-05T03:43:09.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/sanovio/ux-designer-munich-6701",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "About SANOVIOSANOVIO is the collaborative AI platform for healthcare procurement. We connect healthcare providers, purchasing groups, and suppliers in a shared ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-vp-customer-success-munich-404791",
+      "title": "VP Customer Success (f/m/d)",
+      "company": "Manex AI GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-05T03:43:09.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/manex-ai-gmbh/vp-customer-success-munich-404791",
+      "tags": [
+        "Revenue"
+      ],
+      "description": "About Us Manex AI is on a mission to enable autonomy for the world's leading organizations and is currently building autonomous factories. After raising our See...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-devops-engineer-ai-infrastructure-berlin-212124",
+      "title": "Senior DevOps Engineer AI / Infrastructure (w/m/d)",
+      "company": "Stackfuel",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-03T21:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/customer-success-manager-berlin-472280",
+      "published_at": "2026-12-05T03:43:08.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/stackfuel/senior-devops-engineer-ai-infrastructure-berlin-212124",
       "tags": [
-        "Customer Experience"
+        "Engineering"
       ],
-      "description": "About Peec AIAI search is changing how brands are discovered and chosen. People now ask ChatGPT, Gemini, Claude and Google's AI answers what they used to search...",
+      "description": "Jedes Team hat KI. Nur wenige haben sie gemeistert. Wir Menschen sind gemacht, uns anzupassen. Aber KI entwickelt sich so rasant, dass die meisten Belegschaften...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-fullstack-ai-engineer-berlin-186730",
+      "title": "Senior Fullstack AI Engineer (w/m/d)",
+      "company": "Stackfuel",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-05T03:43:08.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/stackfuel/senior-fullstack-ai-engineer-berlin-186730",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "Jedes Team hat KI. Nur wenige haben sie gemeistert. Wir Menschen sind gemacht, uns anzupassen. Aber KI entwickelt sich so rasant, dass die meisten Belegschaften...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
