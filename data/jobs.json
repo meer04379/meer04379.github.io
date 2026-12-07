@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T06:10:50.817Z",
-  "total_count": 33,
+  "updated_at": "2026-12-07T06:40:17.962Z",
+  "total_count": 32,
   "jobs": [
     {
       "id": "govt-ssc-cgl",
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-06T06:10:50.817Z",
+      "published_at": "2026-12-07T06:40:17.962Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-06T06:10:50.817Z",
+      "published_at": "2026-12-07T06:40:17.962Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-06T06:10:50.817Z",
+      "published_at": "2026-12-07T06:40:17.962Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -61,6 +61,24 @@
       "description": "Recruitment of Junior Engineers in Civil, Electrical, Mechanical and IT cadres.",
       "verified": true,
       "source": "Railway Recruitment"
+    },
+    {
+      "id": "remotive-1185979",
+      "title": "Freelance Writer",
+      "company": "IAPWE",
+      "company_logo": "https://remotive.com/job/1185979/logo",
+      "category": "tech",
+      "location": "Worldwide",
+      "type": "Remote",
+      "salary": "$50-$75 /hour",
+      "published_at": "2026-12-04T16:53:08",
+      "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+      "tags": [
+        "REST"
+      ],
+      "description": "Our organization is seeking content writers to create articles and blog posts on a variety of topics.\n \nThe rate of pay is $20 per 100 words (this comes out to ...",
+      "verified": true,
+      "source": "Remotive Verified"
     },
     {
       "id": "remotive-1749306",
@@ -336,315 +354,290 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2091168",
-      "title": "US Remote Patient Care Advocate (Customer Service)",
-      "company": "VXI Global Solutions",
-      "company_logo": "https://remotive.com/job/2091168/logo",
+      "id": "arbeit-program-director-hardware-systems-all-genders-munich-bavaria-358130",
+      "title": "Program Director - Hardware Systems (All Genders)",
+      "company": "Skdse",
+      "company_logo": "",
       "category": "tech",
-      "location": "USA",
-      "type": "Remote",
-      "salary": "$25k - $35k",
-      "published_at": "2026-11-06T08:51:01",
-      "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
+      "location": "Munich, Bavaria",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-07T03:55:18.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/program-director-hardware-systems-all-genders-munich-bavaria-358130",
       "tags": [
-        "healthcare",
-        "insurance"
+        "OWE-V"
       ],
-      "description": "Job Title: Patient Care Advocate Job Location: RemoteAbout Us: We are a dedicated team focused on improving access to affordable prescription medications for pa...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
       "verified": true,
-      "source": "Remotive Verified"
+      "source": "Arbeitnow Verified"
     },
     {
-      "id": "remotive-2091166",
-      "title": "Content Reviewer - United States",
-      "company": "TELUS Digital",
-      "company_logo": "https://remotive.com/job/2091166/logo",
+      "id": "arbeit-senior-manager-programmatic-mensch-dusseldorf-hamburg-487228",
+      "title": "Senior Manager Programmatic (Mensch)",
+      "company": "wppmedia",
+      "company_logo": "",
       "category": "tech",
-      "location": "USA",
-      "type": "Remote",
-      "salary": "$14/hour",
-      "published_at": "2026-11-04T13:39:06",
-      "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091166",
+      "location": "Düsseldorf; Hamburg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-07T03:55:17.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-manager-programmatic-mensch-dusseldorf-hamburg-487228",
       "tags": [
-        "android",
-        "ios",
-        "social media",
-        "AI/ML"
+        "Media Management & Delivery"
       ],
-      "description": " \nWe are looking for an independent, flexible, remote opportunity where you can help improve AI-powered search technology from the comfort of your home? If you'...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About WPP Media&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;WPP is the trusted growth partner for the wo...",
       "verified": true,
-      "source": "Remotive Verified"
+      "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-finance-controlling-manager-berlin-369061",
-      "title": "Finance & Controlling Manager (m/w/d)",
-      "company": "samedi GmbH",
+      "id": "arbeit-senior-manager-programmatic-mensch-hamburg-349226",
+      "title": "Senior Manager Programmatic (Mensch)",
+      "company": "wppmedia",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Hamburg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-07T03:55:17.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-manager-programmatic-mensch-hamburg-349226",
+      "tags": [
+        "Media Management & Delivery"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About WPP Media&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;WPP is the trusted growth partner for the wo...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-talent-acquisition-partner-gtm-berlin-392761",
+      "title": "Talent Acquisition Partner - GTM (f/m/d)",
+      "company": "Moss",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-06T04:31:17.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/samedi-gmbh/finance-controlling-manager-berlin-369061",
+      "published_at": "2026-12-07T03:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/moss/talent-acquisition-partner-gtm-berlin-392761",
       "tags": [
-        "Controlling"
+        "Enablement"
       ],
-      "description": "Was machst du bei uns als...\n… Finance & Conrolling Manager? Du behältst den Überblick, analysierst und koordinierst gerne und bist in der Welt der Finanzen zu ...",
+      "description": "At Moss, we give finance professionals the power to automate their day-to-day and make forward-thinking decisions.Our culture is what makes that possible: we pl...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-sap-solution-manager-consultant-berlin-19278",
-      "title": "(Senior) SAP Solution Manager Consultant",
-      "company": "Cross ALM",
+      "id": "arbeit-werkstudent-software-development-ai-berlin-313078",
+      "title": "Werkstudent (m/w/d) - Software Development & AI",
+      "company": "Promos Consult Gmbh",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-06T04:31:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cross-alm/senior-sap-solution-manager-consultant-berlin-19278",
+      "published_at": "2026-12-07T03:13:07.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/promos-consult-gmbh/werkstudent-software-development-ai-berlin-313078",
       "tags": [
-        "SAP/ERP Consulting",
-        "Development"
+        "Künstliche Intelligenz",
+        "AI",
+        "Software Development",
+        "Entwicklung"
       ],
-      "description": "Ihre Aufgaben\n\nBeratung von Kunden bei der Definition und Implementierung von Application Lifecycle Management (ALM) Prozessen und Strategien, unter Verwendung ...",
+      "description": "Wenn du Spaß hast an ...der Entwicklung moderner Java-Anwendungen und der Arbeit an spannenden Software-Projekten,der Integration von KI-Technologien wie OpenAI...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-it-systemadministrator-in-teilzeit-20-std-infrastruktur-it-sicherheit-dusseldorf-404573",
-      "title": "IT-Systemadministrator (m/w/d) in Teilzeit (20 Std.) – Infrastruktur & IT-Sicherheit",
-      "company": "CUREosity GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Düsseldorf",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-06T04:31:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cureosity-gmbh/it-systemadministrator-in-teilzeit-20-std-infrastruktur-it-sicherheit-dusseldorf-404573",
-      "tags": [
-        "System and Network Administration"
-      ],
-      "description": "Über CUREosity\nCUREosity ist ein innovatives Med-Tech-Startup aus Düsseldorf, das die Gesundheitsbranche mit Virtual-Reality-Therapien revolutioniert. Unsere me...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-customer-success-manager-berlin-272168",
-      "title": "(Senior) Customer Success Manager (w/m/d)",
-      "company": "Workist GmbH",
+      "id": "arbeit-senior-sap-consultant-real-estate-management-re-re-fx-berlin-287113",
+      "title": "Senior SAP Consultant (m/w/d) - Real Estate Management (RE, RE-FX)",
+      "company": "Promos Consult Gmbh",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-06T04:31:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/workist-gmbh/senior-customer-success-manager-berlin-272168",
-      "tags": [
-        "Customer Service"
-      ],
-      "description": "Deine Rolle bei uns\nWir suchen eine:n erfahrene:n (Senior) Customer Success Manager (f/m/x), der/die ein eigenes Portfolio strategischer Kunden eigenverantwortl...",
+      "published_at": "2026-12-07T03:13:07.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/promos-consult-gmbh/senior-sap-consultant-real-estate-management-re-re-fx-berlin-287113",
+      "tags": [],
+      "description": "Your missionder Beratung unserer Kundinnen und Kunden bei der Einführung von immobilienwirtschaftlichen Lösungen basierend auf SAP ERP und PROMOS Softwareproduk...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-werkstudent-consulting-einkauf-dusseldorf-101297",
-      "title": "Werkstudent (m/w/d) - Consulting Einkauf",
-      "company": "Bredehorst Clinical Medical Management",
+      "id": "arbeit-senior-product-manager-ai-native-builder-berlin-7408",
+      "title": "Senior Product Manager (AI-native Builder)",
+      "company": "Menlo79 Gmbh",
       "company_logo": "",
       "category": "tech",
-      "location": "Düsseldorf",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-06T04:31:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/bredehorst-clinical-medical-management/werkstudent-consulting-einkauf-dusseldorf-101297",
-      "tags": [
-        "Business Consulting"
-      ],
-      "description": "Deine Aufgaben\nDu wolltest schon immer wissen, wie Consulting im Gesundheitswesen funktioniert? Bei uns erhältst du spannende Einblicke in Projekte, Prozesse un...",
+      "published_at": "2026-12-07T03:13:06.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/menlo79-gmbh/senior-product-manager-ai-native-builder-berlin-7408",
+      "tags": [],
+      "description": "Who We AreWe are Menlo79, a Berlin-based startup founded in 2019, and our mission is to modernize the railway industry. Our workforce management software WILSON...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-social-media-manager-munich-233886",
-      "title": "Senior Social Media Manager (m/w/d)",
-      "company": "New Flag GmbH",
+      "id": "arbeit-senior-sales-manager-software-ai-solutions-rail-berlin-159163",
+      "title": "(Senior) Sales Manager Software & AI Solutions Rail (m/w/d)",
+      "company": "Menlo79 Gmbh",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-06T04:31:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/new-flag-gmbh/senior-social-media-manager-munich-233886",
+      "published_at": "2026-12-07T03:13:06.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/menlo79-gmbh/senior-sales-manager-software-ai-solutions-rail-berlin-159163",
       "tags": [
-        "Social Media Manager"
+        "Bahn",
+        "Logistik",
+        "Schiene",
+        "Vertrieb"
       ],
-      "description": "Das erwartet Dich bei uns\nStitch, POV und Voiceover sind für Dich keine Fremdwörter und Du weißt, wie man Geschichten im Hochkant-Format erzählt, die nicht nur ...",
+      "description": "Wer wir sindWir sind Menlo79, ein 2019 gegründetes Startup aus Berlin, und unsere Mission ist es, die Bahnbranche zu modernisieren. Mit unserer am Markt etablie...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-praktikantin-brand-product-marketing-berlin-148151",
-      "title": "Praktikant*in Brand & Product Marketing (m/w/d)",
-      "company": "Amperecloud GmbH",
+      "id": "arbeit-customer-lifecycle-director-berlin-160993",
+      "title": "Customer Lifecycle Director (m/f/d)",
+      "company": "Holy",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-07T03:13:06.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/holy/customer-lifecycle-director-berlin-160993",
+      "tags": [],
+      "description": "About HOLYHOLY is the soft drink revolution: With our product lines Energy®, Iced Tea®, Hydration®, Milkshake®, and our newest innovation, the HOLY Syrup Bottle...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-werkstudent-in-hr-administration-8-10h-woche-hamburg-232997",
+      "title": "Werkstudent/in HR Administration (m/w/d) - 8-10h/Woche",
+      "company": "Ba Tax Gmbh",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Hamburg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-07T03:13:06.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ba-tax-gmbh/werkstudent-in-hr-administration-8-10h-woche-hamburg-232997",
+      "tags": [
+        "Personalabteilung",
+        "HR",
+        "Werkstudent",
+        "Working Student"
+      ],
+      "description": "Das erwartet dichWir sind ba tax, eine Steuerberatung und Wirtschaftsprüfung, aber anders: nachhaltig, digital und mit einem Team, in dem Zusammenhalt mehr zähl...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-head-of-it-ai-security-berlin-35374",
+      "title": "Head of IT, AI & Security (m/w/d)",
+      "company": "Xu De",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-07T03:13:06.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/xu-de/head-of-it-ai-security-berlin-35374",
+      "tags": [
+        "IT Admistration",
+        "AI Strategy",
+        "IT Security",
+        "Cybersecurity"
+      ],
+      "description": "Deine VerantwortungWir suchen einen Head of IT, AI &amp; Security (m/w/d), der IT-Systemadministration, KI und IT-Security für die XU Group, ihre Tochtergesells...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-projektleitung-versicherungs-software-all-genders-munchen-199932",
+      "title": "Projektleitung Versicherungs-Software (all Genders)",
+      "company": "Global Side Gmbh",
+      "company_logo": "",
+      "category": "tech",
+      "location": "München",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-07T03:13:05.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/global-side-gmbh/projektleitung-versicherungs-software-all-genders-munchen-199932",
+      "tags": [
+        "Projektmanagement",
+        "IT",
+        "Consulting",
+        "Implementierung"
+      ],
+      "description": "DEINE KÜNFTIGE ROLLE.Steuere innovative IT-Projekte für das Gesundheitswesen.Als Projektleitung für Versicherungs-IT  bei GLOBAL SIDE steuerst Du komplexe IT-Pr...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-sales-manager-cloud-devops-remote-berlin-372830",
+      "title": "Sales Manager (m/w/d) Cloud & DevOps – Remote",
+      "company": "Stackmeister Gmbh",
       "company_logo": "",
       "category": "marketing",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-06T04:31:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-148151",
+      "published_at": "2026-12-07T03:13:04.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/stackmeister-gmbh/sales-manager-cloud-devops-remote-berlin-372830",
       "tags": [
-        "Marketing Assistant"
+        "Sales",
+        "Sales Manager",
+        "Account Executive",
+        "Cloud"
       ],
-      "description": "Jobbeschreibung\nDas Betriebssystem für die erneuerbaren Energien zu entwickeln, um nahtlose und effiziente Workflows zu gewährleisten, das ist unsere Mission. U...",
+      "description": "Das Wichtigste in KürzeStandort: 100 % remote innerhalb Deutschlands möglich, gerne bist du aber in unseren schönen Büros in Berlin oder Rostock willkommen.Anst...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-media-buyer-meta-ads-berlin-113867",
-      "title": "Senior Media Buyer (m/f/d) - Meta Ads",
-      "company": "We Love X GmbH",
+      "id": "arbeit-account-executive-cloud-devops-remote-berlin-124602",
+      "title": "Account Executive (m/w/d) Cloud & DevOps – Remote",
+      "company": "Stackmeister Gmbh",
       "company_logo": "",
       "category": "marketing",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-06T04:31:15.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/we-love-x-gmbh/senior-media-buyer-meta-ads-berlin-113867",
+      "published_at": "2026-12-07T03:13:04.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/stackmeister-gmbh/account-executive-cloud-devops-remote-berlin-124602",
       "tags": [
-        "Online Marketing"
+        "Account Executive",
+        "Sales",
+        "Sales Manager",
+        "Cloud"
       ],
-      "description": "About the Job\nWe are the number one dating affiliate business in the world, and this role sits at the center of it. You will run paid social for the dating vert...",
+      "description": "Das Wichtigste in KürzeStandort: 100 % remote innerhalb Deutschlands möglich, gerne bist du aber in unseren schönen Büros in Berlin oder Rostock willkommen.Anst...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-paid-social-manager-media-buyer-meta-tiktok-berlin-36511",
-      "title": "Senior Paid Social Manager / Media Buyer (Meta & TikTok) (m/f/d)",
-      "company": "We Love X GmbH",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-06T04:31:15.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/we-love-x-gmbh/senior-paid-social-manager-media-buyer-meta-tiktok-berlin-36511",
-      "tags": [
-        "Online Marketing"
-      ],
-      "description": "About the Job\nWe are the number one dating affiliate business in the world, and this role sits at the center of it. You will run paid social for the dating vert...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-principal-software-developer-market-data-dresden-66599",
-      "title": "Principal Software Developer (f/m/d) - Market Data",
-      "company": "Solactive AG",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Dresden",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-06T04:31:14.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/solactive-ag/principal-software-developer-market-data-dresden-66599",
-      "tags": [
-        "Data Processing",
-        "Data Engineer"
-      ],
-      "description": "Company Description\nSolactive AG is a FinTech company operating globally and growing at a fast pace, headquartered in Frankfurt. Since 2007, we develop tailor-m...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-ai-first-adoption-lead-ki-einfuhrung-und-prozessautomatisierung-bonn-202426",
-      "title": "AI-First Adoption Lead (m/w/d) KI- Einführung und Prozessautomatisierung",
-      "company": "benuta GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Bonn",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-06T04:31:14.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/benuta-gmbh/ai-first-adoption-lead-ki-einfuhrung-und-prozessautomatisierung-bonn-202426",
-      "tags": [
-        "Process Management"
-      ],
-      "description": "Jobbeschreibung\nWer wir sind\nbenuta ist eine Designmarke für Wohnräume: eigene Kollektionen, Kundinnen und Kunden in ganz Europa und über 150 Menschen in der Gr...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-sap-sd-developer-abap-ai-integration-berlin-243935",
-      "title": "SAP SD Developer (ABAP) – AI Integration (f/m/d)",
-      "company": "Workist GmbH",
+      "id": "arbeit-praktikantin-organisationsentwicklung-evaluation-beteiligung-berlin-444883",
+      "title": "Praktikant:in Organisationsentwicklung, Evaluation & Beteiligung",
+      "company": "Imap Gmbh 1",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-06T04:31:14.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/workist-gmbh/sap-sd-developer-abap-ai-integration-berlin-243935",
+      "published_at": "2026-12-07T03:13:04.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/imap-gmbh-1/praktikantin-organisationsentwicklung-evaluation-beteiligung-berlin-444883",
       "tags": [
-        "SAP/ERP Consulting",
-        "Development"
+        "Praktikum",
+        "Evaluation",
+        "Beteiligung",
+        "Forschung"
       ],
-      "description": "Deine Rolle bei uns\nFor our Solution Engineering team we're looking for an SAP SD developer. At Workist, our Solution Engineering team works directly with our c...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-principal-consultant-strategy-all-genders-munich-220722",
-      "title": "Principal Consultant | Strategy (all genders)",
-      "company": "Ray Sono GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-06T04:31:14.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/ray-sono-gmbh/principal-consultant-strategy-all-genders-munich-220722",
-      "tags": [
-        "Business Consulting"
-      ],
-      "description": "Digitale Transformationsbegleitung\nIn unseren agilen Teams setzt du neue Maßstäbe und feierst gemeinsam echte Erfolge. Unsere Projekte sind so vielfältig wie di...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-principal-consultant-hr-organizational-transformation-all-genders-munich-70873",
-      "title": "Principal Consultant | HR & Organizational Transformation (all genders)",
-      "company": "Ray Sono GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-06T04:31:14.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/ray-sono-gmbh/principal-consultant-hr-organizational-transformation-all-genders-munich-70873",
-      "tags": [
-        "Personnel Specialist"
-      ],
-      "description": "Digitale Transformationsbegleitung\nIn unseren agilen Teams setzt du neue Maßstäbe und feierst gemeinsam echte Erfolge. Unsere Projekte sind so vielfältig wie di...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-business-development-manager-all-genders-munich-256467",
-      "title": "Senior Business Development Manager (all genders)",
-      "company": "Ray Sono GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-06T04:31:14.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/ray-sono-gmbh/senior-business-development-manager-all-genders-munich-256467",
-      "tags": [
-        "Business Development"
-      ],
-      "description": "Digitale Transformationsbegleitung\nIn unseren agilen Teams setzt du neue Maßstäbe und feierst gemeinsam echte Erfolge. Unsere Projekte sind so vielfältig wie di...",
+      "description": "Mach Dich bereit für Deine AufgabenAls Praktikant:in bei IMAP bist Du ab Tag 1 Teil des Teams und hilfst uns dabei, den öffentlichen Sektor fit für die Zukunft ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
