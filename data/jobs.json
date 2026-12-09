@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T10:03:49.548Z",
-  "total_count": 33,
+  "updated_at": "2026-12-09T10:02:06.886Z",
+  "total_count": 31,
   "jobs": [
     {
       "id": "govt-ssc-cgl",
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-08T10:03:49.548Z",
+      "published_at": "2026-12-09T10:02:06.886Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-08T10:03:49.548Z",
+      "published_at": "2026-12-09T10:02:06.886Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-08T10:03:49.548Z",
+      "published_at": "2026-12-09T10:02:06.886Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -247,27 +247,6 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2091173",
-      "title": "Content Creator - YouTube",
-      "company": "Metics Media",
-      "company_logo": "https://remotive.com/job/2091173/logo",
-      "category": "marketing",
-      "location": "USA, Canada",
-      "type": "Remote",
-      "salary": "$85k - $155k",
-      "published_at": "2026-11-13T17:29:57",
-      "url": "https://remotive.com/remote-jobs/marketing/content-creator-youtube-2091173",
-      "tags": [
-        "ecommerce",
-        "shopify",
-        "video",
-        "AI/ML"
-      ],
-      "description": "Important: Applications without an intro video will not be considered.Job OverviewCreate engaging YouTube tutorials about software, digital marketing, and AI to...",
-      "verified": true,
-      "source": "Remotive Verified"
-    },
-    {
       "id": "remotive-1680495",
       "title": "Remote Office Assistant",
       "company": "Coalition Technologies ",
@@ -352,300 +331,275 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2086540",
-      "title": "Inside Sales Contractor",
-      "company": "Credit Wellness, LLC",
-      "company_logo": "https://remotive.com/job/2086540/logo",
+      "id": "arbeit-marketing-consultant-freelance-berlin-220105",
+      "title": "Marketing Consultant, Freelance (w/m/d)",
+      "company": "Mmaah Berlin GmbH",
+      "company_logo": "",
       "category": "marketing",
-      "location": "Worldwide",
-      "type": "Remote",
-      "salary": "OTE $25k - $35k",
-      "published_at": "2026-11-08T21:47:58",
-      "url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
-      "tags": [
-        "CRM",
-        "google sheets",
-        "financial services",
-        "Inside Sales"
-      ],
-      "description": "About Us\nWe are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives...",
-      "verified": true,
-      "source": "Remotive Verified"
-    },
-    {
-      "id": "arbeit-ai-operations-builder-founders-associate-berlin-81031",
-      "title": "AI Operations Builder/Founder's Associate (m/w/d)",
-      "company": "Pflegia",
-      "company_logo": "",
-      "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-08T08:31:17.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/pflegia/ai-operations-builder-founders-associate-berlin-81031",
+      "published_at": "2026-12-09T08:31:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/mmaah-berlin-gmbh/marketing-consultant-freelance-berlin-220105",
       "tags": [
-        "Business Operations"
+        "Marketing Manager"
       ],
-      "description": "Über PflegiaPflegia ist die größte Karriereplattform im Gesundheitswesen, mit jeden Monat über 1.100 Einstellungen in Festanstellung. Du arbeitest direkt mit de...",
+      "description": "About MmaahMmaah is Germany's leading Korean fast food brand, and we're just getting started. We're building the next generation of fast food by combining authe...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-sw-architect-managementsysteme-berlin-462559",
-      "title": "SW-Architect Managementsysteme (m/w/x)",
-      "company": "K-tronik GmbH",
+      "id": "arbeit-projektmanager-mwd-fur-justizprojekte-heidelberg-31633",
+      "title": "Projektmanager (m,w,d) für Justizprojekte",
+      "company": "Codefy GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
+      "location": "Heidelberg",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-08T08:31:17.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/k-tronik-gmbh/sw-architect-managementsysteme-berlin-462559",
-      "tags": [
-        "Software Development"
-      ],
-      "description": "Projektbeschreibung:Technologie begeistert Sie? Uns auch!\nZur Verstärkung unseres Expertenteams bei unserem Kunden aus der Funk- und Kommunikationsbranche suche...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-projektassistenz-fur-softwareprojekte-teilzeit-vollzeit-berlin-443687",
-      "title": "Projektassistenz für Softwareprojekte (m/w/d) | Teilzeit/Vollzeit",
-      "company": "TenMedia GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-08T08:00:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/tenmedia-gmbh/projektassistenz-fur-softwareprojekte-teilzeit-vollzeit-berlin-443687",
+      "published_at": "2026-12-09T08:31:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/codefy-gmbh/projektmanager-mwd-fur-justizprojekte-heidelberg-31633",
       "tags": [
         "Project Management"
       ],
-      "description": "Seit über 14 Jahren entwickeln wir bei TenMedia Individualsoftware für Mittelstand, öffentliche Hand und KRITIS-Betreiber. Unsere Software läuft dort, wo Ausfäl...",
+      "description": "Wir sindWir sind Codefy – ein dynamisches und erfolgreiches Technologie-Startup aus Heidelberg, das 2024 mit dem 1. Platz beim Landespreis für junge Unternehmen...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-traumpraktikum-mit-perspektive-werde-fachinformatiker-fur-anwendungsentwicklung-berlin-446313",
-      "title": "Traumpraktikum mit Perspektive: Werde Fachinformatiker für Anwendungsentwicklung (m/w/d)!",
-      "company": "TenMedia GmbH",
+      "id": "arbeit-controller-bingen-54531",
+      "title": "Controller (m/w/d)",
+      "company": "Reh Kendermann GmbH Weinkellerei",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
+      "location": "Bingen",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-08T08:00:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/tenmedia-gmbh/traumpraktikum-mit-perspektive-werde-fachinformatiker-fur-anwendungsentwicklung-berlin-446313",
-      "tags": [
-        "Software Development"
-      ],
-      "description": "TenMedia ist ein erfolgreiches Softwareunternehmen im Herzen Berlins. Wir sind seit über 14 Jahren auf den Betrieb und die Entwicklung von Individualsoftware sp...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-projektcontroller-furth-265058",
-      "title": "Projektcontroller (m/w/d)",
-      "company": "P&P Group",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Fürth",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-08T08:00:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/pp-group/projektcontroller-furth-265058",
+      "published_at": "2026-12-09T08:31:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/reh-kendermann-gmbh-weinkellerei/controller-bingen-54531",
       "tags": [
         "Controlling"
       ],
-      "description": "Über die P&P GroupDie P&P Group ist operativer Immobilieninvestor und Investorenplattform mit Standorten in München, Fürth und London. Mit ausgezeichneter Techn...",
+      "description": "Die Reh Kendermann GmbH Weinkellerei ist eine der größten und modernsten Weinkellereien in Deutschland, gleichermaßen bekannt für hochwertige Markenweine und Pr...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-enterprise-ai-information-architecture-lead-munich-163283",
-      "title": "Enterprise AI & Information Architecture Lead",
-      "company": "Tensordyne",
+      "id": "arbeit-werde-strategin-fur-resilienz-als-isms-consultant-berlin-323253",
+      "title": "Werde Strateg:in für Resilienz - als ISMS Consultant (m/w/d)",
+      "company": "NAVIRO",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich, Bavaria, Germany",
+      "location": "Berlin",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-09T08:31:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/naviro/werde-strategin-fur-resilienz-als-isms-consultant-berlin-323253",
+      "tags": [
+        "Remote",
+        "IT Security"
+      ],
+      "description": "🧠 Werde Strateg:in für Resilienz– als ISMS Consultant (m/w/d)Remote, Hybrid oder vor Ort in Karlsruhe | ab sofort | unbefristet🛰️ Warum deine Mission zähltInf...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-performance-marketing-social-media-manager-baesweiler-27721",
+      "title": "Performance Marketing & Social Media Manager (m/w/d)",
+      "company": "ULTRAVIEW AG",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Baesweiler",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-08T07:45:27.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/tensordyne/enterprise-ai-information-architecture-lead-munich-163283",
+      "published_at": "2026-12-09T08:31:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ultraview-ag/performance-marketing-social-media-manager-baesweiler-27721",
+      "tags": [
+        "Online Marketing"
+      ],
+      "description": "Du willst Social Media von Grund auf aufbauen – und Wachstum messbar machen? Du bist kreativ, denkst unternehmerisch und setzt Ideen lieber um, als lange darübe...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-associate-volljuristin-mwd-fur-justizprojekte-heidelberg-117383",
+      "title": "Senior Associate Volljurist:in (m,w,d) für Justizprojekte",
+      "company": "Codefy GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Heidelberg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-09T08:31:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/codefy-gmbh/senior-associate-volljuristin-mwd-fur-justizprojekte-heidelberg-117383",
+      "tags": [
+        "Consulting",
+        "Engineering"
+      ],
+      "description": "Wir sindWir sind Codefy – ein dynamisches und erfolgreiches Technologie-Startup aus Heidelberg, das 2024 mit dem 1. Platz beim Landespreis für junge Unternehmen...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-studentische-hilfskraft-youtube-channel-management-berlin-89612",
+      "title": "Studentische Hilfskraft YouTube Channel Management (m/w/d)",
+      "company": "Little Dot Studios Deutschland",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-09T08:31:09.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/little-dot-studios-deutschland/studentische-hilfskraft-youtube-channel-management-berlin-89612",
+      "tags": [
+        "Remote",
+        "Social Media Manager"
+      ],
+      "description": "Little Dot Studios Deutschland ist ein mehrfach ausgezeichnetes Multi-Plattform-Produktionsunternehmen, Social-Media-Agentur und digitales Mediennetzwerk. Als S...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-sicherheitsmitarbeiter-teamleiter-mainz-171558",
+      "title": "Sicherheitsmitarbeiter  (m/w/d) Teamleiter",
+      "company": "WWD Dienstleistung GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Mainz",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-09T08:20:09.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/wwd-dienstleistung-gmbh/sicherheitsmitarbeiter-teamleiter-mainz-171558",
+      "tags": [
+        "Security and safety",
+        "certification"
+      ],
+      "description": "Teamleiter / Museumsaufsicht (m/w/d) Ab sofort | Teilzeit/AushilfeWir suchen ab sofort zuverlässige Sicherheitsmitarbeiter als Teamleiter (m/w/d) für den museal...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-4263",
+      "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
+      "company": "Kevin Kehr",
+      "company_logo": "",
+      "category": "finance",
+      "location": "Hamburg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-09T08:20:09.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-4263",
+      "tags": [
+        "Finance",
+        "high school or equivalent"
+      ],
+      "description": "Du studierst und willst mehr als einen „Nebenjob“? Du willst Verantwortung, klare Ziele und ein Umfeld, in dem Leistung zählt? Dann ist diese Werkstudentenrolle...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-werkstudent-growth-development-fitness-berlin-463744",
+      "title": "Werkstudent Growth & Development Fitness (m/w/d)",
+      "company": "Zirkla GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-09T08:00:50.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/zirkla-gmbh/werkstudent-growth-development-fitness-berlin-463744",
+      "tags": [
+        "Remote",
+        "Business Development"
+      ],
+      "description": "Deine Mission: Gewinne die ersten 100 Coaches für unsere App. Wie? Das findest du heraus.Zirkla ist eine App, in der Coaches ihre Coachees persönlich begleiten....",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-director-operations-safety-berlin-315471",
+      "title": "Director Operations & Safety (m/w/d)",
+      "company": "Flix",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-09T07:45:23.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/flix/director-operations-safety-berlin-315471",
       "tags": [],
-      "description": "Location: Munich Area / Hybrid Arrangement Available&nbsp;\nDepartment: Business Operations / Enterprise Technology\nAbout Tensordyne:\nArtificial intelligence (AI...",
+      "description": "Als Leiter Betrieb und Sicherheit (m/w/d) verantwortest du das operative Herz von FlixTrain: von der Betriebs- und Produktionsplanung über die Leitstelle, die i...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-filialleiter-all-genders-lifestyle-brand-munster-303980",
-      "title": "Filialleiter (all genders) Lifestyle Brand",
-      "company": "FLÄCHENHELDEN KG",
+      "id": "arbeit-senior-software-engineer-operations-foundations-berlin-89486",
+      "title": "Senior Software Engineer, Operations Foundations",
+      "company": "Wolt - English",
       "company_logo": "",
       "category": "tech",
-      "location": "Münster",
+      "location": "Berlin, Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-08T07:31:30.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/filialleiter-all-genders-lifestyle-brand-munster-303980",
-      "tags": [
-        "Management",
-        "Team Leader"
-      ],
-      "description": "Dein neuer Arbeitgeber zählt zu den bekanntesten Mode-und Lifestyle-Unternehmen in Europa. Als international tätiges und vertikal ausgerichtetes Modeunternehmen...",
+      "published_at": "2026-12-09T07:45:22.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/wolt-english/senior-software-engineer-operations-foundations-berlin-89486",
+      "tags": [],
+      "description": "About Wolt\nAt Wolt, we create technology that brings joy, simplicity and earnings to the neighborhoods of the world. In 2014 we started with delivery of restaur...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-filialleiter-all-genders-sport-lifestyle-brand-outlet-ochtrup-212824",
-      "title": "Filialleiter (all Genders) Sport/Lifestyle Brand Outlet",
-      "company": "FLÄCHENHELDEN KG",
+      "id": "arbeit-crm-customer-journey-manager-dornburg-481921",
+      "title": "CRM & Customer Journey Manager (m/w/d)",
+      "company": "Sterntaler GmbH",
       "company_logo": "",
-      "category": "tech",
-      "location": "Ochtrup",
+      "category": "marketing",
+      "location": "Dornburg",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-08T07:31:30.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/filialleiter-all-genders-sport-lifestyle-brand-outlet-ochtrup-212824",
+      "published_at": "2026-12-09T07:31:59.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/sterntaler-gmbh/crm-customer-journey-manager-dornburg-481921",
       "tags": [
-        "Management",
-        "Team Leader"
+        "CRM",
+        "Direct Marketing"
       ],
-      "description": "Dein neuer Arbeitgeber zählt zu den bekanntesten Mode-und Lifestyle-Unternehmen in Europa. Als international tätiges und vertikal ausgerichtetes Modeunternehmen...",
+      "description": "CRM & Customer Journey Manager (m/w/d)Wir bei Sterntaler entwickeln seit über 60 Jahren Baby- und Kinderprodukte, die Geborgenheit schenken und Kinderaugen zum ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-abteilungsleiter-all-genders-modefachhandel-nordhorn-268401",
-      "title": "Abteilungsleiter (all genders) Modefachhandel",
-      "company": "FLÄCHENHELDEN KG",
+      "id": "arbeit-senior-backend-developer-java-spring-boot-hamburg-470191",
+      "title": "Senior Backend Developer (m/w/d) Java / Spring Boot",
+      "company": "PALTRON GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Nordhorn",
+      "location": "Hamburg",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-08T07:31:30.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/abteilungsleiter-all-genders-modefachhandel-nordhorn-268401",
+      "published_at": "2026-12-09T07:31:59.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/paltron-gmbh/senior-backend-developer-java-spring-boot-hamburg-470191",
       "tags": [
-        "Management",
-        "Team Leader"
+        "Software Development"
       ],
-      "description": "Dein neuer Arbeitgeber ist ein deutschlandweit agierender Modefachhändler im mittleren bis gehobenen Preissegmet. Das Traditionsunternehmen ist seit vielen Jahr...",
+      "description": "Gemeinsam mit unserem Partner, einem Softwareunternehmen, das Logistikprozesse digitalisiert, suchen wir einen Senior Backend Developer (m/w/d) Java / Spring Bo...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-abteilungsleitung-alls-genders-modefachhandel-flensburg-61614",
-      "title": "Abteilungsleitung (alls Genders) Modefachhandel",
-      "company": "FLÄCHENHELDEN KG",
+      "id": "arbeit-senior-product-manager-platform-berlin-296357",
+      "title": "Senior Product Manager - Platform",
+      "company": "Taktile",
       "company_logo": "",
-      "category": "tech",
-      "location": "Flensburg",
+      "category": "design",
+      "location": "Berlin Office",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-08T07:31:30.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/abteilungsleitung-alls-genders-modefachhandel-flensburg-61614",
+      "published_at": "2026-12-09T06:40:09.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/taktile/senior-product-manager-platform-berlin-296357",
       "tags": [
-        "Management",
-        "Team Leader"
+        "Product & Design"
       ],
-      "description": "Dein neuer Arbeitgeber ist ein in der Stadt Flensburg und in Schleswig-Holstein agierender Modefachhändler. Das Traditionsunternehmen ist seit vielen Jahren erf...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-abteilungsleitung-alls-genders-modefachhandel-heide-490270",
-      "title": "Abteilungsleitung (alls Genders) Modefachhandel",
-      "company": "FLÄCHENHELDEN KG",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Heide",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-08T07:31:30.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/abteilungsleitung-alls-genders-modefachhandel-heide-490270",
-      "tags": [
-        "Management",
-        "Team Leader"
-      ],
-      "description": "Dein neuer Arbeitgeber ist ein in der Stadt Heide und in Schleswig-Holstein agierender Modefachhändler. Das Traditionsunternehmen ist seit vielen Jahren erfolgr...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-abteilungsleitung-alls-genders-modefachhandel-schleswig-282623",
-      "title": "Abteilungsleitung (alls Genders) Modefachhandel",
-      "company": "FLÄCHENHELDEN KG",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Schleswig",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-08T07:31:29.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/abteilungsleitung-alls-genders-modefachhandel-schleswig-282623",
-      "tags": [
-        "Management",
-        "Team Leader"
-      ],
-      "description": "Dein neuer Arbeitgeber ist ein in der Stadt Schleswig und in Schleswig-Holstein agierender Modefachhändler. Das Traditionsunternehmen ist seit vielen Jahren erf...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-abteilungsleitung-alls-genders-modefachhandel-rendsburg-198605",
-      "title": "Abteilungsleitung (alls Genders) Modefachhandel",
-      "company": "FLÄCHENHELDEN KG",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Rendsburg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-08T07:31:28.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/abteilungsleitung-alls-genders-modefachhandel-rendsburg-198605",
-      "tags": [
-        "Management",
-        "Team Leader"
-      ],
-      "description": "Dein neuer Arbeitgeber ist ein in der Stadt Rendsburg und in Schleswig-Holstein agierender Modefachhändler. Das Traditionsunternehmen ist seit vielen Jahren erf...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-storemanager-all-genders-lifestyle-brand-augsburg-107162",
-      "title": "Storemanager (all genders) Lifestyle Brand",
-      "company": "FLÄCHENHELDEN KG",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Augsburg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-08T07:31:28.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/storemanager-all-genders-lifestyle-brand-augsburg-107162",
-      "tags": [
-        "Management",
-        "Team Leader"
-      ],
-      "description": "Dein neuer Arbeitgeber zählt zu den bekanntesten Mode-und Lifestyle-Unternehmen in Europa. Als international tätiges und vertikal ausgerichtetes Modeunternehmen...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-storemanager-all-genders-lifestyle-brand-munster-434037",
-      "title": "Storemanager (all genders) Lifestyle Brand",
-      "company": "FLÄCHENHELDEN KG",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Münster",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-08T07:31:28.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/storemanager-all-genders-lifestyle-brand-munster-434037",
-      "tags": [
-        "Management",
-        "Team Leader"
-      ],
-      "description": "Dein neuer Arbeitgeber zählt zu den bekanntesten Mode-und Lifestyle-Unternehmen in Europa. Als international tätiges und vertikal ausgerichtetes Modeunternehmen...",
+      "description": "Taktile empowers financial institutions to transform into truly AI-native organizations. We’re growing rapidly with enterprise customers across banks and insura...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
