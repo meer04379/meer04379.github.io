@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T13:23:17.126Z",
-  "total_count": 32,
+  "updated_at": "2026-12-11T13:57:41.341Z",
+  "total_count": 31,
   "jobs": [
     {
       "id": "govt-ssc-cgl",
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-10T13:23:17.125Z",
+      "published_at": "2026-12-11T13:57:41.341Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-10T13:23:17.125Z",
+      "published_at": "2026-12-11T13:57:41.341Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-10T13:23:17.125Z",
+      "published_at": "2026-12-11T13:57:41.341Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -310,27 +310,6 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2091171",
-      "title": "Customer Service Representative",
-      "company": "ShyftOff",
-      "company_logo": "https://remotive.com/job/2091171/logo",
-      "category": "tech",
-      "location": "USA",
-      "type": "Remote",
-      "salary": "$14 - $20/hour",
-      "published_at": "2026-11-11T09:11:58",
-      "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
-      "tags": [
-        "video",
-        "healthcare",
-        "retail",
-        "onboarding"
-      ],
-      "description": "Work From Home. Pick Your Schedule. Get Paid Weekly. Welcome to ShyftOff!Tired of traditional jobs that expect you to build your life around a fixed schedule? A...",
-      "verified": true,
-      "source": "Remotive Verified"
-    },
-    {
       "id": "remotive-2091136",
       "title": "Senior React Full-stack Developer",
       "company": "Lemon.io",
@@ -352,278 +331,275 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-senior-business-development-and-sales-manager-dach-region-berlin-234295",
-      "title": "Senior Business Development and Sales Manager (DACH Region)",
-      "company": "ITM Power",
+      "id": "arbeit-senior-mechanical-engineer-i-kassel-hesse-416737",
+      "title": "Senior Mechanical Engineer I",
+      "company": "Axon",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
+      "location": "Kassel, Hesse",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-11T12:55:22.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/axon/senior-mechanical-engineer-i-kassel-hesse-416737",
+      "tags": [
+        "2024 Dedrone R&D"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h4&gt;&lt;strong&gt;Join Axon and be a Force for Good.&lt;/strong&gt;&lt;/h4&gt;\n&lt;p&gt;At Axon, we’re on a mis...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-senior-partner-manager-alliances-dach-129453",
+      "title": "Senior Partner Manager - Alliances (DACH)",
+      "company": "Datadog",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Remote",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T12:01:09.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/itm-power/senior-business-development-and-sales-manager-dach-region-berlin-234295",
+      "published_at": "2026-12-11T12:55:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-senior-partner-manager-alliances-dach-129453",
       "tags": [
-        "Remote",
-        "Business Development"
+        "Channels & Alliances"
       ],
-      "description": "Senior Business Development and Sales Manager (DACH Region)ITM PowerLocation: DACH RegionAbout ITM PowerITM is at the forefront of the green hydrogen industry, ...",
+      "description": "&lt;p&gt;As a Senior Cloud Alliance Manager, you will lead and expand our Regional Strategic Partnership with key Cloud Providers. In this role, you will be res...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-product-manager-ki-fur-steuerkanzleien-all-genders-100-homeoffice-berlin-342800",
-      "title": "Product Manager KI für Steuerkanzleien (all genders) - 100% Homeoffice",
-      "company": "fino data services GmbH",
+      "id": "arbeit-remote-director-enterprise-sales-germany-42987",
+      "title": "Director, Enterprise Sales (Germany)",
+      "company": "Datadog",
       "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
+      "category": "marketing",
+      "location": "Remote",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T11:00:47.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/fino-data-services-gmbh/product-manager-ki-fur-steuerkanzleien-all-genders-100-homeoffice-berlin-342800",
+      "published_at": "2026-12-11T12:55:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-director-enterprise-sales-germany-42987",
       "tags": [
-        "Remote",
-        "Product Management"
+        "Enterprise Sales"
       ],
-      "description": "Dein Team:Menschen, die etwas bewegen wollen, ziehen Menschen an, die etwas bewegen wollen. Bei der fino data services arbeitest du mit Menschen, die neugierig ...",
+      "description": "&lt;p&gt;Our Director, Enterprise Sales will provide strategy, mentorship, and guidance for a team of Enterprise Sales Executives who are responsible for drivin...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-berater-fur-kundenprojekte-berlin-159577",
-      "title": "Berater für Kundenprojekte (m/w/d)",
-      "company": "Administration Intelligence AG",
+      "id": "arbeit-senior-consultant-sap-mdm-master-data-management-heidelberg-495299",
+      "title": "(Senior) Consultant SAP MDM (m/w/d) Master Data Management",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-11T12:51:33.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-mdm-master-data-management-heidelberg-495299",
+      "tags": [
+        "Master Data Management"
+      ],
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen voran...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-manager-principal-sap-mdm-heidelberg-315532",
+      "title": "Manager / Principal SAP MDM (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-11T12:51:33.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/manager-principal-sap-mdm-heidelberg-315532",
+      "tags": [
+        "Master Data Management"
+      ],
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen voran...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-werkstudent-transformation-management-kommunikation-munchen-184056",
+      "title": "Werkstudent - Transformation Management & Kommunikation (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "München, Bayern, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-11T12:51:33.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/werkstudent-transformation-management-kommunikation-munchen-184056",
+      "tags": [
+        "Transformation Management"
+      ],
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen voran...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-sap-successfactors-consultant-compensation-performance-goals-heidelberg-233800",
+      "title": "(Senior) SAP SuccessFactors Consultant – Compensation / Performance & Goals (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-11T12:51:33.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-successfactors-consultant-compensation-performance-goals-heidelberg-233800",
+      "tags": [
+        "HCM"
+      ],
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen voran...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-werkstudent-marketing-meppen-24963",
+      "title": "Werkstudent Marketing (w/m/d)",
+      "company": "enomyc GmbH",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Meppen, Niedersachsen, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-11T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enomyc-gmbh/werkstudent-marketing-meppen-24963",
+      "tags": [
+        "Marketing"
+      ],
+      "description": "Dein VerantwortungsbereichGestalte mit uns die Zukunft des Marketings und entwickle kreative Lösungen:Content-Erstellung und Social Media Management:Verfassen, ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-senior-sap-consultant-germany-berlin-281393",
+      "title": "Senior SAP Consultant - Germany",
+      "company": "Yopeso Romania SRL",
+      "company_logo": "",
+      "category": "finance",
+      "location": "Remote job",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-11T12:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/yopeso-romania-srl/remote-senior-sap-consultant-germany-berlin-281393",
+      "tags": [
+        "Finance",
+        "Remote"
+      ],
+      "description": "Yopeso has been developing a diverse range of software products, from large-scale applications to smaller solutions, for 20 years. With a growing team of over 3...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-accounting-manager-accounts-payable-all-genders-216492",
+      "title": "Accounting Manager – Accounts Payable (all genders)",
+      "company": "Glow25",
+      "company_logo": "",
+      "category": "finance",
+      "location": "Remote - Germany Only",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-11T12:40:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/glow25/remote-accounting-manager-accounts-payable-all-genders-216492",
+      "tags": [
+        "Finance / Legal / BI"
+      ],
+      "description": "Willkommen bei Glow25!Wir sind ein dynamisches Berliner Beauty- und Pro-Aging-Unternehmen. Unsere Mission: Glow-Momente, die bleiben.Bei uns funktioniert Zahlen...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-graphene-photonics-device-reliability-testing-engineer-aachen-489178",
+      "title": "Graphene Photonics Device Reliability Testing Engineer (f/m/d)",
+      "company": "Black Semiconductor GmbH",
+      "company_logo": "",
+      "category": "design",
+      "location": "Aachen, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-11T12:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/graphene-photonics-device-reliability-testing-engineer-aachen-489178",
+      "tags": [
+        "Design Enablement"
+      ],
+      "description": "About usWe see the semiconductor industry as a realm of possibility. We see opportunity. We see the profound impact that our graphene solutions will have in tra...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-director-of-customer-programs-berlin-232575",
+      "title": "Director of Customer Programs",
+      "company": "SoSafe",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T11:00:47.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/administration-intelligence-ag/berater-fur-kundenprojekte-berlin-159577",
+      "published_at": "2026-12-11T12:40:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/sosafe/director-of-customer-programs-berlin-232575",
       "tags": [
-        "Consulting",
-        "Engineering"
+        "Customer Success"
       ],
-      "description": "Die Prof. Thome Gruppe vereint seit über zwei Jahrzehnten ein starkes Netzwerk an Kompe­ten­zen in Systemanalyse, Softwareent­wicklung und Beratung. Die sieben ...",
+      "description": "SoSafe has the ambition to become the leading human risk management provider in Europe. Our award-winning awareness platform triggers behavioural change by prov...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-ausbildung-zum-fachinformatiker-fur-systemintegration-krefeld-24938",
-      "title": "Ausbildung zum Fachinformatiker für Systemintegration (m/w/d)",
-      "company": "think about IT GmbH",
+      "id": "arbeit-general-counsel-cologne-51269",
+      "title": "General Counsel",
+      "company": "SoSafe",
       "company_logo": "",
-      "category": "tech",
-      "location": "Krefeld",
+      "category": "finance",
+      "location": "Cologne",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T11:00:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/think-about-it-gmbh/ausbildung-zum-fachinformatiker-fur-systemintegration-krefeld-24938",
+      "published_at": "2026-12-11T12:40:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/sosafe/general-counsel-cologne-51269",
       "tags": [
-        "System and Network Administration"
+        "Finance"
       ],
-      "description": "Über unsBei INCAS streben wir danach, eine dynamische und zukunftsorientierte Arbeitskultur zu schaffen, in der Talente die Freiheit haben, ihre Kreativität und...",
+      "description": "SoSafe has the ambition to become the leading human risk management provider in Europe. Our award-winning awareness platform triggers behavioural change by prov...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-kundenberater-filiale-waldstadt-mit-einem-arbeitszeitumfang-von-70-bis-100-karlsruhe-453892",
-      "title": "Kundenberater Filiale Waldstadt mit einem Arbeitszeitumfang von 70% bis 100% (m/w/d)",
-      "company": "Sparkasse Karlsruhe",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Karlsruhe",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T11:00:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sparkasse-karlsruhe/kundenberater-filiale-waldstadt-mit-einem-arbeitszeitumfang-von-70-bis-100-karlsruhe-453892",
-      "tags": [
-        "Private Banking"
-      ],
-      "description": "Mit einer Bilanzsumme von über 12 Mrd. €, ca. 1.300 Mitarbeitenden und einer über 213-jährigen Unternehmensgeschichte sind wir eines der größten und das älteste...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-technischer-redakteur-munich-320730",
-      "title": "Technischer Redakteur (m/w/d)",
-      "company": "MY Humancapital GmbH",
+      "id": "arbeit-store-manager-munich-462355",
+      "title": "Store Manager (w/m/d)",
+      "company": "Mmaah Berlin GmbH",
       "company_logo": "",
       "category": "tech",
       "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T11:00:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/technischer-redakteur-munich-320730",
+      "published_at": "2026-12-11T12:30:51.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/mmaah-berlin-gmbh/store-manager-munich-462355",
       "tags": [
-        "Technical Documentation"
+        "Management",
+        "Team Leader"
       ],
-      "description": "Für unser Partnerunternehmen in München suchen wir Sie zum nächstmöglichen Zeitpunkt als Technischer Redakteur (m/w/d). Es erwartet Sie ein engagiertes Team mit...",
+      "description": "📍 Location: Munich (On-Site)🕒 Hours: Full time, 40 hours per week🍜 Let's build the most popular Korean fast food player in Europe together!About MmaahMmaah i...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-tech-lead-fur-ein-mobility-startup-berlin-122241",
-      "title": "Tech Lead (w/m/d) für ein Mobility Startup",
-      "company": "Future Energy Ventures",
+      "id": "arbeit-campaign-manager-remote-full-time-or-part-time-80-berlin-66124",
+      "title": "Campaign Manager Remote/ Full Time or Part-Time (80%) (m/f/d)",
+      "company": "Stenon GmbH",
       "company_logo": "",
-      "category": "tech",
+      "category": "marketing",
       "location": "Berlin",
-      "type": "Full Time",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T11:00:45.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/future-energy-ventures/tech-lead-fur-ein-mobility-startup-berlin-122241",
+      "published_at": "2026-12-11T12:30:51.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/stenon-gmbh/campaign-manager-remote-full-time-or-part-time-80-berlin-66124",
       "tags": [
-        "Software Development"
+        "Remote",
+        "Online Marketing"
       ],
-      "description": "Für eines unserer Portfolio-Startups suchen wir einen erfahrenen Tech Lead (m/w/d). Das Unternehmen ist im Mobility Bereich tätig. Mehr Details teilen wir gerne...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-operations-specialist-niddatal-375898",
-      "title": "Operations Specialist (m/w/d)",
-      "company": "ELMI Power GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Niddatal",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T11:00:45.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/elmi-power-gmbh/operations-specialist-niddatal-375898",
-      "tags": [
-        "Accounts Receivable"
-      ],
-      "description": "Über ELMI:ELMI ist ein Technologieunternehmen für batteriegestützte Ultra-Schnellladestationen. Wir bringen ultraschnelles Laden dorthin, wo das Stromnetz eigen...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-datenanalystin-fur-verteilungsanalysen-und-haushaltspolitik-berlin-312393",
-      "title": "Datenanalyst:in für Verteilungsanalysen und Haushaltspolitik",
-      "company": "Zukunft KlimaSozial ZKS gGmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T11:00:45.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/zukunft-klimasozial-zks-ggmbh/datenanalystin-fur-verteilungsanalysen-und-haushaltspolitik-berlin-312393",
-      "tags": [
-        "Data Scientist"
-      ],
-      "description": "Zur Verstärkung unseres Teams suchen wir zum 1. März 2027 eine:nDatenanalyst:in für Verteilungsanalysen und Haushaltspolitik (m/w/d)Über unsZukunft KlimaSozial ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-customer-support-auf-werkstudenten-basis-15-20-stunden-delmenhorst-390432",
-      "title": "Customer Support (m/w/d) auf Werkstudenten-Basis | 15-20 Stunden",
-      "company": "Vision Brand House GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Delmenhorst",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T10:30:59.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/vision-brand-house-gmbh/customer-support-auf-werkstudenten-basis-15-20-stunden-delmenhorst-390432",
-      "tags": [
-        "Customer Service"
-      ],
-      "description": "Du möchtest nicht nur Kundenanfragen beantworten, sondern aktiv mitgestalten, wie Kunden unsere Brands erleben?Als Werkstudent im Customer Support (m/w/d) bei d...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-mitarbeiter-kundenbetreuung-datenerfassung-teilzeit-minijob-vollzeit-cham-64963",
-      "title": "Mitarbeiter (m/w/d) Kundenbetreuung & Datenerfassung (Teilzeit / Minijob / Vollzeit)",
-      "company": "Dein Finanzmanagment",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Cham",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T10:30:59.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/dein-finanzmanagment/mitarbeiter-kundenbetreuung-datenerfassung-teilzeit-minijob-vollzeit-cham-64963",
-      "tags": [
-        "Customer Service"
-      ],
-      "description": "Wir sind ein Dienstleistungsunternehmen im Bereich Kostenoptimierung und Mandantenbetreuung. Unser Fokus liegt darauf, Privatpersonen dabei zu unterstützen, ihr...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-customer-support-auf-werkstudenten-basis-15-20-stunden-oldenburg-316597",
-      "title": "Customer Support (m/w/d) auf Werkstudenten-Basis | 15-20 Stunden",
-      "company": "Vision Brand House GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Oldenburg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T10:30:58.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/vision-brand-house-gmbh/customer-support-auf-werkstudenten-basis-15-20-stunden-oldenburg-316597",
-      "tags": [
-        "Customer Service"
-      ],
-      "description": "Du möchtest nicht nur Kundenanfragen beantworten, sondern aktiv mitgestalten, wie Kunden unsere Brands erleben?Als Werkstudent im Customer Support (m/w/d) bei d...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-sps-softwareentwickler-rockwell-automation-crailsheim-146863",
-      "title": "SPS-Softwareentwickler (m/w/d) Rockwell Automation",
-      "company": "cigus GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Crailsheim",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T10:20:10.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cigus-gmbh/sps-softwareentwickler-rockwell-automation-crailsheim-146863",
-      "tags": [
-        "Engineering",
-        "master's degree"
-      ],
-      "description": "Hochtechnologie und Innovation...…aktiv mitgestalten und vorantreiben – für diese Position suchen wir eine engagierte Persönlichkeit (m/w/d), die mit Ideenreich...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-professional-backend-developer-wurzburg-2428",
-      "title": "Professional Backend Developer (w/m/d)",
-      "company": "Plunet GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Würzburg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T10:00:52.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/plunet-gmbh/professional-backend-developer-wurzburg-2428",
-      "tags": [
-        "Software Development"
-      ],
-      "description": "Wer Du bist\nDu hast 3-5 Jahre Erfahrung im Java-Stack und beherrschst Spring Boot souverän. Du entwickelst komplexe Features eigenständig von der Konzeption bis...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-praxissemester-praktikum-im-bereich-elektroplanung-dettelbach-278359",
-      "title": "Praxissemester/Praktikum im Bereich Elektroplanung",
-      "company": "DriveCon GmbH",
-      "company_logo": "",
-      "category": "design",
-      "location": "Dettelbach",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-10T10:00:52.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/drivecon-gmbh/praxissemester-praktikum-im-bereich-elektroplanung-dettelbach-278359",
-      "tags": [
-        "Building",
-        "Supply",
-        "Safety Services Engineering"
-      ],
-      "description": "Student (m/w/d) Bachelor/Master of Engineering Elektrotechnik oder Mechatronik oder Wirtschaftsingenieurwesen mit entsprechender Fachrichtung\nBei uns bist du ni...",
+      "description": "About Stenon GmbHFounded in 2018 and headquartered in Potsdam, Germany, Stenon pioneered the world’s leading real-time soil data infrastructure—replacing weeks-...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
