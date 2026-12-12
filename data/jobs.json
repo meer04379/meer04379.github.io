@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T13:57:41.341Z",
-  "total_count": 31,
+  "updated_at": "2026-12-12T13:55:13.948Z",
+  "total_count": 30,
   "jobs": [
     {
       "id": "govt-ssc-cgl",
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-11T13:57:41.341Z",
+      "published_at": "2026-12-12T13:55:13.948Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-11T13:57:41.341Z",
+      "published_at": "2026-12-12T13:55:13.948Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-11T13:57:41.341Z",
+      "published_at": "2026-12-12T13:55:13.948Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -61,6 +61,27 @@
       "description": "Recruitment of Junior Engineers in Civil, Electrical, Mechanical and IT cadres.",
       "verified": true,
       "source": "Railway Recruitment"
+    },
+    {
+      "id": "remotive-2091171",
+      "title": "Customer Service Representative",
+      "company": "ShyftOff",
+      "company_logo": "https://remotive.com/job/2091171/logo",
+      "category": "tech",
+      "location": "USA",
+      "type": "Remote",
+      "salary": "$14 - $20/hour",
+      "published_at": "2026-12-11T00:45:48",
+      "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
+      "tags": [
+        "video",
+        "healthcare",
+        "retail",
+        "onboarding"
+      ],
+      "description": "Work From Home. Pick Your Schedule. Get Paid Weekly. Welcome to ShyftOff!Tired of traditional jobs that expect you to build your life around a fixed schedule? A...",
+      "verified": true,
+      "source": "Remotive Verified"
     },
     {
       "id": "remotive-2086540",
@@ -268,27 +289,6 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-1680495",
-      "title": "Remote Office Assistant",
-      "company": "Coalition Technologies ",
-      "company_logo": "https://remotive.com/job/1680495/logo",
-      "category": "marketing",
-      "location": "Worldwide",
-      "type": "Remote",
-      "salary": "$35,3k- $52k",
-      "published_at": "2026-11-11T20:17:48",
-      "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
-      "tags": [
-        "CSS",
-        "excel",
-        "frontend",
-        "git"
-      ],
-      "description": "Coalition Technologies is seeking a reliable, detail-oriented, and highly organized Remote Office Assistant to support administrative, bookkeeping, billing, rep...",
-      "verified": true,
-      "source": "Remotive Verified"
-    },
-    {
       "id": "remotive-2091137",
       "title": "Senior Data Engineer",
       "company": "Lemon.io",
@@ -310,296 +310,272 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2091136",
-      "title": "Senior React Full-stack Developer",
-      "company": "Lemon.io",
-      "company_logo": "https://remotive.com/job/2091136/logo",
-      "category": "tech",
-      "location": "LATAM, Europe, USA, Canada, APAC",
-      "type": "Remote",
-      "salary": "Competitive / Best in Industry",
-      "published_at": "2026-11-10T14:25:05",
-      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136",
-      "tags": [
-        ".Net",
-        "android",
-        "AWS",
-        "azure"
-      ],
-      "description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing thi...",
-      "verified": true,
-      "source": "Remotive Verified"
-    },
-    {
-      "id": "arbeit-senior-mechanical-engineer-i-kassel-hesse-416737",
-      "title": "Senior Mechanical Engineer I",
-      "company": "Axon",
+      "id": "arbeit-softwarepaketierer-remote-363306",
+      "title": "Softwarepaketierer (m/w/d) - Remote",
+      "company": "Sitsgroup",
       "company_logo": "",
       "category": "tech",
-      "location": "Kassel, Hesse",
+      "location": "Europe/Global",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-11T12:55:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/axon/senior-mechanical-engineer-i-kassel-hesse-416737",
+      "published_at": "2026-12-12T12:55:35.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/sitsgroup/softwarepaketierer-remote-363306",
       "tags": [
-        "2024 Dedrone R&D"
+        "Consulting"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h4&gt;&lt;strong&gt;Join Axon and be a Force for Good.&lt;/strong&gt;&lt;/h4&gt;\n&lt;p&gt;At Axon, we’re on a mis...",
+      "description": "&lt;p&gt;Willst Du, dass Deine Arbeit eine echte Bedeutung &amp;amp; spürbare Auswirkung für uns als Gesellschaft hat? Hast Du Lust mit einem großartigen Team e...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-senior-partner-manager-alliances-dach-129453",
-      "title": "Senior Partner Manager - Alliances (DACH)",
-      "company": "Datadog",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-11T12:55:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-senior-partner-manager-alliances-dach-129453",
-      "tags": [
-        "Channels & Alliances"
-      ],
-      "description": "&lt;p&gt;As a Senior Cloud Alliance Manager, you will lead and expand our Regional Strategic Partnership with key Cloud Providers. In this role, you will be res...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-director-enterprise-sales-germany-42987",
-      "title": "Director, Enterprise Sales (Germany)",
-      "company": "Datadog",
+      "id": "arbeit-senior-brand-marketing-manager-spanish-speaking-hq-berlin-bergmannstr-214bergmannstr-108368",
+      "title": "Senior Brand Marketing Manager (f/m/x) - Spanish speaking",
+      "company": "Auto1Group",
       "company_logo": "",
       "category": "marketing",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-11T12:55:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-director-enterprise-sales-germany-42987",
-      "tags": [
-        "Enterprise Sales"
-      ],
-      "description": "&lt;p&gt;Our Director, Enterprise Sales will provide strategy, mentorship, and guidance for a team of Enterprise Sales Executives who are responsible for drivin...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-consultant-sap-mdm-master-data-management-heidelberg-495299",
-      "title": "(Senior) Consultant SAP MDM (m/w/d) Master Data Management",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-11T12:51:33.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-mdm-master-data-management-heidelberg-495299",
-      "tags": [
-        "Master Data Management"
-      ],
-      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen voran...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-manager-principal-sap-mdm-heidelberg-315532",
-      "title": "Manager / Principal SAP MDM (m/w/d)",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Heidelberg, Baden-Württemberg, Deutschland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-11T12:51:33.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/manager-principal-sap-mdm-heidelberg-315532",
-      "tags": [
-        "Master Data Management"
-      ],
-      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen voran...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-werkstudent-transformation-management-kommunikation-munchen-184056",
-      "title": "Werkstudent - Transformation Management & Kommunikation (m/w/d)",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "München, Bayern, Deutschland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-11T12:51:33.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/werkstudent-transformation-management-kommunikation-munchen-184056",
-      "tags": [
-        "Transformation Management"
-      ],
-      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen voran...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-sap-successfactors-consultant-compensation-performance-goals-heidelberg-233800",
-      "title": "(Senior) SAP SuccessFactors Consultant – Compensation / Performance & Goals (m/w/d)",
-      "company": "cbs Corporate Business Solutions GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Heidelberg, Baden-Württemberg, Deutschland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-11T12:51:33.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-successfactors-consultant-compensation-performance-goals-heidelberg-233800",
-      "tags": [
-        "HCM"
-      ],
-      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen voran...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-werkstudent-marketing-meppen-24963",
-      "title": "Werkstudent Marketing (w/m/d)",
-      "company": "enomyc GmbH",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Meppen, Niedersachsen, Deutschland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-11T12:51:28.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/enomyc-gmbh/werkstudent-marketing-meppen-24963",
+      "published_at": "2026-12-12T12:55:31.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-brand-marketing-manager-spanish-speaking-hq-berlin-bergmannstr-214bergmannstr-108368",
       "tags": [
         "Marketing"
       ],
-      "description": "Dein VerantwortungsbereichGestalte mit uns die Zukunft des Marketings und entwickle kreative Lösungen:Content-Erstellung und Social Media Management:Verfassen, ...",
+      "description": "&lt;p&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;AUTO1 Group&lt;/strong&gt; is Europe’s leading digital automotive platform, driving innovation and excellence in car ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-senior-sap-consultant-germany-berlin-281393",
-      "title": "Senior SAP Consultant - Germany",
-      "company": "Yopeso Romania SRL",
+      "id": "arbeit-senior-brand-marketing-manager-italian-speaking-hq-berlin-bergmannstr-214bergmannstr-461075",
+      "title": "Senior Brand Marketing Manager (f/m/x) - Italian speaking",
+      "company": "Auto1Group",
       "company_logo": "",
-      "category": "finance",
-      "location": "Remote job",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-11T12:51:28.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/yopeso-romania-srl/remote-senior-sap-consultant-germany-berlin-281393",
-      "tags": [
-        "Finance",
-        "Remote"
-      ],
-      "description": "Yopeso has been developing a diverse range of software products, from large-scale applications to smaller solutions, for 20 years. With a growing team of over 3...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-accounting-manager-accounts-payable-all-genders-216492",
-      "title": "Accounting Manager – Accounts Payable (all genders)",
-      "company": "Glow25",
-      "company_logo": "",
-      "category": "finance",
-      "location": "Remote - Germany Only",
+      "category": "marketing",
+      "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-11T12:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/glow25/remote-accounting-manager-accounts-payable-all-genders-216492",
+      "published_at": "2026-12-12T12:55:31.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-brand-marketing-manager-italian-speaking-hq-berlin-bergmannstr-214bergmannstr-461075",
       "tags": [
-        "Finance / Legal / BI"
+        "Marketing"
       ],
-      "description": "Willkommen bei Glow25!Wir sind ein dynamisches Berliner Beauty- und Pro-Aging-Unternehmen. Unsere Mission: Glow-Momente, die bleiben.Bei uns funktioniert Zahlen...",
+      "description": "&lt;p&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;AUTO1 Group&lt;/strong&gt; is Europe’s leading digital automotive platform, driving innovation and excellence in car ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-graphene-photonics-device-reliability-testing-engineer-aachen-489178",
-      "title": "Graphene Photonics Device Reliability Testing Engineer (f/m/d)",
-      "company": "Black Semiconductor GmbH",
+      "id": "arbeit-senior-brand-marketing-manager-german-speaking-hq-berlin-bergmannstr-214bergmannstr-299242",
+      "title": "Senior Brand Marketing Manager (f/m/x) - German speaking",
+      "company": "Auto1Group",
       "company_logo": "",
-      "category": "design",
-      "location": "Aachen, Germany",
+      "category": "marketing",
+      "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-11T12:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/graphene-photonics-device-reliability-testing-engineer-aachen-489178",
+      "published_at": "2026-12-12T12:55:31.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-brand-marketing-manager-german-speaking-hq-berlin-bergmannstr-214bergmannstr-299242",
       "tags": [
-        "Design Enablement"
+        "Marketing"
       ],
-      "description": "About usWe see the semiconductor industry as a realm of possibility. We see opportunity. We see the profound impact that our graphene solutions will have in tra...",
+      "description": "&lt;p&gt;&lt;strong&gt;AUTO1 Group&lt;/strong&gt; is Europe’s leading digital automotive platform, driving innovation and excellence in car retailing. Be part o...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-director-of-customer-programs-berlin-232575",
-      "title": "Director of Customer Programs",
-      "company": "SoSafe",
+      "id": "arbeit-senior-brand-marketing-manager-french-speaking-hq-berlin-bergmannstr-214bergmannstr-348869",
+      "title": "Senior Brand Marketing Manager (f/m/x) - French speaking",
+      "company": "Auto1Group",
       "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
+      "category": "marketing",
+      "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-11T12:40:10.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sosafe/director-of-customer-programs-berlin-232575",
+      "published_at": "2026-12-12T12:55:31.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-brand-marketing-manager-french-speaking-hq-berlin-bergmannstr-214bergmannstr-348869",
       "tags": [
-        "Customer Success"
+        "Marketing"
       ],
-      "description": "SoSafe has the ambition to become the leading human risk management provider in Europe. Our award-winning awareness platform triggers behavioural change by prov...",
+      "description": "&lt;p&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;AUTO1 Group&lt;/strong&gt; is Europe’s leading digital automotive platform, driving innovation and excellence in car ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-general-counsel-cologne-51269",
-      "title": "General Counsel",
-      "company": "SoSafe",
-      "company_logo": "",
-      "category": "finance",
-      "location": "Cologne",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-11T12:40:10.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sosafe/general-counsel-cologne-51269",
-      "tags": [
-        "Finance"
-      ],
-      "description": "SoSafe has the ambition to become the leading human risk management provider in Europe. Our award-winning awareness platform triggers behavioural change by prov...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-store-manager-munich-462355",
-      "title": "Store Manager (w/m/d)",
-      "company": "Mmaah Berlin GmbH",
+      "id": "arbeit-senior-rust-software-developer-runtime-services-team-munich-113569",
+      "title": "Senior Rust Software Developer (Runtime Services Team)",
+      "company": "workato",
       "company_logo": "",
       "category": "tech",
       "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-11T12:30:51.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/mmaah-berlin-gmbh/store-manager-munich-462355",
+      "published_at": "2026-12-12T12:55:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/workato/senior-rust-software-developer-runtime-services-team-munich-113569",
       "tags": [
-        "Management",
-        "Team Leader"
+        "Product & Engineering"
       ],
-      "description": "📍 Location: Munich (On-Site)🕒 Hours: Full time, 40 hours per week🍜 Let's build the most popular Korean fast food player in Europe together!About MmaahMmaah i...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h1 style=&quot;text-align: justify;&quot;&gt;&lt;strong&gt;About Workato&lt;/strong&gt;&lt;/h1&gt;\n&lt;p style=&q...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-campaign-manager-remote-full-time-or-part-time-80-berlin-66124",
-      "title": "Campaign Manager Remote/ Full Time or Part-Time (80%) (m/f/d)",
-      "company": "Stenon GmbH",
+      "id": "arbeit-senior-rust-software-developer-runtime-services-team-frankfurt-147379",
+      "title": "Senior Rust Software Developer (Runtime Services Team)",
+      "company": "workato",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Frankfurt",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-12T12:55:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/workato/senior-rust-software-developer-runtime-services-team-frankfurt-147379",
+      "tags": [
+        "Product & Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h1 style=&quot;text-align: justify;&quot;&gt;&lt;strong&gt;About Workato&lt;/strong&gt;&lt;/h1&gt;\n&lt;p style=&q...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-rust-software-developer-runtime-services-team-berlin-137124",
+      "title": "Senior Rust Software Developer (Runtime Services Team)",
+      "company": "workato",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-12T12:55:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/workato/senior-rust-software-developer-runtime-services-team-berlin-137124",
+      "tags": [
+        "Product & Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h1 style=&quot;text-align: justify;&quot;&gt;&lt;strong&gt;About Workato&lt;/strong&gt;&lt;/h1&gt;\n&lt;p style=&q...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-account-executive-commercial-134829",
+      "title": "Account Executive, Commercial",
+      "company": "vercel",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Europe/Global",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-12T12:55:24.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/vercel/account-executive-commercial-134829",
+      "tags": [
+        "Account Executive"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;About Vercel:&lt;/h2&gt;\n&lt;p&gt;&lt;span data-sheets-root=&quot;1&quot;&gt;Vercel is the agentic infrastr...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-enterprise-account-executive-retail-travel-logistics-ttl-470497",
+      "title": "Enterprise Account Executive – Retail, Travel & Logistics (TTL)",
+      "company": "UiPath",
       "company_logo": "",
       "category": "marketing",
-      "location": "Berlin",
-      "type": "Remote",
+      "location": "Remote-Germany",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-11T12:30:51.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/stenon-gmbh/campaign-manager-remote-full-time-or-part-time-80-berlin-66124",
+      "published_at": "2026-12-12T12:40:15.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/uipath/remote-enterprise-account-executive-retail-travel-logistics-ttl-470497",
       "tags": [
-        "Remote",
-        "Online Marketing"
+        "Sales"
       ],
-      "description": "About Stenon GmbHFounded in 2018 and headquartered in Potsdam, Germany, Stenon pioneered the world’s leading real-time soil data infrastructure—replacing weeks-...",
+      "description": "Life at UiPathThe people at UiPath believe in the transformative power of automation to change how the world works. We’re committed to creating category-leading...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-junior-artist-manager-influencer-manager-mulheim-263417",
+      "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
+      "company": "Lionflence",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Mülheim",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-12T12:30:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-mulheim-263417",
+      "tags": [
+        "Social Media Manager"
+      ],
+      "description": "Was wir Dir bieten:\n\nEine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-artist-manager-influencer-manager-mulheim-339951",
+      "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
+      "company": "Lionflence",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Mülheim",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-12T12:30:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-mulheim-339951",
+      "tags": [
+        "Social Media Manager"
+      ],
+      "description": "Was wir Dir bieten:\n\nEine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-artist-manager-influencer-manager-mulheim-139285",
+      "title": "Artist Manager / Influencer Manager (m/w/d)",
+      "company": "Lionflence",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Mülheim",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-12T12:30:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-mulheim-139285",
+      "tags": [
+        "Social Media Manager"
+      ],
+      "description": "Was wir Dir bieten:Eine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer M...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-junior-artist-manager-influencer-manager-berlin-56894",
+      "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
+      "company": "Lionflence",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-12T12:30:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-56894",
+      "tags": [
+        "Social Media Manager"
+      ],
+      "description": "Was wir Dir bieten:\n\nEine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-artist-manager-influencer-manager-berlin-139212",
+      "title": "Artist Manager / Influencer Manager (m/w/d)",
+      "company": "Lionflence",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-12T12:30:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-139212",
+      "tags": [
+        "Social Media Manager"
+      ],
+      "description": "Was wir Dir bieten:Eine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer M...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
