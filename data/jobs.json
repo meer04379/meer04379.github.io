@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T13:55:13.948Z",
+  "updated_at": "2026-12-13T11:59:22.106Z",
   "total_count": 30,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-12T13:55:13.948Z",
+      "published_at": "2026-12-13T11:59:22.106Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-12T13:55:13.948Z",
+      "published_at": "2026-12-13T11:59:22.106Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-12T13:55:13.948Z",
+      "published_at": "2026-12-13T11:59:22.106Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -61,6 +61,27 @@
       "description": "Recruitment of Junior Engineers in Civil, Electrical, Mechanical and IT cadres.",
       "verified": true,
       "source": "Railway Recruitment"
+    },
+    {
+      "id": "remotive-1680495",
+      "title": "Remote Office Assistant",
+      "company": "Coalition Technologies ",
+      "company_logo": "https://remotive.com/job/1680495/logo",
+      "category": "marketing",
+      "location": "Worldwide",
+      "type": "Remote",
+      "salary": "$35,3k- $52k",
+      "published_at": "2026-12-11T20:18:13",
+      "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+      "tags": [
+        "CSS",
+        "excel",
+        "frontend",
+        "git"
+      ],
+      "description": "Coalition Technologies is seeking a reliable, detail-oriented, and highly organized Remote Office Assistant to support administrative, bookkeeping, billing, rep...",
+      "verified": true,
+      "source": "Remotive Verified"
     },
     {
       "id": "remotive-2091171",
@@ -289,293 +310,272 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2091137",
-      "title": "Senior Data Engineer",
-      "company": "Lemon.io",
-      "company_logo": "https://remotive.com/job/2091137/logo",
+      "id": "arbeit-customer-success-manager-besigheim-183875",
+      "title": "Customer Success Manager (m/w/d)",
+      "company": "YUVENDA",
+      "company_logo": "",
       "category": "tech",
-      "location": "LATAM, Europe, USA, Canada, APAC",
+      "location": "Besigheim",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-13T10:30:55.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/yuvenda/customer-success-manager-besigheim-183875",
+      "tags": [
+        "Customer Service"
+      ],
+      "description": "Besigheim, Deutschland (hybrid) · Unbefristeter Arbeitsvertrag · Kategorie: Key Account & Account ManagementMach unsere Kunden erfolgreich: in der Backstube, am...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-senior-sap-abap-developer-architect-product-development-berlin-202108",
+      "title": "(Senior) SAP ABAP Developer/Architect – Product Development (m/w/d)",
+      "company": "Natuvion GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Remote job",
       "type": "Remote",
-      "salary": "Competitive / Best in Industry",
-      "published_at": "2026-11-11T18:39:59",
-      "url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-13T09:32:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-abap-developer-architect-product-development-berlin-202108",
       "tags": [
-        ".Net",
-        "android",
-        "apache",
-        "AWS"
+        "Product Development",
+        "Remote"
       ],
-      "description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing thi...",
+      "description": "Als (Senior) SAP ABAP Developer/Architect – Produktentwicklung (m/w/d) gestaltest du die Zukunft unserer Produktfamilie und Transformationsplattform Natuvion DC...",
       "verified": true,
-      "source": "Remotive Verified"
+      "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-softwarepaketierer-remote-363306",
-      "title": "Softwarepaketierer (m/w/d) - Remote",
-      "company": "Sitsgroup",
+      "id": "arbeit-werkstudent-projektentwicklung-photovoltaik-berlijn-284006",
+      "title": "Werkstudent (m/w/d) Projektentwicklung Photovoltaik",
+      "company": "Novar Nederland BV",
       "company_logo": "",
       "category": "tech",
-      "location": "Europe/Global",
+      "location": "Berlijn, Berlijn, Duitsland",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T12:55:35.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sitsgroup/softwarepaketierer-remote-363306",
+      "published_at": "2026-12-13T09:32:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/novar-nederland-bv/werkstudent-projektentwicklung-photovoltaik-berlijn-284006",
       "tags": [
-        "Consulting"
+        "Germany"
       ],
-      "description": "&lt;p&gt;Willst Du, dass Deine Arbeit eine echte Bedeutung &amp;amp; spürbare Auswirkung für uns als Gesellschaft hat? Hast Du Lust mit einem großartigen Team e...",
+      "description": "Hybrid:&nbsp;20 p.WCompany: Novar Germany GmbHLocation: Berlin / Leuchtenbergring  Deine AufgabenDu unterstützt uns bei der Recherche und Identifikation potenzi...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-brand-marketing-manager-spanish-speaking-hq-berlin-bergmannstr-214bergmannstr-108368",
-      "title": "Senior Brand Marketing Manager (f/m/x) - Spanish speaking",
-      "company": "Auto1Group",
+      "id": "arbeit-software-consultant-sicherheitstechnik-leinfelden-echterdingen-204148",
+      "title": "Software Consultant (m/w/d) – Sicherheitstechnik",
+      "company": "Primion Technology GmbH",
       "company_logo": "",
-      "category": "marketing",
-      "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
+      "category": "tech",
+      "location": "Leinfelden-Echterdingen, Baden-Württemberg, Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T12:55:31.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-brand-marketing-manager-spanish-speaking-hq-berlin-bergmannstr-214bergmannstr-108368",
+      "published_at": "2026-12-13T09:32:00.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/primion-technology-gmbh/software-consultant-sicherheitstechnik-leinfelden-echterdingen-204148",
       "tags": [
-        "Marketing"
+        "Project Operations Süden"
       ],
-      "description": "&lt;p&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;AUTO1 Group&lt;/strong&gt; is Europe’s leading digital automotive platform, driving innovation and excellence in car ...",
+      "description": "Protect what matters.&nbsp;Primion Technology ist globaler Lösungsanbieter und Marktführer für Converged Security Solutions und Workforce Management.&nbsp;Seit ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-brand-marketing-manager-italian-speaking-hq-berlin-bergmannstr-214bergmannstr-461075",
-      "title": "Senior Brand Marketing Manager (f/m/x) - Italian speaking",
-      "company": "Auto1Group",
+      "id": "arbeit-assistenz-der-geschaftsfuhrung-founders-associate-reichartshausen-81225",
+      "title": "Assistenz der Geschäftsführung / Founder's Associate (m/w/d)",
+      "company": "Peters und Partner",
       "company_logo": "",
-      "category": "marketing",
-      "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
-      "type": "Full Time",
+      "category": "tech",
+      "location": "Reichartshausen",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T12:55:31.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-brand-marketing-manager-italian-speaking-hq-berlin-bergmannstr-214bergmannstr-461075",
+      "published_at": "2026-12-13T09:30:53.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/peters-und-partner/assistenz-der-geschaftsfuhrung-founders-associate-reichartshausen-81225",
       "tags": [
-        "Marketing"
+        "Remote",
+        "Business Operations"
       ],
-      "description": "&lt;p&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;AUTO1 Group&lt;/strong&gt; is Europe’s leading digital automotive platform, driving innovation and excellence in car ...",
+      "description": "Remote von überall auf der Welt, direkt an der Seite von zwei Gründern, die schon über 20 Firmen aufgebaut haben.Über unsWir bauen Firmen um Menschen herum, die...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-brand-marketing-manager-german-speaking-hq-berlin-bergmannstr-214bergmannstr-299242",
-      "title": "Senior Brand Marketing Manager (f/m/x) - German speaking",
-      "company": "Auto1Group",
+      "id": "arbeit-defect-inspection-engineer-aachen-453982",
+      "title": "Defect Inspection Engineer (f/m/d)",
+      "company": "Black Semiconductor GmbH",
       "company_logo": "",
-      "category": "marketing",
-      "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
+      "category": "tech",
+      "location": "Aachen, Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T12:55:31.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-brand-marketing-manager-german-speaking-hq-berlin-bergmannstr-214bergmannstr-299242",
+      "published_at": "2026-12-13T06:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/defect-inspection-engineer-aachen-453982",
       "tags": [
-        "Marketing"
+        "Fab Management"
       ],
-      "description": "&lt;p&gt;&lt;strong&gt;AUTO1 Group&lt;/strong&gt; is Europe’s leading digital automotive platform, driving innovation and excellence in car retailing. Be part o...",
+      "description": "Your RoleAs a Defect Inspection Engineer/Expert, you will be responsible for ensuring the defect-free quality of semiconductor wafers using Automated Optical In...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-brand-marketing-manager-french-speaking-hq-berlin-bergmannstr-214bergmannstr-348869",
-      "title": "Senior Brand Marketing Manager (f/m/x) - French speaking",
-      "company": "Auto1Group",
+      "id": "arbeit-forward-deployed-engineer-all-genders-boblingen-256767",
+      "title": "Forward Deployed Engineer (all genders)",
+      "company": "Thorit",
       "company_logo": "",
-      "category": "marketing",
-      "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
+      "category": "tech",
+      "location": "Böblingen Headquater",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T12:55:31.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-brand-marketing-manager-french-speaking-hq-berlin-bergmannstr-214bergmannstr-348869",
+      "published_at": "2026-12-13T06:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/thorit/forward-deployed-engineer-all-genders-boblingen-256767",
       "tags": [
-        "Marketing"
+        "AI & Engineering Practice"
       ],
-      "description": "&lt;p&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;AUTO1 Group&lt;/strong&gt; is Europe’s leading digital automotive platform, driving innovation and excellence in car ...",
+      "description": "Forward Deployed Engineer (all genders)Thorit GmbH · Böblingen, Germany · Hybrid · Full-time · Available immediatelyAbout the RoleYou'll be the engineer on the ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-rust-software-developer-runtime-services-team-munich-113569",
-      "title": "Senior Rust Software Developer (Runtime Services Team)",
-      "company": "workato",
+      "id": "arbeit-basecamp-founder-in-residence-munich-175250",
+      "title": "Basecamp: Founder in Residence",
+      "company": "Tacto",
       "company_logo": "",
       "category": "tech",
       "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T12:55:28.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/workato/senior-rust-software-developer-runtime-services-team-munich-113569",
+      "published_at": "2026-12-13T03:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/tacto/basecamp-founder-in-residence-munich-175250",
       "tags": [
-        "Product & Engineering"
+        "Special Programs"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h1 style=&quot;text-align: justify;&quot;&gt;&lt;strong&gt;About Workato&lt;/strong&gt;&lt;/h1&gt;\n&lt;p style=&q...",
+      "description": "Build Tacto's next business.Bits are solved. Atoms are next. Europe's opportunity is to win Industrial AI.Tacto is perfectly positioned to bring AGI to manufact...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-rust-software-developer-runtime-services-team-frankfurt-147379",
-      "title": "Senior Rust Software Developer (Runtime Services Team)",
-      "company": "workato",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Frankfurt",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T12:55:28.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/workato/senior-rust-software-developer-runtime-services-team-frankfurt-147379",
-      "tags": [
-        "Product & Engineering"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h1 style=&quot;text-align: justify;&quot;&gt;&lt;strong&gt;About Workato&lt;/strong&gt;&lt;/h1&gt;\n&lt;p style=&q...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-rust-software-developer-runtime-services-team-berlin-137124",
-      "title": "Senior Rust Software Developer (Runtime Services Team)",
-      "company": "workato",
+      "id": "arbeit-principal-venture-development-manager-berlin-395371",
+      "title": "Principal Venture Development Manager (w/m/d)",
+      "company": "Enpal",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T12:55:28.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/workato/senior-rust-software-developer-runtime-services-team-berlin-137124",
+      "published_at": "2026-12-13T03:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/principal-venture-development-manager-berlin-395371",
       "tags": [
-        "Product & Engineering"
+        "Installation PV"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h1 style=&quot;text-align: justify;&quot;&gt;&lt;strong&gt;About Workato&lt;/strong&gt;&lt;/h1&gt;\n&lt;p style=&q...",
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-account-executive-commercial-134829",
-      "title": "Account Executive, Commercial",
-      "company": "vercel",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Europe/Global",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T12:55:24.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/vercel/account-executive-commercial-134829",
-      "tags": [
-        "Account Executive"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;About Vercel:&lt;/h2&gt;\n&lt;p&gt;&lt;span data-sheets-root=&quot;1&quot;&gt;Vercel is the agentic infrastr...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-enterprise-account-executive-retail-travel-logistics-ttl-470497",
-      "title": "Enterprise Account Executive – Retail, Travel & Logistics (TTL)",
-      "company": "UiPath",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Remote-Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T12:40:15.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/uipath/remote-enterprise-account-executive-retail-travel-logistics-ttl-470497",
-      "tags": [
-        "Sales"
-      ],
-      "description": "Life at UiPathThe people at UiPath believe in the transformative power of automation to change how the world works. We’re committed to creating category-leading...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-junior-artist-manager-influencer-manager-mulheim-263417",
-      "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
-      "company": "Lionflence",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Mülheim",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T12:30:38.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-mulheim-263417",
-      "tags": [
-        "Social Media Manager"
-      ],
-      "description": "Was wir Dir bieten:\n\nEine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-artist-manager-influencer-manager-mulheim-339951",
-      "title": "Senior Artist Manager / Influencer Manager (m/w/d)",
-      "company": "Lionflence",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Mülheim",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T12:30:38.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-mulheim-339951",
-      "tags": [
-        "Social Media Manager"
-      ],
-      "description": "Was wir Dir bieten:\n\nEine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-artist-manager-influencer-manager-mulheim-139285",
-      "title": "Artist Manager / Influencer Manager (m/w/d)",
-      "company": "Lionflence",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Mülheim",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T12:30:38.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-mulheim-139285",
-      "tags": [
-        "Social Media Manager"
-      ],
-      "description": "Was wir Dir bieten:Eine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer M...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-junior-artist-manager-influencer-manager-berlin-56894",
-      "title": "Junior Artist Manager / Influencer Manager (m/w/d)",
-      "company": "Lionflence",
+      "id": "arbeit-growth-development-manager-new-venture-berlin-79202",
+      "title": "Growth Development Manager - New Venture  (w/m/d)",
+      "company": "Enpal",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T12:30:38.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-56894",
+      "published_at": "2026-12-13T03:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/growth-development-manager-new-venture-berlin-79202",
       "tags": [
-        "Social Media Manager"
+        "Headquarter Growth"
       ],
-      "description": "Was wir Dir bieten:\n\nEine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer...",
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-artist-manager-influencer-manager-berlin-139212",
-      "title": "Artist Manager / Influencer Manager (m/w/d)",
-      "company": "Lionflence",
+      "id": "arbeit-account-director-central-banks-regulators-emea-147289",
+      "title": "Account Director, Central Banks & Regulators (EMEA)",
+      "company": "TRM Labs",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
+      "location": "EMEA",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-12T12:30:38.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-139212",
+      "published_at": "2026-12-13T03:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/trm-labs/account-director-central-banks-regulators-emea-147289",
       "tags": [
-        "Social Media Manager"
+        "Go-To-Market"
       ],
-      "description": "Was wir Dir bieten:Eine spannende Herausforderung, in der du dich weiterentwickeln kannst, rundum den Bereich Artistmanagement Medien/Social Media, Influencer M...",
+      "description": "Build a Safer World.TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platfo...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-account-director-southern-europe-public-sector-emea-266584",
+      "title": "Account Director, Southern Europe - Public Sector",
+      "company": "TRM Labs",
+      "company_logo": "",
+      "category": "tech",
+      "location": "EMEA",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-13T03:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/trm-labs/account-director-southern-europe-public-sector-emea-266584",
+      "tags": [
+        "Go-To-Market"
+      ],
+      "description": "Build a Safer World.TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platfo...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-legal-operations-specialist-berlin-292799",
+      "title": "Legal Operations Specialist (f/m/d)",
+      "company": "Focused",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin, DE",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-13T03:40:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/focused/legal-operations-specialist-berlin-292799",
+      "tags": [
+        "Legal"
+      ],
+      "description": "About Focused EnergyFocused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A - the largest fully...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-autonomy-stack-integration-engineer-land-domain-munchen-492869",
+      "title": "Senior Autonomy Stack Integration Engineer - Land Domain (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "München, Bayern, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-13T03:31:44.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-autonomy-stack-integration-engineer-land-domain-munchen-492869",
+      "tags": [
+        "Software"
+      ],
+      "description": "Join Quantum Systems and help bring autonomous ground systems into real-world operations. As a Senior Autonomy Stack Integration Engineer in the Land Domain, yo...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-manager-business-ethics-speak-up-investigations-gilching-158383",
+      "title": "Senior Manager Business Ethics, Speak-up & Investigations (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Gilching, Bayern, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-13T03:31:44.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-manager-business-ethics-speak-up-investigations-gilching-158383",
+      "tags": [],
+      "description": "At Quantum Systems, we develop advanced autonomous systems for defense and security across multiple domains, combining unmanned platforms with integrated softwa...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
