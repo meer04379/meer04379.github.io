@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T11:59:22.106Z",
+  "updated_at": "2026-12-14T12:49:39.462Z",
   "total_count": 30,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-13T11:59:22.106Z",
+      "published_at": "2026-12-14T12:49:39.462Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-13T11:59:22.106Z",
+      "published_at": "2026-12-14T12:49:39.462Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-13T11:59:22.106Z",
+      "published_at": "2026-12-14T12:49:39.462Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -310,272 +310,276 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-customer-success-manager-besigheim-183875",
-      "title": "Customer Success Manager (m/w/d)",
-      "company": "YUVENDA",
+      "id": "arbeit-ingenieur-produktionstechnik-brandenburg-263975",
+      "title": "Ingenieur Produktionstechnik (m/w/d)",
+      "company": "Oxford PV Germany GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Besigheim",
+      "location": "Brandenburg",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-13T10:30:55.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/yuvenda/customer-success-manager-besigheim-183875",
+      "published_at": "2026-12-14T12:01:19.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/oxford-pv-germany-gmbh/ingenieur-produktionstechnik-brandenburg-263975",
       "tags": [
-        "Customer Service"
+        "Process Engineering"
       ],
-      "description": "Besigheim, Deutschland (hybrid) · Unbefristeter Arbeitsvertrag · Kategorie: Key Account & Account ManagementMach unsere Kunden erfolgreich: in der Backstube, am...",
+      "description": "Zur Verstärkung unseres Teams suchen wir in Brandenburg an der Havel einen Ingenieur Produktionstechnik (m/w/d)AufgabenPlanung des Produktionsablaufes unter Ber...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-senior-sap-abap-developer-architect-product-development-berlin-202108",
-      "title": "(Senior) SAP ABAP Developer/Architect – Product Development (m/w/d)",
-      "company": "Natuvion GmbH",
+      "id": "arbeit-working-student-content-community-berlin-273172",
+      "title": "Working Student Content & Community",
+      "company": "Miralot",
       "company_logo": "",
       "category": "tech",
-      "location": "Remote job",
+      "location": "Berlin",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-13T09:32:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-abap-developer-architect-product-development-berlin-202108",
-      "tags": [
-        "Product Development",
-        "Remote"
-      ],
-      "description": "Als (Senior) SAP ABAP Developer/Architect – Produktentwicklung (m/w/d) gestaltest du die Zukunft unserer Produktfamilie und Transformationsplattform Natuvion DC...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-werkstudent-projektentwicklung-photovoltaik-berlijn-284006",
-      "title": "Werkstudent (m/w/d) Projektentwicklung Photovoltaik",
-      "company": "Novar Nederland BV",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlijn, Berlijn, Duitsland",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-13T09:32:10.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/novar-nederland-bv/werkstudent-projektentwicklung-photovoltaik-berlijn-284006",
-      "tags": [
-        "Germany"
-      ],
-      "description": "Hybrid:&nbsp;20 p.WCompany: Novar Germany GmbHLocation: Berlin / Leuchtenbergring  Deine AufgabenDu unterstützt uns bei der Recherche und Identifikation potenzi...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-software-consultant-sicherheitstechnik-leinfelden-echterdingen-204148",
-      "title": "Software Consultant (m/w/d) – Sicherheitstechnik",
-      "company": "Primion Technology GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Leinfelden-Echterdingen, Baden-Württemberg, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-13T09:32:00.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/primion-technology-gmbh/software-consultant-sicherheitstechnik-leinfelden-echterdingen-204148",
-      "tags": [
-        "Project Operations Süden"
-      ],
-      "description": "Protect what matters.&nbsp;Primion Technology ist globaler Lösungsanbieter und Marktführer für Converged Security Solutions und Workforce Management.&nbsp;Seit ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-assistenz-der-geschaftsfuhrung-founders-associate-reichartshausen-81225",
-      "title": "Assistenz der Geschäftsführung / Founder's Associate (m/w/d)",
-      "company": "Peters und Partner",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Reichartshausen",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-13T09:30:53.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/peters-und-partner/assistenz-der-geschaftsfuhrung-founders-associate-reichartshausen-81225",
+      "published_at": "2026-12-14T11:30:50.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/miralot/working-student-content-community-berlin-273172",
       "tags": [
         "Remote",
-        "Business Operations"
+        "Social Media Manager"
       ],
-      "description": "Remote von überall auf der Welt, direkt an der Seite von zwei Gründern, die schon über 20 Firmen aufgebaut haben.Über unsWir bauen Firmen um Menschen herum, die...",
+      "description": "Working Student Content & Community (Remote)You'll build the community around Miralot and work directly with one of the founders. You'll often put your own idea...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-defect-inspection-engineer-aachen-453982",
-      "title": "Defect Inspection Engineer (f/m/d)",
-      "company": "Black Semiconductor GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Aachen, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-13T06:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/defect-inspection-engineer-aachen-453982",
-      "tags": [
-        "Fab Management"
-      ],
-      "description": "Your RoleAs a Defect Inspection Engineer/Expert, you will be responsible for ensuring the defect-free quality of semiconductor wafers using Automated Optical In...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-forward-deployed-engineer-all-genders-boblingen-256767",
-      "title": "Forward Deployed Engineer (all genders)",
-      "company": "Thorit",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Böblingen Headquater",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-13T06:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/thorit/forward-deployed-engineer-all-genders-boblingen-256767",
-      "tags": [
-        "AI & Engineering Practice"
-      ],
-      "description": "Forward Deployed Engineer (all genders)Thorit GmbH · Böblingen, Germany · Hybrid · Full-time · Available immediatelyAbout the RoleYou'll be the engineer on the ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-basecamp-founder-in-residence-munich-175250",
-      "title": "Basecamp: Founder in Residence",
-      "company": "Tacto",
+      "id": "arbeit-senior-product-architect-software-engineer-ai-munich-486689",
+      "title": "Senior Product Architect & Software Engineer (AI) (m/f/d)",
+      "company": "LS Leasing & Service GmbH",
       "company_logo": "",
       "category": "tech",
       "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-13T03:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/tacto/basecamp-founder-in-residence-munich-175250",
+      "published_at": "2026-12-14T11:30:49.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ls-leasing-service-gmbh/senior-product-architect-software-engineer-ai-munich-486689",
       "tags": [
-        "Special Programs"
+        "Software Development"
       ],
-      "description": "Build Tacto's next business.Bits are solved. Atoms are next. Europe's opportunity is to win Industrial AI.Tacto is perfectly positioned to bring AGI to manufact...",
+      "description": "Du entwickelst die Software weiter, mit der ein reguliertes Finanzdienstleistungsinstitut (FDI) arbeitet, von unserer digitalen Finanzierungsplattform bis zu de...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-principal-venture-development-manager-berlin-395371",
-      "title": "Principal Venture Development Manager (w/m/d)",
-      "company": "Enpal",
+      "id": "arbeit-werkstudent-tpe-denzlingen-421782",
+      "title": "Werkstudent TPE (m/w/d)",
+      "company": "HUMMEL AG",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Denzlingen",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-14T11:00:59.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/hummel-ag/werkstudent-tpe-denzlingen-421782",
+      "tags": [
+        "Process Engineering"
+      ],
+      "description": "Was wir tunSeit über 75 Jahren entwickeln und produzieren wir bei HUMMEL innovative Lösungen in der Verbindungstechnik – von hochwertigen Komponenten für die El...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-pflichtpraktikum-costumer-success-eventmanagement-stuttgart-166979",
+      "title": "Pflichtpraktikum Costumer Success & Eventmanagement",
+      "company": "Frameworx Startup & Innovation Hub",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Stuttgart",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-14T11:00:59.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/frameworx-startup-innovation-hub/pflichtpraktikum-costumer-success-eventmanagement-stuttgart-166979",
+      "tags": [
+        "Customer Service"
+      ],
+      "description": "Über Frameworx Startup & Innovation HubFRAMEWORX gestaltet Innovationsräume und vernetzt die Akteure, die Zukunft möglich machen. Als Startup- und Innovation Hu...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-junior-social-media-manager-berlin-78384",
+      "title": "(Junior) Social Media Manager (w/m/d)",
+      "company": "AchtBerlin",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-13T03:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/enpal/principal-venture-development-manager-berlin-395371",
+      "published_at": "2026-12-14T11:00:58.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/achtberlin/junior-social-media-manager-berlin-78384",
       "tags": [
-        "Installation PV"
+        "Social Media Manager"
       ],
-      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "description": "Du begeisterst dich für die vielseitige Kultur- und Eventszene Berlins, bist digital versiert und hast ein Gespür für hochwertigen Content? Dann werde Teil unse...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-growth-development-manager-new-venture-berlin-79202",
-      "title": "Growth Development Manager - New Venture  (w/m/d)",
-      "company": "Enpal",
+      "id": "arbeit-praktikantin-ai-automation-operations-berlin-186134",
+      "title": "Praktikant:in (m/w/d) AI & Automation – Operations",
+      "company": "1KOMMA5˚",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
-      "type": "Full Time",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-13T03:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/enpal/growth-development-manager-new-venture-berlin-79202",
+      "published_at": "2026-12-14T11:00:58.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-186134",
       "tags": [
-        "Headquarter Growth"
+        "Remote",
+        "Software Development"
       ],
-      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "description": "1KOMMA5°\nBei 1KOMMA5° verfolgen wir eine Vision: Living on wind and sunlight forever for free. Dafür bauen wir mit Heartbeat AI das Energiesystem der Zukunft. B...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-account-director-central-banks-regulators-emea-147289",
-      "title": "Account Director, Central Banks & Regulators (EMEA)",
-      "company": "TRM Labs",
+      "id": "arbeit-founders-associate-munich-179479",
+      "title": "Founder's Associate (m/f/d)",
+      "company": "Skailark",
       "company_logo": "",
       "category": "tech",
-      "location": "EMEA",
+      "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-13T03:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/trm-labs/account-director-central-banks-regulators-emea-147289",
+      "published_at": "2026-12-14T10:30:52.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/skailark/founders-associate-munich-179479",
       "tags": [
-        "Go-To-Market"
+        "Business Operations"
       ],
-      "description": "Build a Safer World.TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platfo...",
+      "description": "We are developing the digital twin of commercial aviation, empowering our clients with fully integrated 360° industry data to drive greater efficiency and susta...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-account-director-southern-europe-public-sector-emea-266584",
-      "title": "Account Director, Southern Europe - Public Sector",
-      "company": "TRM Labs",
+      "id": "arbeit-principal-consultant-ai-data-transformation-all-genders-munich-195215",
+      "title": "Principal Consultant | AI & Data Transformation (all genders)",
+      "company": "Ray Sono GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "EMEA",
+      "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-13T03:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/trm-labs/account-director-southern-europe-public-sector-emea-266584",
+      "published_at": "2026-12-14T10:30:52.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ray-sono-gmbh/principal-consultant-ai-data-transformation-all-genders-munich-195215",
       "tags": [
-        "Go-To-Market"
+        "Consulting",
+        "Engineering"
       ],
-      "description": "Build a Safer World.TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platfo...",
+      "description": "Digitale Transformationsbegleitung\nIn unseren agilen Teams setzt du neue Maßstäbe und feierst gemeinsam echte Erfolge. Unsere Projekte sind so vielfältig wie di...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-legal-operations-specialist-berlin-292799",
-      "title": "Legal Operations Specialist (f/m/d)",
-      "company": "Focused",
+      "id": "arbeit-aviation-data-engineer-finance-cost-munich-284761",
+      "title": "Aviation Data Engineer (Finance & Cost)",
+      "company": "Skailark",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin, DE",
+      "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-13T03:40:10.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/focused/legal-operations-specialist-berlin-292799",
+      "published_at": "2026-12-14T10:30:51.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/skailark/aviation-data-engineer-finance-cost-munich-284761",
       "tags": [
-        "Legal"
+        "Data Processing",
+        "Data Engineer"
       ],
-      "description": "About Focused EnergyFocused Energy is building the future of clean energy through laser-driven inertial fusion. Backed by our $240M Series A - the largest fully...",
+      "description": "We are developing the digital twin of commercial aviation, empowering our clients with fully integrated 360° industry data to drive greater efficiency and susta...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-autonomy-stack-integration-engineer-land-domain-munchen-492869",
-      "title": "Senior Autonomy Stack Integration Engineer - Land Domain (m/f/d)",
-      "company": "Quantum-Systems GmbH",
+      "id": "arbeit-sachbearbeiter-wertpapierbereich-munich-65026",
+      "title": "Sachbearbeiter Wertpapierbereich (m/w/d)",
+      "company": "OPUS ONE Recruitment GmbH",
       "company_logo": "",
-      "category": "tech",
-      "location": "München, Bayern, Germany",
+      "category": "finance",
+      "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-13T03:31:44.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-autonomy-stack-integration-engineer-land-domain-munchen-492869",
+      "published_at": "2026-12-14T10:30:51.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/sachbearbeiter-wertpapierbereich-munich-65026",
       "tags": [
-        "Software"
+        "Finance"
       ],
-      "description": "Join Quantum Systems and help bring autonomous ground systems into real-world operations. As a Senior Autonomy Stack Integration Engineer in the Land Domain, yo...",
+      "description": "Das Unternehmen hat sich spezialisiert auf innovative Depot- und Kontolösungen. Das Besondere, als eine der ersten Direktbanken konnte sich die Bank fest am Mar...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-manager-business-ethics-speak-up-investigations-gilching-158383",
-      "title": "Senior Manager Business Ethics, Speak-up & Investigations (m/f/d)",
-      "company": "Quantum-Systems GmbH",
+      "id": "arbeit-produktdatenmanager-e-commerce-cologne-69596",
+      "title": "Produktdatenmanager (m/w/d) E-Commerce",
+      "company": "Solarscouts",
       "company_logo": "",
-      "category": "tech",
-      "location": "Gilching, Bayern, Germany",
+      "category": "marketing",
+      "location": "Cologne",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-13T03:31:44.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-manager-business-ethics-speak-up-investigations-gilching-158383",
-      "tags": [],
-      "description": "At Quantum Systems, we develop advanced autonomous systems for defense and security across multiple domains, combining unmanned platforms with integrated softwa...",
+      "published_at": "2026-12-14T10:30:51.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/solarscouts/produktdatenmanager-e-commerce-cologne-69596",
+      "tags": [
+        "Online Marketing"
+      ],
+      "description": "Über SolarscoutsSolarscouts gehört zu den Top 5 Photovoltaik-Onlinehändlern in Deutschland und treibt seit 2021 ohne Investoren aus eigener Kraft die Energiewen...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-mitarbeiter-support-center-nuremberg-7912",
+      "title": "Mitarbeiter Support Center (m/w/d)",
+      "company": "OPUS ONE Recruitment GmbH",
+      "company_logo": "",
+      "category": "finance",
+      "location": "Nuremberg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-14T10:30:51.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/mitarbeiter-support-center-nuremberg-7912",
+      "tags": [
+        "Finance"
+      ],
+      "description": "Sie verfügen über erste Erfahrung in der Banksachbearbeitung und möchten sich in diesem Bereich weiterentwickeln? Sie überzeugen durch ausgeprägte Kommunikation...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-chief-of-staff-cologne-182065",
+      "title": "Chief of Staff (m/f/d)",
+      "company": "Vivalyx GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Cologne",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-14T10:30:50.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/vivalyx-gmbh/chief-of-staff-cologne-182065",
+      "tags": [
+        "Business Operations"
+      ],
+      "description": "Join Us in Saving Lives of People with Organ FailureLocation: Cologne (hybrid) · Start: February/March 2027 · Reports to: CEOAbout VivalyxVivalyx is an organ vi...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-hr-business-partner-norderstedt-234803",
+      "title": "Senior HR Business Partner (m/w/d)",
+      "company": "Waldemar Link GmbH & Co. KG",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Norderstedt",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-14T10:30:50.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/waldemar-link-gmbh-co-kg/senior-hr-business-partner-norderstedt-234803",
+      "tags": [
+        "Personnel Specialist"
+      ],
+      "description": "Das ist Dein Aufgabengebiet\nInternationale HR-Strukturen mit aufbauen, Personio in unseren internationalen Gesellschaften ausrollen und lokale Themen gemeinsam ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
