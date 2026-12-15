@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T12:49:39.462Z",
-  "total_count": 30,
+  "updated_at": "2026-12-15T18:40:40.969Z",
+  "total_count": 29,
   "jobs": [
     {
       "id": "govt-ssc-cgl",
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-14T12:49:39.462Z",
+      "published_at": "2026-12-15T18:40:40.969Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-14T12:49:39.462Z",
+      "published_at": "2026-12-15T18:40:40.969Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-14T12:49:39.462Z",
+      "published_at": "2026-12-15T18:40:40.969Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -289,297 +289,274 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2069746",
-      "title": "Tech Lead Full-Stack Rails Engineer",
-      "company": "Mitre Media",
-      "company_logo": "https://remotive.com/job/2069746/logo",
-      "category": "tech",
-      "location": "USA, Canada, USA timezones",
-      "type": "Remote",
-      "salary": "$170k - $200k",
-      "published_at": "2026-11-14T20:33:53",
-      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
-      "tags": [
-        "api",
-        "CSS",
-        "docker",
-        "elasticsearch"
-      ],
-      "description": "About Mitre Media\nMitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFun...",
-      "verified": true,
-      "source": "Remotive Verified"
-    },
-    {
-      "id": "arbeit-ingenieur-produktionstechnik-brandenburg-263975",
-      "title": "Ingenieur Produktionstechnik (m/w/d)",
-      "company": "Oxford PV Germany GmbH",
+      "id": "arbeit-social-media-managerin-hamburg-263285",
+      "title": "Social Media - Manager:in",
+      "company": "HKG Capital GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Brandenburg",
+      "location": "Hamburg",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T12:01:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/oxford-pv-germany-gmbh/ingenieur-produktionstechnik-brandenburg-263975",
-      "tags": [
-        "Process Engineering"
-      ],
-      "description": "Zur Verstärkung unseres Teams suchen wir in Brandenburg an der Havel einen Ingenieur Produktionstechnik (m/w/d)AufgabenPlanung des Produktionsablaufes unter Ber...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-working-student-content-community-berlin-273172",
-      "title": "Working Student Content & Community",
-      "company": "Miralot",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T11:30:50.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/miralot/working-student-content-community-berlin-273172",
-      "tags": [
-        "Remote",
-        "Social Media Manager"
-      ],
-      "description": "Working Student Content & Community (Remote)You'll build the community around Miralot and work directly with one of the founders. You'll often put your own idea...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-product-architect-software-engineer-ai-munich-486689",
-      "title": "Senior Product Architect & Software Engineer (AI) (m/f/d)",
-      "company": "LS Leasing & Service GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T11:30:49.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/ls-leasing-service-gmbh/senior-product-architect-software-engineer-ai-munich-486689",
-      "tags": [
-        "Software Development"
-      ],
-      "description": "Du entwickelst die Software weiter, mit der ein reguliertes Finanzdienstleistungsinstitut (FDI) arbeitet, von unserer digitalen Finanzierungsplattform bis zu de...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-werkstudent-tpe-denzlingen-421782",
-      "title": "Werkstudent TPE (m/w/d)",
-      "company": "HUMMEL AG",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Denzlingen",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T11:00:59.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/hummel-ag/werkstudent-tpe-denzlingen-421782",
-      "tags": [
-        "Process Engineering"
-      ],
-      "description": "Was wir tunSeit über 75 Jahren entwickeln und produzieren wir bei HUMMEL innovative Lösungen in der Verbindungstechnik – von hochwertigen Komponenten für die El...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-pflichtpraktikum-costumer-success-eventmanagement-stuttgart-166979",
-      "title": "Pflichtpraktikum Costumer Success & Eventmanagement",
-      "company": "Frameworx Startup & Innovation Hub",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Stuttgart",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T11:00:59.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/frameworx-startup-innovation-hub/pflichtpraktikum-costumer-success-eventmanagement-stuttgart-166979",
-      "tags": [
-        "Customer Service"
-      ],
-      "description": "Über Frameworx Startup & Innovation HubFRAMEWORX gestaltet Innovationsräume und vernetzt die Akteure, die Zukunft möglich machen. Als Startup- und Innovation Hu...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-junior-social-media-manager-berlin-78384",
-      "title": "(Junior) Social Media Manager (w/m/d)",
-      "company": "AchtBerlin",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T11:00:58.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/achtberlin/junior-social-media-manager-berlin-78384",
+      "published_at": "2026-12-15T17:00:46.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/hkg-capital-gmbh/social-media-managerin-hamburg-263285",
       "tags": [
         "Social Media Manager"
       ],
-      "description": "Du begeisterst dich für die vielseitige Kultur- und Eventszene Berlins, bist digital versiert und hast ein Gespür für hochwertigen Content? Dann werde Teil unse...",
+      "description": "Vollzeit · Hamburg · RotherbaumWarum zu uns?Kernarbeitszeit 09:00–16:00 Uhr – klare Struktur, echte Work-Life-BalanceKaffee & WasserflatrateBüro in Alsternähe –...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-praktikantin-ai-automation-operations-berlin-186134",
-      "title": "Praktikant:in (m/w/d) AI & Automation – Operations",
-      "company": "1KOMMA5˚",
+      "id": "arbeit-dualstudent-in-im-masterstudium-online-marketing-ab-marz-april-2027-berlin-491378",
+      "title": "Dualstudent/In im Masterstudium Online Marketing ab März/April 2027 - m/w/d",
+      "company": "XLETIX GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-15T17:00:46.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/xletix-gmbh/dualstudent-in-im-masterstudium-online-marketing-ab-marz-april-2027-berlin-491378",
+      "tags": [
+        "Social Media Manager"
+      ],
+      "description": "Wer wir sindWir sind die XLETIX GmbH, Marktführer für Hindernislauf-Events in Europa – mit Sitz mitten in Berlin-Kreuzberg. Jährlich bringen wir mit der XLETIX ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-data-center-technician-hanau-66150",
+      "title": "Data Center Technician (m/f/d)",
+      "company": "CBRE Global Workplace Solutions / Data Center Solutions",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Hanau",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-15T17:00:46.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbre-global-workplace-solutions-data-center-solutions/data-center-technician-hanau-66150",
+      "tags": [
+        "System and Network Administration"
+      ],
+      "description": "ÜBER CBRE DATA CENTER SOLUTIONSCBRE Data Center Solutions (DCS) ist Teil der CBRE-Gruppe mit über 155.000 Mitarbeiter*innen weltweit und der weltweit führende D...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-founders-associate-intern-growth-sales-munich-457611",
+      "title": "Founder's Associate Intern: Growth & Sales (m/w/d)",
+      "company": "Doctario GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-15T17:00:46.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/founders-associate-intern-growth-sales-munich-457611",
+      "tags": [
+        "Business Development"
+      ],
+      "description": "Du willst später selbst gründen, ein Unternehmen mit aufbauen oder im Business Verantwortung übernehmen? Fang jetzt damit an.Doctario baut die KI-Infrastruktur ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-working-student-ai-developer-berlin-277420",
+      "title": "Working Student (m/w/d) – AI Developer",
+      "company": "Cyber Insight GmbH",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T11:00:58.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-186134",
+      "published_at": "2026-12-15T17:00:46.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cyber-insight-gmbh/working-student-ai-developer-berlin-277420",
       "tags": [
         "Remote",
+        "Data Scientist"
+      ],
+      "description": "About usCyber Insight builds ZYLENTIX, an AI-native cybersecurity platform. Enterprise customers use it to assess cybersecurity risks in their products, evaluat...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-junior-software-developer-berlin-27702",
+      "title": "(Junior) Software Developer (m/w/d)",
+      "company": "Epic Brands GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-15T17:00:45.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/epic-brands-gmbh/junior-software-developer-berlin-27702",
+      "tags": [
         "Software Development"
       ],
-      "description": "1KOMMA5°\nBei 1KOMMA5° verfolgen wir eine Vision: Living on wind and sunlight forever for free. Dafür bauen wir mit Heartbeat AI das Energiesystem der Zukunft. B...",
+      "description": "Werde Teil unseres Teams und entwickle mit AI die internen AI Tools und Agenten, mit denen unser Team im eCommerce arbeitet.Epic Brands ist ein schnell wachsend...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-founders-associate-munich-179479",
-      "title": "Founder's Associate (m/f/d)",
-      "company": "Skailark",
+      "id": "arbeit-programmierer-inbetriebnehmer-wallenhorst-9212",
+      "title": "Programmierer/Inbetriebnehmer (m/w/d)",
+      "company": "PURPLAN GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Wallenhorst",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-15T17:00:45.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/purplan-gmbh/programmierer-inbetriebnehmer-wallenhorst-9212",
+      "tags": [
+        "Automation Engineering"
+      ],
+      "description": "Werde ein Teil der PURPLAN GmbH, dem Herz der PURPLAN-Gruppe!Wir bei der PURPLAN-Gruppe bauen Anlagen – weltweit, hochmodern und immer individuell nach Kundenwu...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-software-engineering-intern-ai-fullstack-munich-440810",
+      "title": "Software Engineering Intern: AI & Fullstack (m/w/d)",
+      "company": "Doctario GmbH",
       "company_logo": "",
       "category": "tech",
       "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T10:30:52.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skailark/founders-associate-munich-179479",
+      "published_at": "2026-12-15T16:30:53.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/software-engineering-intern-ai-fullstack-munich-440810",
       "tags": [
-        "Business Operations"
+        "Software Development"
       ],
-      "description": "We are developing the digital twin of commercial aviation, empowering our clients with fully integrated 360° industry data to drive greater efficiency and susta...",
+      "description": "Dein Code soll nicht in einem Übungsprojekt landen, sondern bei echten Kunden im Einsatz sein.Doctario entwickelt KI-basierte Software für medizinische Abrechnu...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-principal-consultant-ai-data-transformation-all-genders-munich-195215",
-      "title": "Principal Consultant | AI & Data Transformation (all genders)",
-      "company": "Ray Sono GmbH",
+      "id": "arbeit-ai-engineer-llms-applied-ai-munich-58029",
+      "title": "AI Engineer: LLMs & Applied AI (m/w/d)",
+      "company": "Doctario GmbH",
       "company_logo": "",
       "category": "tech",
       "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T10:30:52.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/ray-sono-gmbh/principal-consultant-ai-data-transformation-all-genders-munich-195215",
+      "published_at": "2026-12-15T16:30:53.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/ai-engineer-llms-applied-ai-munich-58029",
       "tags": [
-        "Consulting",
-        "Engineering"
+        "Data Scientist"
       ],
-      "description": "Digitale Transformationsbegleitung\nIn unseren agilen Teams setzt du neue Maßstäbe und feierst gemeinsam echte Erfolge. Unsere Projekte sind so vielfältig wie di...",
+      "description": "Entwickle KI-Systeme, die nicht nur beeindruckende Demos liefern, sondern komplexe reale Probleme lösen.Doctario baut die KI-Infrastruktur für medizinische Abre...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-aviation-data-engineer-finance-cost-munich-284761",
-      "title": "Aviation Data Engineer (Finance & Cost)",
-      "company": "Skailark",
+      "id": "arbeit-software-engineer-fullstack-ai-munich-424495",
+      "title": "Software Engineer: Fullstack & AI (m/w/d)",
+      "company": "Doctario GmbH",
       "company_logo": "",
       "category": "tech",
       "location": "Munich",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T10:30:51.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skailark/aviation-data-engineer-finance-cost-munich-284761",
+      "published_at": "2026-12-15T16:30:53.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/software-engineer-fullstack-ai-munich-424495",
       "tags": [
-        "Data Processing",
-        "Data Engineer"
+        "Software Development"
       ],
-      "description": "We are developing the digital twin of commercial aviation, empowering our clients with fully integrated 360° industry data to drive greater efficiency and susta...",
+      "description": "Baue mit uns die KI-Infrastruktur für das deutsche Gesundheitswesen.Doctario automatisiert medizinische Abrechnung mithilfe künstlicher Intelligenz und modernst...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-sachbearbeiter-wertpapierbereich-munich-65026",
-      "title": "Sachbearbeiter Wertpapierbereich (m/w/d)",
-      "company": "OPUS ONE Recruitment GmbH",
-      "company_logo": "",
-      "category": "finance",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T10:30:51.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/sachbearbeiter-wertpapierbereich-munich-65026",
-      "tags": [
-        "Finance"
-      ],
-      "description": "Das Unternehmen hat sich spezialisiert auf innovative Depot- und Kontolösungen. Das Besondere, als eine der ersten Direktbanken konnte sich die Bank fest am Mar...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-produktdatenmanager-e-commerce-cologne-69596",
-      "title": "Produktdatenmanager (m/w/d) E-Commerce",
-      "company": "Solarscouts",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Cologne",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T10:30:51.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/solarscouts/produktdatenmanager-e-commerce-cologne-69596",
-      "tags": [
-        "Online Marketing"
-      ],
-      "description": "Über SolarscoutsSolarscouts gehört zu den Top 5 Photovoltaik-Onlinehändlern in Deutschland und treibt seit 2021 ohne Investoren aus eigener Kraft die Energiewen...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-mitarbeiter-support-center-nuremberg-7912",
-      "title": "Mitarbeiter Support Center (m/w/d)",
-      "company": "OPUS ONE Recruitment GmbH",
-      "company_logo": "",
-      "category": "finance",
-      "location": "Nuremberg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T10:30:51.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/mitarbeiter-support-center-nuremberg-7912",
-      "tags": [
-        "Finance"
-      ],
-      "description": "Sie verfügen über erste Erfahrung in der Banksachbearbeitung und möchten sich in diesem Bereich weiterentwickeln? Sie überzeugen durch ausgeprägte Kommunikation...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-chief-of-staff-cologne-182065",
-      "title": "Chief of Staff (m/f/d)",
-      "company": "Vivalyx GmbH",
+      "id": "arbeit-elektroniker-fur-schaltplanung-und-produktentwicklung-hilden-74657",
+      "title": "Elektroniker (m/w/d) für Schaltplanung und Produktentwicklung",
+      "company": "Schuntermann Elektroanlagenbau GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Cologne",
+      "location": "Hilden",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T10:30:50.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/vivalyx-gmbh/chief-of-staff-cologne-182065",
+      "published_at": "2026-12-15T16:30:52.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/schuntermann-elektroanlagenbau-gmbh/elektroniker-fur-schaltplanung-und-produktentwicklung-hilden-74657",
       "tags": [
-        "Business Operations"
+        "Project Management"
       ],
-      "description": "Join Us in Saving Lives of People with Organ FailureLocation: Cologne (hybrid) · Start: February/March 2027 · Reports to: CEOAbout VivalyxVivalyx is an organ vi...",
+      "description": "Über unsDie Schuntermann Elektroanlagenbau GmbH fertigt seit 1945 in Hilden Stelltransformatoren, Spannungsstellgeräte und Ringkerntransformatoren, ein- und dre...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-hr-business-partner-norderstedt-234803",
-      "title": "Senior HR Business Partner (m/w/d)",
-      "company": "Waldemar Link GmbH & Co. KG",
+      "id": "arbeit-hr-generalist-payroll-specialist-miwid-dortmund-491280",
+      "title": "HR Generalist / Payroll Specialist (mIwId)",
+      "company": "LeySelect GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Norderstedt",
+      "location": "Dortmund",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-14T10:30:50.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/waldemar-link-gmbh-co-kg/senior-hr-business-partner-norderstedt-234803",
+      "published_at": "2026-12-15T16:30:52.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/leyselect-gmbh/hr-generalist-payroll-specialist-miwid-dortmund-491280",
       "tags": [
         "Personnel Specialist"
       ],
-      "description": "Das ist Dein Aufgabengebiet\nInternationale HR-Strukturen mit aufbauen, Personio in unseren internationalen Gesellschaften ausrollen und lokale Themen gemeinsam ...",
+      "description": "Unser Mandant ist ein erfolgreiches Handelsunternehmen, welches über ein europaweites Netzwerk von Filialen verfügt. Zur Verstärkung des Teams suchen wir mehrer...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-social-media-content-producer-hamburg-56390",
+      "title": "Social Media & Content Producer (m/w/d)",
+      "company": "talenthafen GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Hamburg",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-15T16:00:50.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/talenthafen-gmbh/social-media-content-producer-hamburg-56390",
+      "tags": [
+        "Social Media Manager"
+      ],
+      "description": "Über talenthafentalenthafen steht für Exzellenz im modernen Recruiting.Wir sind eine strategische Beratung und ein Systemhaus für Arbeitgeberpositionierung und ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-associate-principal-incident-responder-204621",
+      "title": "Associate Principal Incident Responder",
+      "company": "Dragos",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Europe/Global",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-15T15:55:22.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/dragos/associate-principal-incident-responder-204621",
+      "tags": [
+        "Professional Services"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span class=&quot;TextRun SCXW107525881 BCX8&quot; lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-senior-online-marketing-manager-hockenheim-185752",
+      "title": "Senior Online Marketing Manager",
+      "company": "Teaching Finance GmbH & Co. KG",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Homeoffice",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-15T15:51:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/teaching-finance-gmbh-co-kg/remote-senior-online-marketing-manager-hockenheim-185752",
+      "tags": [
+        "Marketing",
+        "Remote"
+      ],
+      "description": "Senior Online Marketing Manager*in bei Teaching SocialsTeaching Socials ist eines der schnellstwachsenden Unternehmensberatungen im DACH-Raum und das führende B...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
