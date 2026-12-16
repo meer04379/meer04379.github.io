@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T18:40:40.969Z",
-  "total_count": 29,
+  "updated_at": "2026-12-16T11:12:59.737Z",
+  "total_count": 30,
   "jobs": [
     {
       "id": "govt-ssc-cgl",
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-15T18:40:40.969Z",
+      "published_at": "2026-12-16T11:12:59.737Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-15T18:40:40.969Z",
+      "published_at": "2026-12-16T11:12:59.737Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-15T18:40:40.969Z",
+      "published_at": "2026-12-16T11:12:59.737Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -61,6 +61,27 @@
       "description": "Recruitment of Junior Engineers in Civil, Electrical, Mechanical and IT cadres.",
       "verified": true,
       "source": "Railway Recruitment"
+    },
+    {
+      "id": "remotive-2069746",
+      "title": "Tech Lead Full-Stack Rails Engineer",
+      "company": "Mitre Media",
+      "company_logo": "https://remotive.com/job/2069746/logo",
+      "category": "tech",
+      "location": "USA, Canada, USA timezones",
+      "type": "Remote",
+      "salary": "$170k - $200k",
+      "published_at": "2026-12-14T20:34:41",
+      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+      "tags": [
+        "api",
+        "CSS",
+        "docker",
+        "elasticsearch"
+      ],
+      "description": "About Mitre Media\nMitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFun...",
+      "verified": true,
+      "source": "Remotive Verified"
     },
     {
       "id": "remotive-1680495",
@@ -100,7 +121,7 @@
         "retail",
         "onboarding"
       ],
-      "description": "Work From Home. Pick Your Schedule. Get Paid Weekly. Welcome to ShyftOff!Tired of traditional jobs that expect you to build your life around a fixed schedule? A...",
+      "description": "Work From Home. Pick Your Schedule. Get Paid Weekly. Welcome to ShyftOff!\nTired of traditional jobs that expect you to build your life around a fixed schedule? ...",
       "verified": true,
       "source": "Remotive Verified"
     },
@@ -289,274 +310,272 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-social-media-managerin-hamburg-263285",
-      "title": "Social Media - Manager:in",
-      "company": "HKG Capital GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Hamburg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T17:00:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/hkg-capital-gmbh/social-media-managerin-hamburg-263285",
-      "tags": [
-        "Social Media Manager"
-      ],
-      "description": "Vollzeit · Hamburg · RotherbaumWarum zu uns?Kernarbeitszeit 09:00–16:00 Uhr – klare Struktur, echte Work-Life-BalanceKaffee & WasserflatrateBüro in Alsternähe –...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-dualstudent-in-im-masterstudium-online-marketing-ab-marz-april-2027-berlin-491378",
-      "title": "Dualstudent/In im Masterstudium Online Marketing ab März/April 2027 - m/w/d",
-      "company": "XLETIX GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T17:00:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/xletix-gmbh/dualstudent-in-im-masterstudium-online-marketing-ab-marz-april-2027-berlin-491378",
-      "tags": [
-        "Social Media Manager"
-      ],
-      "description": "Wer wir sindWir sind die XLETIX GmbH, Marktführer für Hindernislauf-Events in Europa – mit Sitz mitten in Berlin-Kreuzberg. Jährlich bringen wir mit der XLETIX ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-data-center-technician-hanau-66150",
-      "title": "Data Center Technician (m/f/d)",
-      "company": "CBRE Global Workplace Solutions / Data Center Solutions",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Hanau",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T17:00:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cbre-global-workplace-solutions-data-center-solutions/data-center-technician-hanau-66150",
-      "tags": [
-        "System and Network Administration"
-      ],
-      "description": "ÜBER CBRE DATA CENTER SOLUTIONSCBRE Data Center Solutions (DCS) ist Teil der CBRE-Gruppe mit über 155.000 Mitarbeiter*innen weltweit und der weltweit führende D...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-founders-associate-intern-growth-sales-munich-457611",
-      "title": "Founder's Associate Intern: Growth & Sales (m/w/d)",
-      "company": "Doctario GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T17:00:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/founders-associate-intern-growth-sales-munich-457611",
-      "tags": [
-        "Business Development"
-      ],
-      "description": "Du willst später selbst gründen, ein Unternehmen mit aufbauen oder im Business Verantwortung übernehmen? Fang jetzt damit an.Doctario baut die KI-Infrastruktur ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-working-student-ai-developer-berlin-277420",
-      "title": "Working Student (m/w/d) – AI Developer",
-      "company": "Cyber Insight GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T17:00:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cyber-insight-gmbh/working-student-ai-developer-berlin-277420",
-      "tags": [
-        "Remote",
-        "Data Scientist"
-      ],
-      "description": "About usCyber Insight builds ZYLENTIX, an AI-native cybersecurity platform. Enterprise customers use it to assess cybersecurity risks in their products, evaluat...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-junior-software-developer-berlin-27702",
-      "title": "(Junior) Software Developer (m/w/d)",
-      "company": "Epic Brands GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T17:00:45.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/epic-brands-gmbh/junior-software-developer-berlin-27702",
-      "tags": [
-        "Software Development"
-      ],
-      "description": "Werde Teil unseres Teams und entwickle mit AI die internen AI Tools und Agenten, mit denen unser Team im eCommerce arbeitet.Epic Brands ist ein schnell wachsend...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-programmierer-inbetriebnehmer-wallenhorst-9212",
-      "title": "Programmierer/Inbetriebnehmer (m/w/d)",
-      "company": "PURPLAN GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Wallenhorst",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T17:00:45.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/purplan-gmbh/programmierer-inbetriebnehmer-wallenhorst-9212",
-      "tags": [
-        "Automation Engineering"
-      ],
-      "description": "Werde ein Teil der PURPLAN GmbH, dem Herz der PURPLAN-Gruppe!Wir bei der PURPLAN-Gruppe bauen Anlagen – weltweit, hochmodern und immer individuell nach Kundenwu...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-software-engineering-intern-ai-fullstack-munich-440810",
-      "title": "Software Engineering Intern: AI & Fullstack (m/w/d)",
-      "company": "Doctario GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T16:30:53.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/software-engineering-intern-ai-fullstack-munich-440810",
-      "tags": [
-        "Software Development"
-      ],
-      "description": "Dein Code soll nicht in einem Übungsprojekt landen, sondern bei echten Kunden im Einsatz sein.Doctario entwickelt KI-basierte Software für medizinische Abrechnu...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-ai-engineer-llms-applied-ai-munich-58029",
-      "title": "AI Engineer: LLMs & Applied AI (m/w/d)",
-      "company": "Doctario GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T16:30:53.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/ai-engineer-llms-applied-ai-munich-58029",
-      "tags": [
-        "Data Scientist"
-      ],
-      "description": "Entwickle KI-Systeme, die nicht nur beeindruckende Demos liefern, sondern komplexe reale Probleme lösen.Doctario baut die KI-Infrastruktur für medizinische Abre...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-software-engineer-fullstack-ai-munich-424495",
-      "title": "Software Engineer: Fullstack & AI (m/w/d)",
-      "company": "Doctario GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T16:30:53.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/software-engineer-fullstack-ai-munich-424495",
-      "tags": [
-        "Software Development"
-      ],
-      "description": "Baue mit uns die KI-Infrastruktur für das deutsche Gesundheitswesen.Doctario automatisiert medizinische Abrechnung mithilfe künstlicher Intelligenz und modernst...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-elektroniker-fur-schaltplanung-und-produktentwicklung-hilden-74657",
-      "title": "Elektroniker (m/w/d) für Schaltplanung und Produktentwicklung",
-      "company": "Schuntermann Elektroanlagenbau GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Hilden",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T16:30:52.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/schuntermann-elektroanlagenbau-gmbh/elektroniker-fur-schaltplanung-und-produktentwicklung-hilden-74657",
-      "tags": [
-        "Project Management"
-      ],
-      "description": "Über unsDie Schuntermann Elektroanlagenbau GmbH fertigt seit 1945 in Hilden Stelltransformatoren, Spannungsstellgeräte und Ringkerntransformatoren, ein- und dre...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-hr-generalist-payroll-specialist-miwid-dortmund-491280",
-      "title": "HR Generalist / Payroll Specialist (mIwId)",
-      "company": "LeySelect GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Dortmund",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T16:30:52.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/leyselect-gmbh/hr-generalist-payroll-specialist-miwid-dortmund-491280",
-      "tags": [
-        "Personnel Specialist"
-      ],
-      "description": "Unser Mandant ist ein erfolgreiches Handelsunternehmen, welches über ein europaweites Netzwerk von Filialen verfügt. Zur Verstärkung des Teams suchen wir mehrer...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-social-media-content-producer-hamburg-56390",
-      "title": "Social Media & Content Producer (m/w/d)",
-      "company": "talenthafen GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Hamburg",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T16:00:50.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/talenthafen-gmbh/social-media-content-producer-hamburg-56390",
-      "tags": [
-        "Social Media Manager"
-      ],
-      "description": "Über talenthafentalenthafen steht für Exzellenz im modernen Recruiting.Wir sind eine strategische Beratung und ein Systemhaus für Arbeitgeberpositionierung und ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-associate-principal-incident-responder-204621",
-      "title": "Associate Principal Incident Responder",
-      "company": "Dragos",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Europe/Global",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T15:55:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/dragos/associate-principal-incident-responder-204621",
-      "tags": [
-        "Professional Services"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span class=&quot;TextRun SCXW107525881 BCX8&quot; lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-senior-online-marketing-manager-hockenheim-185752",
-      "title": "Senior Online Marketing Manager",
-      "company": "Teaching Finance GmbH & Co. KG",
+      "id": "arbeit-remote-pre-sales-technical-edi-solutions-engineer-with-german-or-spanish-168605",
+      "title": "Pre-sales Technical EDI Solutions Engineer (f/m/d) - with German or Spanish",
+      "company": "ecosio",
       "company_logo": "",
       "category": "marketing",
-      "location": "Homeoffice",
+      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia, France - Remote",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T09:55:24.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-pre-sales-technical-edi-solutions-engineer-with-german-or-spanish-168605",
+      "tags": [
+        "Sales"
+      ],
+      "description": "&lt;div&gt;\n&lt;h2 class=&quot;title&quot;&gt;Company Description&lt;/h2&gt;\n&lt;/div&gt;\n&lt;div class=&quot;wysiwyg&quot;&gt;\n&lt;p&gt;ecosio is a fast-growin...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-senior-renewals-manager-germany-474002",
+      "title": "Senior Renewals Manager - Germany",
+      "company": "gitlab",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Remote",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-15T15:51:28.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/teaching-finance-gmbh-co-kg/remote-senior-online-marketing-manager-hockenheim-185752",
+      "published_at": "2026-12-16T09:55:24.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-senior-renewals-manager-germany-474002",
       "tags": [
-        "Marketing",
-        "Remote"
+        "Renewals"
       ],
-      "description": "Senior Online Marketing Manager*in bei Teaching SocialsTeaching Socials ist eines der schnellstwachsenden Unternehmensberatungen im DACH-Raum und das führende B...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase dev...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-senior-renewals-manager-france-455753",
+      "title": "Senior Renewals Manager - France",
+      "company": "gitlab",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Remote",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T09:55:24.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-senior-renewals-manager-france-455753",
+      "tags": [
+        "Renewals"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase dev...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-solutions-architect-munich-396827",
+      "title": "Senior Solutions Architect",
+      "company": "celonis",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T09:55:21.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/senior-solutions-architect-munich-396827",
+      "tags": [
+        "Services"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — w...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-lead-deployment-architect-munich-437568",
+      "title": "Lead Deployment Architect",
+      "company": "celonis",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T09:55:21.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/celonis/lead-deployment-architect-munich-437568",
+      "tags": [
+        "Services"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — w...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-director-of-engineering-civil-government-and-commercial-berlin-485155",
+      "title": "Senior Director of Engineering - Civil Government and Commercial",
+      "company": "planetlabs",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T09:55:21.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/planetlabs/senior-director-of-engineering-civil-government-and-commercial-berlin-485155",
+      "tags": [
+        "Solutions (SWE)"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;Welcome to Planet. We believe in using space to help life on Earth.&lt;/strong&gt;&lt;/p&gt;\n&...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-director-of-sales-europe-463533",
+      "title": "Director of Sales, Europe",
+      "company": "planetlabs",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Remote",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T09:55:21.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/planetlabs/remote-director-of-sales-europe-463533",
+      "tags": [
+        "Sales Manager"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;Welcome to Planet. We believe in using space to help life on Earth.&lt;/strong&gt;&lt;/p&gt;\n&...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-engineering-manager-growth-pod-new-verticals-retail-berlin-52861",
+      "title": "Engineering Manager, Growth Pod (New Verticals Retail)",
+      "company": "wolt",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T09:55:20.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/wolt/engineering-manager-growth-pod-new-verticals-retail-berlin-52861",
+      "tags": [
+        "EMEA Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;span data-sheets-root=&quot;1&quot;&gt;About Wolt&lt;/span&gt;&lt;/h2&gt;\n&lt;p&gt;&lt;span data-sheets...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-staff-product-engineer-berlin-438525",
+      "title": "Staff Product Engineer",
+      "company": "intercom",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T09:55:20.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/intercom/staff-product-engineer-berlin-438525",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://fin.ai/&quot;&gt;Fin&lt;/a&gt;, now part of Salesforce, is on a mission to help bus...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-principal-engineer-berlin-440589",
+      "title": "Senior Principal Engineer",
+      "company": "intercom",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T09:55:20.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/intercom/senior-principal-engineer-berlin-440589",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://fin.ai/&quot;&gt;Fin&lt;/a&gt;, now part of Salesforce, is on a mission to help bus...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-engineering-manager-berlin-137823",
+      "title": "Senior Engineering Manager",
+      "company": "intercom",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T09:55:20.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/intercom/senior-engineering-manager-berlin-137823",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://fin.ai/&quot;&gt;Fin&lt;/a&gt;, now part of Salesforce, is on a mission to help bus...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-sales-operations-specialist-ai-automation-berlin-258341",
+      "title": "Sales Operations Specialist – AI & Automation (m/w/d)",
+      "company": "caronsale",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T09:55:20.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/caronsale/sales-operations-specialist-ai-automation-berlin-258341",
+      "tags": [
+        "Demand"
+      ],
+      "description": "&lt;div data-testid=&quot;markdown-response&quot;&gt;\n&lt;div data-testid=&quot;markdown-response&quot;&gt;\n&lt;p&gt;In den meisten Sales-Ops-Jobs pflegst du Da...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-inside-sales-manager-caddie-ai-berlin-197364",
+      "title": "Inside Sales Manager - Caddie AI (m/w/d)",
+      "company": "caronsale",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T09:55:20.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/caronsale/inside-sales-manager-caddie-ai-berlin-197364",
+      "tags": [
+        "Corporate Development"
+      ],
+      "description": "&lt;p&gt;Händler entscheiden jeden Tag, was sie für einen Gebrauchtwagen zahlen, oft nach Bauchgefühl. Caddie AI macht daraus eine Zahl: Aus der FIN werden Anka...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-account-executive-aussendienst-nord-ost-region-nordost-74001",
+      "title": "Account Executive Außendienst – Nord/Ost (m/w/d)",
+      "company": "caronsale",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Region Nordost",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T09:55:20.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/caronsale/account-executive-aussendienst-nord-ost-region-nordost-74001",
+      "tags": [
+        "Field Sales"
+      ],
+      "description": "&lt;div data-testid=&quot;markdown-response&quot;&gt;\n&lt;p&gt;Kein Standardvertrieb, keine Bauchentscheidungen. Du verkaufst ein komplexes Multiprodukt aus Pla...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-account-executive-aussendienst-grossraum-munster-recklinghausen-58418",
+      "title": "Account Executive Außendienst – Großraum Münster (m/w/d)",
+      "company": "caronsale",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Recklinghausen",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-16T09:55:20.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/caronsale/account-executive-aussendienst-grossraum-munster-recklinghausen-58418",
+      "tags": [
+        "Field Sales"
+      ],
+      "description": "&lt;p&gt;Kein Standardvertrieb, keine Bauchentscheidungen. Du verkaufst ein komplexes Multiprodukt aus Plattform, Pricing-Intelligenz, Logistik, Finanzierung un...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
