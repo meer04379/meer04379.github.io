@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T05:47:43.679Z",
+  "updated_at": "2026-12-23T05:01:38.608Z",
   "total_count": 31,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-22T05:47:43.678Z",
+      "published_at": "2026-12-23T05:01:38.608Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-22T05:47:43.678Z",
+      "published_at": "2026-12-23T05:01:38.608Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-22T05:47:43.678Z",
+      "published_at": "2026-12-23T05:01:38.608Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -331,272 +331,275 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-mid-senior-robotics-or-mechatronics-technician-engineer-munich-bavaria-399113",
-      "title": "(Mid/Senior) Robotics or Mechatronics Technician/Engineer (m/f/d)",
-      "company": "Agilerobotsse",
+      "id": "arbeit-sales-development-representative-dach-berlin-89876",
+      "title": "Sales Development Representative, DACH",
+      "company": "Andercore",
       "company_logo": "",
-      "category": "tech",
-      "location": "Munich, Bavaria",
+      "category": "marketing",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:55:26.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/mid-senior-robotics-or-mechatronics-technician-engineer-munich-bavaria-399113",
+      "published_at": "2026-12-23T03:40:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/andercore/sales-development-representative-dach-berlin-89876",
       "tags": [
-        "R&D Humanoids"
+        "Sales"
       ],
-      "description": "&lt;p&gt;&lt;/p&gt;\n&lt;h4&gt;About the role&lt;/h4&gt;\n&lt;p&gt;We are seeking a driven technician (m/f/d) with proven hands-on experience in mechanical assemb...",
+      "description": "About AndercoreAndercore is the AI-native supplier of industrial materials and goods for energy and infrastructure. We execute trade and distribution end-to-end...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-application-security-engineer-cologne-474132",
-      "title": "Application Security Engineer (m/f/d)",
-      "company": "SoSafe",
+      "id": "arbeit-remote-cinder-expert-network-218613",
+      "title": "Cinder Expert Network",
+      "company": "Cinder",
       "company_logo": "",
       "category": "tech",
-      "location": "Cologne",
-      "type": "Full Time",
+      "location": "Remote",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:40:13.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sosafe/application-security-engineer-cologne-474132",
+      "published_at": "2026-12-23T03:40:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cinder/remote-cinder-expert-network-218613",
       "tags": [
-        "Security"
+        "Talent Community"
       ],
-      "description": "Application Security Engineer (m/f/d) SoSafe has the ambition to become the leading human risk management provider in Europe. Our award-winning awareness platfo...",
+      "description": "Cinder is the mission-critical infrastructure that keeps the world's most important digital platforms true to what they stand for. The internet has always been ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-chief-of-staff-munich-12215",
-      "title": "Chief of Staff",
-      "company": "Mercura",
+      "id": "arbeit-ger-werkstudent-hr-administration-dusseldorf-24502",
+      "title": "GER | Werkstudent HR Administration (m/w/d)",
+      "company": "Emagine",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich",
+      "location": "Düsseldorf",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/mercura/chief-of-staff-munich-12215",
+      "published_at": "2026-12-23T03:40:15.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/emagine/ger-werkstudent-hr-administration-dusseldorf-24502",
       "tags": [
-        "Product & Operations"
+        "Group Functions"
       ],
-      "description": "About MercuraMercura (YC W25) is building agents for industrial trade. Our AI agents handle $6B+ in annual trade volume for manufacturers and distributors like ...",
+      "description": "Worum geht´s?Um Unterstützung für unser tolles HR-Team in Düsseldorf &amp; Frankfurt am Main. Gut gemischt und alle ziehen an einem Strang.Um Dich und Deine Zuk...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-frontend-engineer-gilching-367220",
-      "title": "Frontend Engineer (m/f/d)",
+      "id": "arbeit-senior-fpa-controller-gilching-444468",
+      "title": "Senior FP&A Controller (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "company_logo": "",
+      "category": "finance",
+      "location": "Gilching, Bayern, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-23T03:31:49.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-fpa-controller-gilching-444468",
+      "tags": [
+        "People & Finance"
+      ],
+      "description": "As a Senior FP&amp;A Controller, you will play a key role in driving the company´s financial planning, forecasting and performance analysis process. This is a h...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-working-student-content-media-production-gilching-414936",
+      "title": "Working Student Content & Media Production (m/f/d)",
       "company": "Quantum-Systems GmbH",
       "company_logo": "",
       "category": "tech",
       "location": "Gilching, Bayern, Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:31:35.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/frontend-engineer-gilching-367220",
+      "published_at": "2026-12-23T03:31:49.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/working-student-content-media-production-gilching-414936",
       "tags": [
-        "Software"
+        "Student & Early Professionals"
       ],
-      "description": "About the role:As a Frontend Developer (m/f/d) at Quantum-Systems, you will play an important role in developing modern, intuitive, and high-performance user in...",
+      "description": "About the role:Capture the moment. Tell the stories. Shape the future.Are you passionate about creating engaging content and supporting photo and video producti...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-group-controller-data-analytics-regensburg-10713",
-      "title": "Group Controller (m/f/d) Data & Analytics",
-      "company": "SGB-SMIT Group",
-      "company_logo": "",
-      "category": "finance",
-      "location": "Regensburg, Bayern, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:31:32.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sgb-smit-group/group-controller-data-analytics-regensburg-10713",
-      "tags": [
-        "Finance"
-      ],
-      "description": "Transform with us the future of energy ⚡The SGB‑SMIT Group is an international transformer manufacturer with locations in Europe, Asia and America. With reliabl...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-praktikantin-brand-product-marketing-berlin-288602",
-      "title": "Praktikant*in Brand & Product Marketing (m/w/d)",
-      "company": "Amperecloud GmbH",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Berlin , Berlin, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:31:32.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-288602",
-      "tags": [
-        "Marketing"
-      ],
-      "description": "Das Betriebssystem für die erneuerbaren Energien zu entwickeln, um nahtlose und effiziente Workflows zu gewährleisten, das ist unsere Mission. Unsere Mission is...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-embedded-software-engineer-munich-germany-334722",
-      "title": "Senior Embedded Software Engineer",
-      "company": "CesiumAstro",
+      "id": "arbeit-data-process-expert-operational-excellence-gilching-278863",
+      "title": "Data & Process Expert – Operational Excellence (m/w/d)",
+      "company": "Quantum-Systems GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich, Germany",
+      "location": "Gilching, Bayern, Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:07:41.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-embedded-software-engineer-munich-germany-334722",
+      "published_at": "2026-12-23T03:31:49.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/data-process-expert-operational-excellence-gilching-278863",
       "tags": [
-        "Engineering"
+        "Supply Chain"
       ],
-      "description": "At&nbsp;CesiumAstro, we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne ...",
+      "description": "About the role:Als Data &amp; Process Expert (m/w/d) im Team Operational Excellence verbesserst du Prozesse und Datenflüsse in Operations. Du verantwortest den ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-lead-communications-architect-munich-germany-308656",
-      "title": "Lead Communications Architect",
-      "company": "CesiumAstro",
+      "id": "arbeit-senior-quality-control-supplier-quality-specialist-counter-gilching-141992",
+      "title": "Senior Quality Control & Supplier Quality Specialist (m/f/d) - Counter",
+      "company": "Quantum-Systems GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich, Germany",
+      "location": "Gilching, Bayern, Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:07:40.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/lead-communications-architect-munich-germany-308656",
+      "published_at": "2026-12-23T03:31:49.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-quality-control-supplier-quality-specialist-counter-gilching-141992",
       "tags": [
-        "Engineering"
+        "Supply Chain"
       ],
-      "description": "At&nbsp;CesiumAstro, we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne ...",
+      "description": "Als Senior Quality Control &amp; Supplier Quality Specialist bei der QS Counter GmbH in Gilching übernimmst du eine zentrale Rolle für die Qualität unserer zuge...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-infrastructure-devops-engineer-100-remote-germany-frankfurt-370801",
-      "title": "Senior Infrastructure DevOps Engineer -100% Remote (Germany)",
-      "company": "Innocraft",
+      "id": "arbeit-remote-senior-projektentwickler-wohnungsbau-berlin-405578",
+      "title": "Senior Projektentwickler Wohnungsbau (m/w/d)",
+      "company": "Hypertrics GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Frankfurt",
-      "type": "Full Time",
+      "location": "Homeoffice",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:07:40.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/innocraft/senior-infrastructure-devops-engineer-100-remote-germany-frankfurt-370801",
+      "published_at": "2026-12-23T03:31:48.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/hypertrics-gmbh/remote-senior-projektentwickler-wohnungsbau-berlin-405578",
       "tags": [
-        "Engineering"
+        "Remote"
       ],
-      "description": "Help build the open future of digital intelligence!\nAt InnoCraft (trading as Matomo), we believe everyone has the right to data sovereignty, privacy, and amazin...",
+      "description": "Senior Projektentwickler Wohnungsbau (m/w/d)Standort: Berlin | Vollzeit | UnbefristetFür unseren Mandanten, ein etabliertes Unternehmen mit Projektentwicklung u...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-technical-product-owner-data-berlin-144428",
-      "title": "Senior Technical Product Owner – Data",
-      "company": "Lovehoney Group",
+      "id": "arbeit-remote-teamleiter-kalkulation-schlusselfertiger-hochbau-berlin-54617",
+      "title": "Teamleiter Kalkulation Schlüsselfertiger Hochbau (m/w/d)",
+      "company": "Hypertrics GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Homeoffice",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-23T03:31:48.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/hypertrics-gmbh/remote-teamleiter-kalkulation-schlusselfertiger-hochbau-berlin-54617",
+      "tags": [
+        "Remote"
+      ],
+      "description": "Teamleiter Kalkulation Schlüsselfertiger Hochbau (m/w/d)Standort: Berlin | Vollzeit | UnbefristetFür unseren Mandanten, ein etabliertes Bauunternehmen im Bereic...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-systemadministrator-windows-regensburg-40936",
+      "title": "Systemadministrator Windows (m/w/d)",
+      "company": "CipSoft GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Regensburg, Bayern, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-23T03:31:47.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cipsoft-gmbh/systemadministrator-windows-regensburg-40936",
+      "tags": [
+        "Technik"
+      ],
+      "description": "Seit 30 Jahren betreiben wir als unabhängiges, profitables Studio Tibia und entwickeln weitere lebendige Online-Spiele. Als Windows-Admin im Technik-Team unters...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-senior-accounting-umzug-nach-innsbruck-rosenheim-62167",
+      "title": "Senior Accounting (m/w/d) Umzug nach Innsbruck ⛰️",
+      "company": "ANGEHEUERT GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Homeoffice",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-23T03:31:45.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-accounting-umzug-nach-innsbruck-rosenheim-62167",
+      "tags": [
+        "Remote"
+      ],
+      "description": "Deine BenefitsAttraktive Vergütung: Erhalte ein monatliches Bruttogehalt ab 3.300€ auf Vollzeitbasis. Abhängig von deiner Qualifikation und Erfahrung ist eine d...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-senior-accounting-umzug-nach-innsbruck-fussen-415428",
+      "title": "Senior Accounting (m/w/d) Umzug nach Innsbruck ⛰️",
+      "company": "ANGEHEUERT GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Homeoffice",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-23T03:31:45.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-accounting-umzug-nach-innsbruck-fussen-415428",
+      "tags": [
+        "Remote"
+      ],
+      "description": "Deine BenefitsAttraktive Vergütung: Erhalte ein monatliches Bruttogehalt ab 3.300€ auf Vollzeitbasis. Abhängig von deiner Qualifikation und Erfahrung ist eine d...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-senior-backend-engineer-go-berlin-339380",
+      "title": "Senior Backend Engineer (Go) (m/w/d)",
+      "company": "Recare Deutschland GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Remote job",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-23T03:31:45.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-backend-engineer-go-berlin-339380",
+      "tags": [
+        "Engineering",
+        "Remote"
+      ],
+      "description": "About usAs one of Germany's leading HealthTech companies, we are transforming discharge management by making it technology driven, patient centered, and free of...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-senior-data-engineer-berlin-482925",
+      "title": "Senior Data Engineer (m/f/d)",
+      "company": "Recare Deutschland GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Remote job",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-23T03:31:45.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-data-engineer-berlin-482925",
+      "tags": [
+        "Product",
+        "Remote"
+      ],
+      "description": "As one of the leading German HealthTech companies, we are reshaping discharge management – technology-driven, patient-centered, and free from bureaucracy. In ad...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-werkstudent-growth-development-fitness-berlin-192091",
+      "title": "Werkstudent Growth & Development Fitness (m/w/d)",
+      "company": "Zirkla GmbH",
       "company_logo": "",
       "category": "tech",
       "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:07:38.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lovehoney-group/senior-technical-product-owner-data-berlin-144428",
-      "tags": [
-        "70.5. Tech - Data"
-      ],
-      "description": "Lovehoney Group is the world’s leading sexual wellbeing company, with the mission to elevate pleasure through innovative technologies, a data-driven approach, a...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-growth-marketing-manager-berlin-494781",
-      "title": "Senior Growth Marketing Manager",
-      "company": "Lovehoney Group",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T03:07:38.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lovehoney-group/senior-growth-marketing-manager-berlin-494781",
-      "tags": [
-        "24.1. Brand Management"
-      ],
-      "description": "Lovehoney Group is the world’s leading sexual wellbeing company, with the mission to elevate pleasure through innovative technologies, a data-driven approach, a...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-senior-value-engineer-police-bundeswehr-307009",
-      "title": "Senior Value Engineer - Police / Bundeswehr",
-      "company": "celonis",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T00:55:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-value-engineer-police-bundeswehr-307009",
+      "published_at": "2026-12-23T02:30:47.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/zirkla-gmbh/werkstudent-growth-development-fitness-berlin-192091",
       "tags": [
-        "Value Engineering"
+        "Remote",
+        "Business Development"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — w...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-senior-process-intelligence-ai-transformation-consultant-public-sector-151014",
-      "title": "Senior Process Intelligence & AI Transformation Consultant - Public Sector",
-      "company": "celonis",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T00:55:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-process-intelligence-ai-transformation-consultant-public-sector-151014",
-      "tags": [
-        "Value Engineering"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — w...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-senior-presales-and-solution-consultant-public-sector-457383",
-      "title": "Senior PreSales and Solution Consultant - Public Sector",
-      "company": "celonis",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T00:55:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-presales-and-solution-consultant-public-sector-457383",
-      "tags": [
-        "Value Engineering"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — w...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-senior-management-technology-consultant-ai-focus-public-sector-448986",
-      "title": "Senior Management & Technology Consultant (AI-focus) - Public Sector",
-      "company": "celonis",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-22T00:55:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-management-technology-consultant-ai-focus-public-sector-448986",
-      "tags": [
-        "Value Engineering"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — w...",
+      "description": "Deine Mission: Gewinne die ersten 100 Coaches für unsere App. Wie? Das findest du heraus.Zirkla ist eine App, in der Coaches ihre Coachees persönlich begleiten....",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
