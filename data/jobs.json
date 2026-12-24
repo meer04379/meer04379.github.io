@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T05:01:38.608Z",
-  "total_count": 31,
+  "updated_at": "2026-12-24T05:09:11.417Z",
+  "total_count": 30,
   "jobs": [
     {
       "id": "govt-ssc-cgl",
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-23T05:01:38.608Z",
+      "published_at": "2026-12-24T05:09:11.416Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-23T05:01:38.608Z",
+      "published_at": "2026-12-24T05:09:11.416Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-23T05:01:38.608Z",
+      "published_at": "2026-12-24T05:09:11.416Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -289,27 +289,6 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2091212",
-      "title": "Produktspezialist:in (German-speaking)",
-      "company": "Creative Force ",
-      "company_logo": "https://remotive.com/job/2091212/logo",
-      "category": "tech",
-      "location": "Europe, EMEA, Germany, European timezones",
-      "type": "Remote",
-      "salary": "Competitive / Best in Industry",
-      "published_at": "2026-11-25T11:26:35",
-      "url": "https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212",
-      "tags": [
-        "api",
-        "CSS",
-        "html",
-        "javascript"
-      ],
-      "description": "You know SaaS. You like helping people get it right. And you'd rather have a real conversation than a hard sell.\nDo you speak German natively and want to help o...",
-      "verified": true,
-      "source": "Remotive Verified"
-    },
-    {
       "id": "remotive-2091179",
       "title": "WordPress Theme & Plugin Developer",
       "company": "Steward Web Development",
@@ -331,275 +310,272 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-sales-development-representative-dach-berlin-89876",
-      "title": "Sales Development Representative, DACH",
-      "company": "Andercore",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-23T03:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/andercore/sales-development-representative-dach-berlin-89876",
-      "tags": [
-        "Sales"
-      ],
-      "description": "About AndercoreAndercore is the AI-native supplier of industrial materials and goods for energy and infrastructure. We execute trade and distribution end-to-end...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-cinder-expert-network-218613",
-      "title": "Cinder Expert Network",
-      "company": "Cinder",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-23T03:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cinder/remote-cinder-expert-network-218613",
-      "tags": [
-        "Talent Community"
-      ],
-      "description": "Cinder is the mission-critical infrastructure that keeps the world's most important digital platforms true to what they stand for. The internet has always been ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-ger-werkstudent-hr-administration-dusseldorf-24502",
-      "title": "GER | Werkstudent HR Administration (m/w/d)",
-      "company": "Emagine",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Düsseldorf",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-23T03:40:15.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/emagine/ger-werkstudent-hr-administration-dusseldorf-24502",
-      "tags": [
-        "Group Functions"
-      ],
-      "description": "Worum geht´s?Um Unterstützung für unser tolles HR-Team in Düsseldorf &amp; Frankfurt am Main. Gut gemischt und alle ziehen an einem Strang.Um Dich und Deine Zuk...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-fpa-controller-gilching-444468",
-      "title": "Senior FP&A Controller (m/f/d)",
-      "company": "Quantum-Systems GmbH",
+      "id": "arbeit-working-student-accounting-parsdorf-bavaria-411184",
+      "title": "Working Student - Accounting (m/f/d)",
+      "company": "isaraerospace",
       "company_logo": "",
       "category": "finance",
-      "location": "Gilching, Bayern, Germany",
+      "location": "Parsdorf, Bavaria",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-23T03:31:49.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-fpa-controller-gilching-444468",
+      "published_at": "2026-12-24T03:55:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/working-student-accounting-parsdorf-bavaria-411184",
       "tags": [
-        "People & Finance"
+        "Finance"
       ],
-      "description": "As a Senior FP&amp;A Controller, you will play a key role in driving the company´s financial planning, forecasting and performance analysis process. This is a h...",
+      "description": "&lt;p&gt;&lt;strong&gt;&lt;span lang=&quot;EN-US&quot;&gt;Mission Brief&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span lang=&quot;EN-US&quot;&gt;We are...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-working-student-content-media-production-gilching-414936",
-      "title": "Working Student Content & Media Production (m/f/d)",
-      "company": "Quantum-Systems GmbH",
+      "id": "arbeit-senior-fixed-assets-lease-accountant-parsdorf-bavaria-21868",
+      "title": "Senior Fixed Assets & Lease Accountant (m/f/d)",
+      "company": "isaraerospace",
       "company_logo": "",
-      "category": "tech",
-      "location": "Gilching, Bayern, Germany",
+      "category": "finance",
+      "location": "Parsdorf, Bavaria",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-23T03:31:49.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/working-student-content-media-production-gilching-414936",
+      "published_at": "2026-12-24T03:55:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-fixed-assets-lease-accountant-parsdorf-bavaria-21868",
       "tags": [
-        "Student & Early Professionals"
+        "Finance"
       ],
-      "description": "About the role:Capture the moment. Tell the stories. Shape the future.Are you passionate about creating engaging content and supporting photo and video producti...",
+      "description": "&lt;p&gt;&lt;strong&gt;Mission Brief&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Join Isar Aerospace as our primary accounting contact for fixed assets and leas...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-data-process-expert-operational-excellence-gilching-278863",
-      "title": "Data & Process Expert – Operational Excellence (m/w/d)",
-      "company": "Quantum-Systems GmbH",
+      "id": "arbeit-senior-devx-engineer-parsdorf-bavaria-104622",
+      "title": "Senior DevX Engineer (f/m/d)",
+      "company": "isaraerospace",
       "company_logo": "",
       "category": "tech",
-      "location": "Gilching, Bayern, Germany",
+      "location": "Parsdorf, Bavaria",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-23T03:31:49.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/data-process-expert-operational-excellence-gilching-278863",
+      "published_at": "2026-12-24T03:55:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-devx-engineer-parsdorf-bavaria-104622",
       "tags": [
-        "Supply Chain"
+        "Ground Systems"
       ],
-      "description": "About the role:Als Data &amp; Process Expert (m/w/d) im Team Operational Excellence verbesserst du Prozesse und Datenflüsse in Operations. Du verantwortest den ...",
+      "description": "&lt;p&gt;&lt;strong&gt;Mission Brief&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;As a &lt;strong&gt;Senior DevX Engineer&lt;/st...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-quality-control-supplier-quality-specialist-counter-gilching-141992",
-      "title": "Senior Quality Control & Supplier Quality Specialist (m/f/d) - Counter",
-      "company": "Quantum-Systems GmbH",
+      "id": "arbeit-senior-devops-engineer-parsdorf-bavaria-184110",
+      "title": "Senior DevOps Engineer (f/m/d)",
+      "company": "isaraerospace",
       "company_logo": "",
       "category": "tech",
-      "location": "Gilching, Bayern, Germany",
+      "location": "Parsdorf, Bavaria",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-23T03:31:49.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-quality-control-supplier-quality-specialist-counter-gilching-141992",
+      "published_at": "2026-12-24T03:55:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-devops-engineer-parsdorf-bavaria-184110",
       "tags": [
-        "Supply Chain"
+        "Ground Systems"
       ],
-      "description": "Als Senior Quality Control &amp; Supplier Quality Specialist bei der QS Counter GmbH in Gilching übernimmst du eine zentrale Rolle für die Qualität unserer zuge...",
+      "description": "&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Mission Brief&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;As a &lt;strong&...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-senior-projektentwickler-wohnungsbau-berlin-405578",
-      "title": "Senior Projektentwickler Wohnungsbau (m/w/d)",
-      "company": "Hypertrics GmbH",
+      "id": "arbeit-senior-application-software-engineer-data-analyitcs-parsdorf-bavaria-211326",
+      "title": "Senior Application Software Engineer, Data & Analyitcs (f/m/d)",
+      "company": "isaraerospace",
       "company_logo": "",
       "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-23T03:31:48.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/hypertrics-gmbh/remote-senior-projektentwickler-wohnungsbau-berlin-405578",
-      "tags": [
-        "Remote"
-      ],
-      "description": "Senior Projektentwickler Wohnungsbau (m/w/d)Standort: Berlin | Vollzeit | UnbefristetFür unseren Mandanten, ein etabliertes Unternehmen mit Projektentwicklung u...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-teamleiter-kalkulation-schlusselfertiger-hochbau-berlin-54617",
-      "title": "Teamleiter Kalkulation Schlüsselfertiger Hochbau (m/w/d)",
-      "company": "Hypertrics GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-23T03:31:48.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/hypertrics-gmbh/remote-teamleiter-kalkulation-schlusselfertiger-hochbau-berlin-54617",
-      "tags": [
-        "Remote"
-      ],
-      "description": "Teamleiter Kalkulation Schlüsselfertiger Hochbau (m/w/d)Standort: Berlin | Vollzeit | UnbefristetFür unseren Mandanten, ein etabliertes Bauunternehmen im Bereic...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-systemadministrator-windows-regensburg-40936",
-      "title": "Systemadministrator Windows (m/w/d)",
-      "company": "CipSoft GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Regensburg, Bayern, Deutschland",
+      "location": "Parsdorf, Bavaria",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-23T03:31:47.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cipsoft-gmbh/systemadministrator-windows-regensburg-40936",
+      "published_at": "2026-12-24T03:55:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-application-software-engineer-data-analyitcs-parsdorf-bavaria-211326",
       "tags": [
-        "Technik"
+        "Ground Systems"
       ],
-      "description": "Seit 30 Jahren betreiben wir als unabhängiges, profitables Studio Tibia und entwickeln weitere lebendige Online-Spiele. Als Windows-Admin im Technik-Team unters...",
+      "description": "&lt;p&gt;&lt;strong&gt;Mission Brief&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Our Data Platform consolidates struc...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-senior-accounting-umzug-nach-innsbruck-rosenheim-62167",
-      "title": "Senior Accounting (m/w/d) Umzug nach Innsbruck ⛰️",
-      "company": "ANGEHEUERT GmbH",
+      "id": "arbeit-senior-application-portfolio-manager-ai-data-transformation-parsdorf-bavaria-491995",
+      "title": "Senior Application Portfolio Manager, AI & Data Transformation (f/m/d)",
+      "company": "isaraerospace",
       "company_logo": "",
       "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
+      "location": "Parsdorf, Bavaria",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-23T03:31:45.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-accounting-umzug-nach-innsbruck-rosenheim-62167",
+      "published_at": "2026-12-24T03:55:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-application-portfolio-manager-ai-data-transformation-parsdorf-bavaria-491995",
       "tags": [
-        "Remote"
+        "AI & Data Transformation"
       ],
-      "description": "Deine BenefitsAttraktive Vergütung: Erhalte ein monatliches Bruttogehalt ab 3.300€ auf Vollzeitbasis. Abhängig von deiner Qualifikation und Erfahrung ist eine d...",
+      "description": "&lt;p&gt;&lt;strong&gt;Mission Brief&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Isar Aerospace builds and launches r...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-senior-accounting-umzug-nach-innsbruck-fussen-415428",
-      "title": "Senior Accounting (m/w/d) Umzug nach Innsbruck ⛰️",
-      "company": "ANGEHEUERT GmbH",
+      "id": "arbeit-senior-agent-platform-engineer-parsdorf-bavaria-253324",
+      "title": "Senior Agent Platform Engineer (f/m/d)",
+      "company": "isaraerospace",
       "company_logo": "",
       "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
+      "location": "Parsdorf, Bavaria",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-23T03:31:45.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-accounting-umzug-nach-innsbruck-fussen-415428",
+      "published_at": "2026-12-24T03:55:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-agent-platform-engineer-parsdorf-bavaria-253324",
       "tags": [
-        "Remote"
+        "AI & Data Transformation"
       ],
-      "description": "Deine BenefitsAttraktive Vergütung: Erhalte ein monatliches Bruttogehalt ab 3.300€ auf Vollzeitbasis. Abhängig von deiner Qualifikation und Erfahrung ist eine d...",
+      "description": "&lt;p&gt;&lt;strong&gt;Mission Brief&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span class=&quot;EOP Selected SCXW91886055 BCX0&quot; data-ccp-props=&quot;...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-senior-backend-engineer-go-berlin-339380",
-      "title": "Senior Backend Engineer (Go) (m/w/d)",
-      "company": "Recare Deutschland GmbH",
+      "id": "arbeit-product-owner-monitoring-software-parsdorf-bavaria-76441",
+      "title": "Product Owner Monitoring Software (f/m/d)",
+      "company": "isaraerospace",
       "company_logo": "",
       "category": "tech",
-      "location": "Remote job",
-      "type": "Remote",
+      "location": "Parsdorf, Bavaria",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-23T03:31:45.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-backend-engineer-go-berlin-339380",
+      "published_at": "2026-12-24T03:55:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/product-owner-monitoring-software-parsdorf-bavaria-76441",
       "tags": [
-        "Engineering",
-        "Remote"
+        "Ground Systems"
       ],
-      "description": "About usAs one of Germany's leading HealthTech companies, we are transforming discharge management by making it technology driven, patient centered, and free of...",
+      "description": "&lt;p&gt;&lt;strong&gt;Mission Brief&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;&lt;span class=&quot;TextRun SCXW231...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-senior-data-engineer-berlin-482925",
-      "title": "Senior Data Engineer (m/f/d)",
-      "company": "Recare Deutschland GmbH",
+      "id": "arbeit-product-designer-parsdorf-bavaria-400409",
+      "title": "Product Designer (f/m/d)",
+      "company": "isaraerospace",
       "company_logo": "",
       "category": "tech",
-      "location": "Remote job",
-      "type": "Remote",
+      "location": "Parsdorf, Bavaria",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-23T03:31:45.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-data-engineer-berlin-482925",
+      "published_at": "2026-12-24T03:55:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/product-designer-parsdorf-bavaria-400409",
       "tags": [
-        "Product",
-        "Remote"
+        "Ground Systems"
       ],
-      "description": "As one of the leading German HealthTech companies, we are reshaping discharge management – technology-driven, patient-centered, and free from bureaucracy. In ad...",
+      "description": "&lt;p&gt;&lt;strong&gt;Mission Brief&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Ground Control Systems software plat...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-werkstudent-growth-development-fitness-berlin-192091",
-      "title": "Werkstudent Growth & Development Fitness (m/w/d)",
-      "company": "Zirkla GmbH",
+      "id": "arbeit-manager-data-analytics-parsdorf-bavaria-421196",
+      "title": "Manager Data & Analytics (f/m/d)",
+      "company": "isaraerospace",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
-      "type": "Remote",
+      "location": "Parsdorf, Bavaria",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-23T02:30:47.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/zirkla-gmbh/werkstudent-growth-development-fitness-berlin-192091",
+      "published_at": "2026-12-24T03:55:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/manager-data-analytics-parsdorf-bavaria-421196",
       "tags": [
-        "Remote",
-        "Business Development"
+        "Ground Systems"
       ],
-      "description": "Deine Mission: Gewinne die ersten 100 Coaches für unsere App. Wie? Das findest du heraus.Zirkla ist eine App, in der Coaches ihre Coachees persönlich begleiten....",
+      "description": "&lt;p&gt;&lt;strong&gt;Mission Brief&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;The team behind our data infrastruct...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-forward-deployed-ai-engineer-parsdorf-bavaria-18503",
+      "title": "Forward Deployed AI Engineer (f/m/d)",
+      "company": "isaraerospace",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Parsdorf, Bavaria",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-24T03:55:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/forward-deployed-ai-engineer-parsdorf-bavaria-18503",
+      "tags": [
+        "AI & Data Transformation"
+      ],
+      "description": "&lt;p&gt;&lt;strong&gt;Mission Brief&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span class=&quot;TextRun SCXW91886055 BCX0&quot; lang=&quot;EN-GB&quot; dat...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-director-erp-digital-thread-parsdorf-bavaria-50267",
+      "title": "Director ERP & Digital Thread (f/m/d)",
+      "company": "isaraerospace",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Parsdorf, Bavaria",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-24T03:55:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/director-erp-digital-thread-parsdorf-bavaria-50267",
+      "tags": [
+        "AI & Data Transformation"
+      ],
+      "description": "&lt;p&gt;&lt;strong&gt;Mission Brief&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Isar Aerospace builds and launches r...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-data-backend-software-engineer-parsdorf-bavaria-245056",
+      "title": "Data & Backend Software Engineer (f/m/d)",
+      "company": "isaraerospace",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Parsdorf, Bavaria",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-24T03:55:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/data-backend-software-engineer-parsdorf-bavaria-245056",
+      "tags": [
+        "Ground Systems"
+      ],
+      "description": "&lt;p&gt;&lt;strong&gt;Mission Brief&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;A launch campaign produces terabytes...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-backup-dr-engineer-ai-data-transformation-parsdorf-bavaria-136972",
+      "title": "Backup & DR Engineer, AI & Data Transformation (f/m/d)",
+      "company": "isaraerospace",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Parsdorf, Bavaria",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-24T03:55:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/backup-dr-engineer-ai-data-transformation-parsdorf-bavaria-136972",
+      "tags": [
+        "AI & Data Transformation"
+      ],
+      "description": "&lt;p&gt;&lt;strong&gt;Mission Brief&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Isar Aerospace builds and launches r...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-application-software-engineer-data-analytics-parsdorf-bavaria-70139",
+      "title": "Application Software Engineer, Data & Analytics (f/m/d)",
+      "company": "isaraerospace",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Parsdorf, Bavaria",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-24T03:55:38.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/application-software-engineer-data-analytics-parsdorf-bavaria-70139",
+      "tags": [
+        "Ground Systems"
+      ],
+      "description": "&lt;p&gt;&lt;strong&gt;Mission Brief&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Our Data Platform consolidates struc...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
