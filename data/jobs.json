@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T04:52:41.009Z",
-  "total_count": 30,
+  "updated_at": "2026-12-27T04:40:29.938Z",
+  "total_count": 29,
   "jobs": [
     {
       "id": "govt-ssc-cgl",
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-26T04:52:41.009Z",
+      "published_at": "2026-12-27T04:40:29.938Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-26T04:52:41.009Z",
+      "published_at": "2026-12-27T04:40:29.938Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-26T04:52:41.009Z",
+      "published_at": "2026-12-27T04:40:29.938Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -289,294 +289,278 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2091179",
-      "title": "WordPress Theme & Plugin Developer",
-      "company": "Steward Web Development",
-      "company_logo": "https://remotive.com/job/2091179/logo",
+      "id": "arbeit-remote-senior-data-scientist-research-eu-uk-berlin-244525",
+      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
+      "company": "Makersite GmbH",
+      "company_logo": "",
       "category": "tech",
-      "location": "Americas, LATAM, Canada, USA timezones",
+      "location": "Remote job",
       "type": "Remote",
-      "salary": "$57K - $67K",
-      "published_at": "2026-11-24T10:31:32",
-      "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-27T00:51:46.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-244525",
       "tags": [
-        "fullstack",
-        "wordpress",
-        "OOP",
-        "themes"
+        "Technology",
+        "Remote"
       ],
-      "description": "About the Role\nWe're seeking a talented Fullstack WordPress Developer with strong expertise in custom theme and plugin development. You'll work on WordPress pro...",
+      "description": "Senior Data Scientist - Research (m/f/x)&nbsp;Location: EU(Remote)&nbsp;&nbsp;Who You’ll Work For:&nbsp;&nbsp;At Makersite, we're pioneering the future of susta...",
       "verified": true,
-      "source": "Remotive Verified"
+      "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-software-trainer-minerva-all-genders-berlin-munich-bavaria-467584",
-      "title": "Software Trainer Minerva (All genders)",
-      "company": "Skdse",
+      "id": "arbeit-senior-cloud-developer-bonn-226571",
+      "title": "Senior Cloud Developer (m/w/d)",
+      "company": "virtual7 GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin; Munich, Bavaria",
+      "location": "Bonn, Nordrhein-Westfalen, Deutschland",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T03:55:24.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/software-trainer-minerva-all-genders-berlin-munich-bavaria-467584",
+      "published_at": "2026-12-27T00:51:44.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-cloud-developer-bonn-226571",
       "tags": [
-        "Minerva Frontline"
+        "Customer Cluster Defense & Public Security"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-radar-signal-processing-engineer-all-genders-munich-bavaria-41843",
-      "title": "Senior Radar Signal Processing Engineer (All Genders)",
-      "company": "Skdse",
+      "id": "arbeit-remote-senior-network-engineer-bonn-313227",
+      "title": "Senior Network Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich, Bavaria",
-      "type": "Full Time",
+      "location": "Homeoffice",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T03:55:24.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-radar-signal-processing-engineer-all-genders-munich-bavaria-41843",
+      "published_at": "2026-12-27T00:51:44.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-313227",
       "tags": [
-        "Engineering"
+        "Customer Cluster Defense & Public Security",
+        "Remote"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-recruitment-support-working-student-all-genders-berlin-munich-bavaria-158935",
-      "title": "Recruitment Support - Working Student (All genders)",
-      "company": "Skdse",
-      "company_logo": "",
-      "category": "design",
-      "location": "Berlin; Munich, Bavaria",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T03:55:24.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/recruitment-support-working-student-all-genders-berlin-munich-bavaria-158935",
-      "tags": [
-        "Talent Acquisition"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-forward-deployed-engineer-dach-munich-17436",
-      "title": "Forward Deployed Engineer, DACH",
-      "company": "Telnyx",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T03:55:24.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/telnyx/forward-deployed-engineer-dach-munich-17436",
-      "tags": [
-        "Sales"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Telnyx&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;&lt;span style=&quot;font-weight: 400...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-solutions-consultant-databricks-magdeburg-saxony-anhalt-313944",
-      "title": "Senior Solutions Consultant – Databricks (m/f/d)",
-      "company": "Ultratendency",
+      "id": "arbeit-remote-cloud-platform-engineer-betrieb-bonn-395908",
+      "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
+      "company": "virtual7 GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Magdeburg, Saxony-Anhalt",
-      "type": "Full Time",
+      "location": "Homeoffice",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T03:55:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/ultratendency/senior-solutions-consultant-databricks-magdeburg-saxony-anhalt-313944",
+      "published_at": "2026-12-27T00:51:44.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-395908",
       "tags": [
-        "Engineering"
+        "Customer Cluster Defense & Public Security",
+        "Remote"
       ],
-      "description": "&lt;h2&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span data-ccp-parastyle=&quot;heading 1&quot;&gt;Über uns&lt;/span&gt;&lt;/span&gt;&lt;/s...",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-resident-solutions-architect-databricks-magdeburg-saxony-anhalt-491591",
-      "title": "Resident Solutions Architect – Databricks (m/f/d)",
-      "company": "Ultratendency",
+      "id": "arbeit-remote-senior-cloud-software-engineer-bonn-115614",
+      "title": "Senior Cloud Software Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Magdeburg, Saxony-Anhalt",
-      "type": "Full Time",
+      "location": "Homeoffice",
+      "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T03:55:23.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/ultratendency/resident-solutions-architect-databricks-magdeburg-saxony-anhalt-491591",
+      "published_at": "2026-12-27T00:51:44.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614",
       "tags": [
-        "Engineering"
+        "Customer Cluster Defense & Public Security",
+        "Remote"
       ],
-      "description": "&lt;p&gt;&lt;span data-contrast=&quot;none&quot;&gt;&lt;span class=&quot;TextRun SCXW201077449 BCX0&quot; lang=&quot;DE-DE&quot; data-contrast=&quot;none&quot;&...",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-social-media-manager-mensch-cologne-446497",
-      "title": "Senior Social Media Manager (Mensch)",
-      "company": "wppmedia",
+      "id": "arbeit-product-lead-adtech-berlin-381241",
+      "title": "Product Lead - Adtech",
+      "company": "Almedia",
       "company_logo": "",
-      "category": "marketing",
-      "location": "Cologne",
+      "category": "tech",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T03:55:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-social-media-manager-mensch-cologne-446497",
+      "published_at": "2026-12-27T00:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/almedia/product-lead-adtech-berlin-381241",
       "tags": [
-        "Marketing"
+        "Product"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About WPP Media&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;WPP is the trusted growth partner for the wo...",
+      "description": "Our bar is high, and this is the best place for ambitious builders.Bootstrapped and profitable from day one, Almedia is Germany’s fastest-growing company (FT100...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-account-executive-commercial-public-accounts-330483",
-      "title": "Account Executive, Commercial - Public Accounts",
-      "company": "veeamsoftware",
+      "id": "arbeit-mitarbeiter-prozess-und-qualitatsmanagement-essen-112123",
+      "title": "Mitarbeiter Prozess- und Qualitätsmanagement (m/w/d)",
+      "company": "FLC-GROUP",
       "company_logo": "",
-      "category": "marketing",
+      "category": "tech",
+      "location": "Essen",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-27T00:00:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/flc-group/mitarbeiter-prozess-und-qualitatsmanagement-essen-112123",
+      "tags": [
+        "Quality Management"
+      ],
+      "description": "Über die FLC-GROUPDie FLC-GROUP vereint Catering, Gemeinschaftsverpflegung und verschiedene Dienstleistungen in einer Unternehmensgruppe.Mit mehreren eigenständ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-people-ops-intern-berlin-429320",
+      "title": "People Ops Intern",
+      "company": "Taktile",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin Office",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-26T21:40:22.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/taktile/people-ops-intern-berlin-429320",
+      "tags": [
+        "People"
+      ],
+      "description": "About The RoleTaktile empowers financial institutions to transform into truly AI-native organizations. We're growing rapidly with enterprise customers across ba...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-software-engineer-operations-research-212898",
+      "title": "Software Engineer, Operations Research",
+      "company": "Circuithub",
+      "company_logo": "",
+      "category": "tech",
       "location": "Remote",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T03:55:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/veeamsoftware/remote-account-executive-commercial-public-accounts-330483",
+      "published_at": "2026-12-26T21:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
       "tags": [
-        "Field Sales",
-        "Central 1000030"
+        "Software Engineering"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;div class=&quot;elementToProof&quot;&gt;\n&lt;p&gt;Veeam is the Data and AI Trust Company, specializing in helping...",
+      "description": "About CircuitHubCircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-technical-product-lead-hamburg-477667",
-      "title": "Technical Product Lead (f/m/d)",
-      "company": "adjoe",
+      "id": "arbeit-creative-strategist-producer-berlin-475364",
+      "title": "Creative Strategist & Producer (m/f/d)",
+      "company": "praxipal",
       "company_logo": "",
       "category": "tech",
-      "location": "Hamburg",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T03:40:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/adjoe/technical-product-lead-hamburg-477667",
+      "published_at": "2026-12-26T21:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/praxipal/creative-strategist-producer-berlin-475364",
       "tags": [
-        "adjoe"
+        "Go-to-Market"
       ],
-      "description": "adjoe builds the technologies behind mobile apps growth and monetization. With our core product Playtime Arcade, we've become the global leader in rewarded adve...",
+      "description": "TL;DR - We’re building the healthcare workforce for tomorrow. Our AI receptionist Luna is already automating patient communication in medical practices today. A...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-lead-commercial-sales-munich-231388",
-      "title": "Lead Commercial Sales",
-      "company": "The Exploration Company",
+      "id": "arbeit-first-line-manager-all-genders-munich-338661",
+      "title": "First Line Manager (all genders)",
+      "company": "Lio",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich",
+      "location": "Munich Office",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T03:40:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/lead-commercial-sales-munich-231388",
+      "published_at": "2026-12-26T18:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/first-line-manager-all-genders-munich-338661",
       "tags": [
-        "Commercial"
+        "Go-To-Market"
       ],
-      "description": "Here at The Exploration Company, we are building spacecraft for humanity.We want you as a talented Lead Commercial Sales &amp; Business Development professional...",
+      "description": "We're building a sales team that wins, and we're looking for the leaders who'll make it happen.As a First Line Manager at Lio, you're a true player-coach. You b...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-enterprise-systems-principal-munich-48689",
-      "title": "Enterprise Systems Principal",
-      "company": "The Exploration Company",
+      "id": "arbeit-director-sales-all-genders-munich-59322",
+      "title": "Director Sales (all genders)",
+      "company": "Lio",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich",
+      "location": "Munich Office",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T03:40:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/enterprise-systems-principal-munich-48689",
+      "published_at": "2026-12-26T18:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/director-sales-all-genders-munich-59322",
       "tags": [
-        "Digital Systems"
+        "Go-To-Market"
       ],
-      "description": "Here at The Exploration Company, we are building spacecraft for humanity.We are looking for a senior delivery leader to own the implementation and continuous ev...",
+      "description": "We're building a sales team that wins, and we're looking for the leaders who'll make it happen.As Director Sales at Lio, you're a true player-coach. You build, ...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-ai-process-forward-deployed-engineer-62163",
-      "title": "AI Process Forward Deployed Engineer",
-      "company": "Camunda",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T03:40:20.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-ai-process-forward-deployed-engineer-62163",
-      "tags": [
-        "Sales"
-      ],
-      "description": "Camunda is the enterprise platform for agentic orchestration, enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end bus...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-gtm-engineer-sales-operations-crm-management-berlin-173932",
-      "title": "GTM Engineer - Sales Operations CRM Management",
-      "company": "Pergolux",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Berlin | Global Team",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T03:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/pergolux/gtm-engineer-sales-operations-crm-management-berlin-173932",
-      "tags": [
-        "Sales"
-      ],
-      "description": "As the GTM Engineer - Sales Operations CRM Management (m/w/d), you will own the systems that run sales and marketing across PERGOLUX's global operations, with H...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-enterprise-account-executive-public-sector-germany-munich-318963",
-      "title": "Enterprise Account Executive, Public Sector, Germany",
-      "company": "Mistral.ai",
+      "id": "arbeit-ai-automation-lead-berlin-32766",
+      "title": "AI & Automation Lead (f/m/x)",
+      "company": "Lemon Markets",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich",
+      "location": "Berlin (Hybrid)",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T03:40:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/mistralai/enterprise-account-executive-public-sector-germany-munich-318963",
-      "tags": [
-        "Business"
-      ],
-      "description": "About MistralMistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-head-of-propulsion-battery-system-all-genders-munich-349110",
-      "title": "Head of Propulsion Battery System (all genders)",
-      "company": "væridion",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich HQ",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T03:40:15.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/head-of-propulsion-battery-system-all-genders-munich-349110",
+      "published_at": "2026-12-26T18:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/ai-automation-lead-berlin-32766",
       "tags": [
         "Engineering"
       ],
-      "description": "Your Mission:Join VÆRIDION on our journey to develop the world’s first electric nine-seater aircraft.As Head of Propulsion Battery System (PBS), you will lead V...",
+      "description": "About lemon.markets 🍋We grow investing opportunities for all European customers and businesses, providing seamless access to capital markets. We enable everyon...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-39379",
+      "title": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
+      "company": "thexton armstrong",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-26T17:00:40.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-39379",
+      "tags": [
+        "Remote",
+        "Business Consulting"
+      ],
+      "description": "Unternehmensberater / Geschäftsführender Partner (m/w/d) Mittelstand - Region: Metropolregion Hamburg / Partnerschaft (Exklusivgebiet)Ihre Führungserfahrung. Ih...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-401040",
+      "title": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
+      "company": "thexton armstrong",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-26T17:00:40.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-401040",
+      "tags": [
+        "Remote",
+        "Business Consulting"
+      ],
+      "description": "Unternehmensberater / Geschäftsführender Partner (m/w/d) Mittelstand - Region: Metropolregion Hannover / Partnerschaft (Exklusivgebiet)Ihre Führungserfahrung. I...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
