@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T04:40:29.938Z",
+  "updated_at": "2026-12-28T05:03:34.028Z",
   "total_count": 29,
   "jobs": [
     {
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-27T04:40:29.938Z",
+      "published_at": "2026-12-28T05:03:34.028Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-27T04:40:29.938Z",
+      "published_at": "2026-12-28T05:03:34.028Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-27T04:40:29.938Z",
+      "published_at": "2026-12-28T05:03:34.028Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -289,278 +289,273 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-remote-senior-data-scientist-research-eu-uk-berlin-244525",
-      "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
-      "company": "Makersite GmbH",
+      "id": "arbeit-senior-radar-navigation-engineer-all-genders-munich-bavaria-416655",
+      "title": "Senior Radar Navigation Engineer (All Genders)",
+      "company": "Skdse",
       "company_logo": "",
       "category": "tech",
-      "location": "Remote job",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T00:51:46.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-244525",
-      "tags": [
-        "Technology",
-        "Remote"
-      ],
-      "description": "Senior Data Scientist - Research (m/f/x)&nbsp;Location: EU(Remote)&nbsp;&nbsp;Who You’ll Work For:&nbsp;&nbsp;At Makersite, we're pioneering the future of susta...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-cloud-developer-bonn-226571",
-      "title": "Senior Cloud Developer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Bonn, Nordrhein-Westfalen, Deutschland",
+      "location": "Munich, Bavaria",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T00:51:44.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-cloud-developer-bonn-226571",
-      "tags": [
-        "Customer Cluster Defense & Public Security"
-      ],
-      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-senior-network-engineer-bonn-313227",
-      "title": "Senior Network Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T00:51:44.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-313227",
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-cloud-platform-engineer-betrieb-bonn-395908",
-      "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
-      "company": "virtual7 GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T00:51:44.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-395908",
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-senior-cloud-software-engineer-bonn-115614",
-      "title": "Senior Cloud Software Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T00:51:44.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614",
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-product-lead-adtech-berlin-381241",
-      "title": "Product Lead - Adtech",
-      "company": "Almedia",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T00:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/almedia/product-lead-adtech-berlin-381241",
-      "tags": [
-        "Product"
-      ],
-      "description": "Our bar is high, and this is the best place for ambitious builders.Bootstrapped and profitable from day one, Almedia is Germany’s fastest-growing company (FT100...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-mitarbeiter-prozess-und-qualitatsmanagement-essen-112123",
-      "title": "Mitarbeiter Prozess- und Qualitätsmanagement (m/w/d)",
-      "company": "FLC-GROUP",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Essen",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-27T00:00:42.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/flc-group/mitarbeiter-prozess-und-qualitatsmanagement-essen-112123",
-      "tags": [
-        "Quality Management"
-      ],
-      "description": "Über die FLC-GROUPDie FLC-GROUP vereint Catering, Gemeinschaftsverpflegung und verschiedene Dienstleistungen in einer Unternehmensgruppe.Mit mehreren eigenständ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-people-ops-intern-berlin-429320",
-      "title": "People Ops Intern",
-      "company": "Taktile",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin Office",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T21:40:22.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/taktile/people-ops-intern-berlin-429320",
-      "tags": [
-        "People"
-      ],
-      "description": "About The RoleTaktile empowers financial institutions to transform into truly AI-native organizations. We're growing rapidly with enterprise customers across ba...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-software-engineer-operations-research-212898",
-      "title": "Software Engineer, Operations Research",
-      "company": "Circuithub",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Remote",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T21:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
-      "tags": [
-        "Software Engineering"
-      ],
-      "description": "About CircuitHubCircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-creative-strategist-producer-berlin-475364",
-      "title": "Creative Strategist & Producer (m/f/d)",
-      "company": "praxipal",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T21:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/praxipal/creative-strategist-producer-berlin-475364",
-      "tags": [
-        "Go-to-Market"
-      ],
-      "description": "TL;DR - We’re building the healthcare workforce for tomorrow. Our AI receptionist Luna is already automating patient communication in medical practices today. A...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-first-line-manager-all-genders-munich-338661",
-      "title": "First Line Manager (all genders)",
-      "company": "Lio",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich Office",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T18:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lio/first-line-manager-all-genders-munich-338661",
-      "tags": [
-        "Go-To-Market"
-      ],
-      "description": "We're building a sales team that wins, and we're looking for the leaders who'll make it happen.As a First Line Manager at Lio, you're a true player-coach. You b...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-director-sales-all-genders-munich-59322",
-      "title": "Director Sales (all genders)",
-      "company": "Lio",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich Office",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T18:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lio/director-sales-all-genders-munich-59322",
-      "tags": [
-        "Go-To-Market"
-      ],
-      "description": "We're building a sales team that wins, and we're looking for the leaders who'll make it happen.As Director Sales at Lio, you're a true player-coach. You build, ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-ai-automation-lead-berlin-32766",
-      "title": "AI & Automation Lead (f/m/x)",
-      "company": "Lemon Markets",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin (Hybrid)",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T18:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/ai-automation-lead-berlin-32766",
+      "published_at": "2026-12-28T03:55:19.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-radar-navigation-engineer-all-genders-munich-bavaria-416655",
       "tags": [
         "Engineering"
       ],
-      "description": "About lemon.markets 🍋We grow investing opportunities for all European customers and businesses, providing seamless access to capital markets. We enable everyon...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-39379",
-      "title": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
-      "company": "thexton armstrong",
+      "id": "arbeit-senior-embedded-systems-test-engineer-all-genders-munich-bavaria-303658",
+      "title": "Senior Embedded Systems Test Engineer (All Genders)",
+      "company": "Skdse",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
-      "type": "Remote",
+      "location": "Munich, Bavaria",
+      "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T17:00:40.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-39379",
+      "published_at": "2026-12-28T03:55:19.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-embedded-systems-test-engineer-all-genders-munich-bavaria-303658",
       "tags": [
-        "Remote",
-        "Business Consulting"
+        "OWE-V"
       ],
-      "description": "Unternehmensberater / Geschäftsführender Partner (m/w/d) Mittelstand - Region: Metropolregion Hamburg / Partnerschaft (Exklusivgebiet)Ihre Führungserfahrung. Ih...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-401040",
-      "title": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
-      "company": "thexton armstrong",
+      "id": "arbeit-senior-configuration-manager-all-genders-munich-bavaria-68669",
+      "title": "Senior Configuration Manager (All Genders)",
+      "company": "Skdse",
       "company_logo": "",
       "category": "tech",
-      "location": "Berlin",
+      "location": "Munich, Bavaria",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-28T03:55:19.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-configuration-manager-all-genders-munich-bavaria-68669",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-computer-vision-engineer-all-genders-berlin-munich-bavaria-293921",
+      "title": "Senior Computer Vision Engineer (All Genders)",
+      "company": "Skdse",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin; Munich, Bavaria",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-28T03:55:19.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-computer-vision-engineer-all-genders-berlin-munich-bavaria-293921",
+      "tags": [
+        "Perception & AI"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-flight-test-engineer-all-genders-munich-bavaria-293228",
+      "title": "Flight Test Engineer (All Genders)",
+      "company": "Skdse",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich, Bavaria",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-28T03:55:19.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/flight-test-engineer-all-genders-munich-bavaria-293228",
+      "tags": [
+        "Flight Test"
+      ],
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-sales-development-representative-german-speaking-all-genders-munich-244686",
+      "title": "Sales Development Representative - German Speaking (all genders)",
+      "company": "Kertos",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-28T03:40:21.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/kertos/sales-development-representative-german-speaking-all-genders-munich-244686",
+      "tags": [
+        "Growth"
+      ],
+      "description": "Compliance is what stands between a European company and its next enterprise deal. Kertos clears it. Information security, data protection, and AI management ru...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-performance-marketing-manager-all-genders-munich-486687",
+      "title": "Performance Marketing Manager (all genders)",
+      "company": "Holidu",
+      "company_logo": "",
+      "category": "marketing",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-28T03:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/holidu/performance-marketing-manager-all-genders-munich-486687",
+      "tags": [
+        "Marketing"
+      ],
+      "description": "Holidu is one of the world’s fastest-growing holiday rental technology companies. Our mission is to make booking and hosting holiday homes free of doubt and ful...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-finance-accounting-manager-stuttgart-392795",
+      "title": "Finance & Accounting Manager (m/f/d)",
+      "company": "Sereact GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Stuttgart Schockenriedstr. 17",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-28T03:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/finance-accounting-manager-stuttgart-392795",
+      "tags": [
+        "Business Operations"
+      ],
+      "description": "Finance &amp; Accounting Manager (m/f/d)Building a finance function from zero is rare — doing it at a fast-growing robotics AI company is rarer. Sereact is scal...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-praktikant-consulting-headquarter-hamburg-und-stuttgart-498915",
+      "title": "Praktikant Consulting (w/m/d) | Headquarter Hamburg und Stuttgart",
+      "company": "enomyc GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Homeoffice",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-26T17:00:40.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-401040",
+      "published_at": "2026-12-28T03:31:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enomyc-gmbh/remote-praktikant-consulting-headquarter-hamburg-und-stuttgart-498915",
       "tags": [
-        "Remote",
-        "Business Consulting"
+        "Remote"
       ],
-      "description": "Unternehmensberater / Geschäftsführender Partner (m/w/d) Mittelstand - Region: Metropolregion Hannover / Partnerschaft (Exklusivgebiet)Ihre Führungserfahrung. I...",
+      "description": "Wir sind die europaweit agierende Beratung für mittelständische Unternehmen, die im Digital- und KI-Zeitalter profitabel wachsen wollen. Dich erwartet ein Umfel...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-remote-interim-cro-chief-restructuring-officer-stuttgart-171488",
+      "title": "Interim CRO / Chief Restructuring Officer (m/w/d)",
+      "company": "enomyc GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Homeoffice",
+      "type": "Remote",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-28T03:31:42.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enomyc-gmbh/remote-interim-cro-chief-restructuring-officer-stuttgart-171488",
+      "tags": [
+        "People Advisory",
+        "Remote"
+      ],
+      "description": "enomyc – Wir gestalten den Mittelstand von morgen.Wenn Unternehmen in herausfordernde Situationen geraten, braucht es Erfahrung, Klarheit und Menschen, die Vera...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-praktikant-produktentwicklung-datenaufbereitung-krefeld-217333",
+      "title": "Praktikant (m/w/d) – Produktentwicklung & Datenaufbereitung",
+      "company": "CERTUSS GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Krefeld, Nordrhein-Westfalen, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-28T03:31:30.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/certuss-gmbh/praktikant-produktentwicklung-datenaufbereitung-krefeld-217333",
+      "tags": [
+        "Automatisierung & Elektrotechnik"
+      ],
+      "description": "CERTUSS beschäftigt über 150 Mitarbeitende in Deutschland, Großbritannien und den USA und ist mit seinen Dampferzeugern in mehr als 90 Branchen weltweit vertret...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-controller-sigmaringen-406831",
+      "title": "Senior Controller  (m/w/d)",
+      "company": "SCHAEFER GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Sigmaringen, Baden-Württemberg, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-28T03:31:29.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/schaefer-gmbh/senior-controller-sigmaringen-406831",
+      "tags": [
+        "Kaufmännische Abteilung"
+      ],
+      "description": "Die SCHAEFER GmbH ist ein weltweit agierendes mittelständisches Unternehmen mit Sitz in Süddeutschland. Seit über 60 Jahren entwickeln, produzieren und vertreib...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-working-student-operations-cologne-244761",
+      "title": "Working Student - Operations (m/f/d)",
+      "company": "Socialsweethearts",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Cologne, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-28T03:20:02.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/socialsweethearts/working-student-operations-cologne-244761",
+      "tags": [
+        "Publishing"
+      ],
+      "description": "We are a leading global digital publisher of individualized content and games. Through quizzes, articles, and Instant Games, we have reached more than 500 milli...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-legal-engineer-product-specialist-munich-84418",
+      "title": "Legal Engineer, Product Specialist",
+      "company": "Harvey",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-28T00:40:12.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-engineer-product-specialist-munich-84418",
+      "tags": [
+        "Go to Market"
+      ],
+      "description": "Why HarveyAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep do...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-it-cloud-manager-krumbach-165364",
+      "title": "IT & Cloud Manager (m/w/d)",
+      "company": "Everfield",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Germany - Krumbach | Hybrid",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-28T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/everfield/it-cloud-manager-krumbach-165364",
+      "tags": [
+        "SoCom"
+      ],
+      "description": "IT &amp; Cloud Manager (m/w/d)Krumbach-Niederraunau, Bayern · Hybrid · Vollzeit, unbefristetÜber EverfieldEverfield übernimmt, entwickelt und skaliert europäisc...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
