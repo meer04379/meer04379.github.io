@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T05:03:34.028Z",
-  "total_count": 29,
+  "updated_at": "2026-12-29T06:11:30.674Z",
+  "total_count": 28,
   "jobs": [
     {
       "id": "govt-ssc-cgl",
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-28T05:03:34.028Z",
+      "published_at": "2026-12-29T06:11:30.674Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-28T05:03:34.028Z",
+      "published_at": "2026-12-29T06:11:30.674Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-28T05:03:34.028Z",
+      "published_at": "2026-12-29T06:11:30.674Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -61,27 +61,6 @@
       "description": "Recruitment of Junior Engineers in Civil, Electrical, Mechanical and IT cadres.",
       "verified": true,
       "source": "Railway Recruitment"
-    },
-    {
-      "id": "remotive-2091138",
-      "title": "Senior React Full-stack Developer",
-      "company": "Lemon.io",
-      "company_logo": "https://remotive.com/job/2091138/logo",
-      "category": "tech",
-      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
-      "type": "Remote",
-      "salary": "Competitive / Best in Industry",
-      "published_at": "2026-12-18T17:17:18",
-      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
-      "tags": [
-        ".Net",
-        "android",
-        "AWS",
-        "C++"
-      ],
-      "description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing thi...",
-      "verified": true,
-      "source": "Remotive Verified"
     },
     {
       "id": "remotive-2091220",
@@ -289,273 +268,274 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "arbeit-senior-radar-navigation-engineer-all-genders-munich-bavaria-416655",
-      "title": "Senior Radar Navigation Engineer (All Genders)",
-      "company": "Skdse",
+      "id": "arbeit-director-tiktok-shop-social-commerce-dach-frankfurt-am-main-98581",
+      "title": "Director - TikTok Shop (Social Commerce) DACH (m/f/d)",
+      "company": "Sharkninjaoperatingllc",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich, Bavaria",
+      "location": "Frankfurt am Main",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-28T03:55:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-radar-navigation-engineer-all-genders-munich-bavaria-416655",
+      "published_at": "2026-12-29T03:55:16.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/sharkninjaoperatingllc/director-tiktok-shop-social-commerce-dach-frankfurt-am-main-98581",
       "tags": [
-        "Engineering"
+        "30000 - DTC Digital Experience"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;About Us&lt;/span&gt;&lt;/strong&gt;&lt;span data-c...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-embedded-systems-test-engineer-all-genders-munich-bavaria-303658",
-      "title": "Senior Embedded Systems Test Engineer (All Genders)",
-      "company": "Skdse",
+      "id": "arbeit-remote-product-engineer-germany-275520",
+      "title": "Product Engineer",
+      "company": "Reversinglabs",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich, Bavaria",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-28T03:55:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-embedded-systems-test-engineer-all-genders-munich-bavaria-303658",
-      "tags": [
-        "OWE-V"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-configuration-manager-all-genders-munich-bavaria-68669",
-      "title": "Senior Configuration Manager (All Genders)",
-      "company": "Skdse",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich, Bavaria",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-28T03:55:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-configuration-manager-all-genders-munich-bavaria-68669",
-      "tags": [
-        "Engineering"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-computer-vision-engineer-all-genders-berlin-munich-bavaria-293921",
-      "title": "Senior Computer Vision Engineer (All Genders)",
-      "company": "Skdse",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin; Munich, Bavaria",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-28T03:55:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-computer-vision-engineer-all-genders-berlin-munich-bavaria-293921",
-      "tags": [
-        "Perception & AI"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-flight-test-engineer-all-genders-munich-bavaria-293228",
-      "title": "Flight Test Engineer (All Genders)",
-      "company": "Skdse",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich, Bavaria",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-28T03:55:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/flight-test-engineer-all-genders-munich-bavaria-293228",
-      "tags": [
-        "Flight Test"
-      ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: helvetica, arial, sans-serif;&quot;&gt;At Stark, we forge...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-sales-development-representative-german-speaking-all-genders-munich-244686",
-      "title": "Sales Development Representative - German Speaking (all genders)",
-      "company": "Kertos",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-28T03:40:21.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/kertos/sales-development-representative-german-speaking-all-genders-munich-244686",
-      "tags": [
-        "Growth"
-      ],
-      "description": "Compliance is what stands between a European company and its next enterprise deal. Kertos clears it. Information security, data protection, and AI management ru...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-performance-marketing-manager-all-genders-munich-486687",
-      "title": "Performance Marketing Manager (all genders)",
-      "company": "Holidu",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-28T03:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/holidu/performance-marketing-manager-all-genders-munich-486687",
-      "tags": [
-        "Marketing"
-      ],
-      "description": "Holidu is one of the world’s fastest-growing holiday rental technology companies. Our mission is to make booking and hosting holiday homes free of doubt and ful...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-finance-accounting-manager-stuttgart-392795",
-      "title": "Finance & Accounting Manager (m/f/d)",
-      "company": "Sereact GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Stuttgart Schockenriedstr. 17",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-28T03:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/finance-accounting-manager-stuttgart-392795",
-      "tags": [
-        "Business Operations"
-      ],
-      "description": "Finance &amp; Accounting Manager (m/f/d)Building a finance function from zero is rare — doing it at a fast-growing robotics AI company is rarer. Sereact is scal...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-praktikant-consulting-headquarter-hamburg-und-stuttgart-498915",
-      "title": "Praktikant Consulting (w/m/d) | Headquarter Hamburg und Stuttgart",
-      "company": "enomyc GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Homeoffice",
+      "location": "Germany",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-28T03:31:42.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/enomyc-gmbh/remote-praktikant-consulting-headquarter-hamburg-und-stuttgart-498915",
+      "published_at": "2026-12-29T03:20:14.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/reversinglabs/remote-product-engineer-germany-275520",
       "tags": [
+        "Research",
+        "Computer Software",
         "Remote"
       ],
-      "description": "Wir sind die europaweit agierende Beratung für mittelständische Unternehmen, die im Digital- und KI-Zeitalter profitabel wachsen wollen. Dich erwartet ein Umfel...",
+      "description": "At ReversingLabs, we provide the world’s largest threat intelligence repository to protect software development and power advanced security solutions, keeping l...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-interim-cro-chief-restructuring-officer-stuttgart-171488",
-      "title": "Interim CRO / Chief Restructuring Officer (m/w/d)",
-      "company": "enomyc GmbH",
+      "id": "arbeit-it-support-engineer-end-user-computing-support-ratingen-87979",
+      "title": "IT Support Engineer - End User Computing Support",
+      "company": "Future Cloud Technologies",
       "company_logo": "",
       "category": "tech",
-      "location": "Homeoffice",
-      "type": "Remote",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-28T03:31:42.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/enomyc-gmbh/remote-interim-cro-chief-restructuring-officer-stuttgart-171488",
-      "tags": [
-        "People Advisory",
-        "Remote"
-      ],
-      "description": "enomyc – Wir gestalten den Mittelstand von morgen.Wenn Unternehmen in herausfordernde Situationen geraten, braucht es Erfahrung, Klarheit und Menschen, die Vera...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-praktikant-produktentwicklung-datenaufbereitung-krefeld-217333",
-      "title": "Praktikant (m/w/d) – Produktentwicklung & Datenaufbereitung",
-      "company": "CERTUSS GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Krefeld, Nordrhein-Westfalen, Deutschland",
+      "location": "Ratingen",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-28T03:31:30.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/certuss-gmbh/praktikant-produktentwicklung-datenaufbereitung-krefeld-217333",
+      "published_at": "2026-12-29T01:30:33.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/future-cloud-technologies/it-support-engineer-end-user-computing-support-ratingen-87979",
       "tags": [
-        "Automatisierung & Elektrotechnik"
+        "Helpdesk"
       ],
-      "description": "CERTUSS beschäftigt über 150 Mitarbeitende in Deutschland, Großbritannien und den USA und ist mit seinen Dampferzeugern in mehr als 90 Branchen weltweit vertret...",
+      "description": "IT Support Engineer - End User Computing SupportFuture Cloud Technologies delivers specialized IT services and consulting from its Ratingen office, providing de...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-controller-sigmaringen-406831",
-      "title": "Senior Controller  (m/w/d)",
-      "company": "SCHAEFER GmbH",
+      "id": "arbeit-manager-of-data-science-analytics-money-movement-and-revenue-streams-berlin-203150",
+      "title": "Manager of Data Science & Analytics, Money Movement and Revenue Streams",
+      "company": "Vinteden",
       "company_logo": "",
       "category": "tech",
-      "location": "Sigmaringen, Baden-Württemberg, Deutschland",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-28T03:31:29.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/schaefer-gmbh/senior-controller-sigmaringen-406831",
+      "published_at": "2026-12-29T00:55:17.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/vinteden/manager-of-data-science-analytics-money-movement-and-revenue-streams-berlin-203150",
       "tags": [
-        "Kaufmännische Abteilung"
+        "Data Science & Analytics"
       ],
-      "description": "Die SCHAEFER GmbH ist ein weltweit agierendes mittelständisches Unternehmen mit Sitz in Süddeutschland. Seit über 60 Jahren entwickeln, produzieren und vertreib...",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;Brief info about Vinted&amp;nbsp;&lt;/strong&gt;&lt;/h2&gt;\n&lt;p data-renderer-start-pos=&qu...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-working-student-operations-cologne-244761",
-      "title": "Working Student - Operations (m/f/d)",
-      "company": "Socialsweethearts",
+      "id": "arbeit-projektleiterin-dc-berlin-164380",
+      "title": "Projektleiter:in DC (w/m/d)",
+      "company": "Enpal",
       "company_logo": "",
       "category": "tech",
-      "location": "Cologne, Germany",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-28T03:20:02.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/socialsweethearts/working-student-operations-cologne-244761",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/projektleiterin-dc-berlin-164380",
       "tags": [
-        "Publishing"
+        "Installation PV"
       ],
-      "description": "We are a leading global digital publisher of individualized content and games. Through quizzes, articles, and Instant Games, we have reached more than 500 milli...",
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-legal-engineer-product-specialist-munich-84418",
-      "title": "Legal Engineer, Product Specialist",
-      "company": "Harvey",
+      "id": "arbeit-zimmermannin-berlin-184701",
+      "title": "Zimmermann:in (w/m/d)",
+      "company": "Enpal",
       "company_logo": "",
       "category": "tech",
-      "location": "Munich",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-28T00:40:12.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-engineer-product-specialist-munich-84418",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/zimmermannin-berlin-184701",
       "tags": [
-        "Go to Market"
+        "Installation PV"
       ],
-      "description": "Why HarveyAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep do...",
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-it-cloud-manager-krumbach-165364",
-      "title": "IT & Cloud Manager (m/w/d)",
-      "company": "Everfield",
+      "id": "arbeit-gerustbaumeisterin-berlin-258063",
+      "title": "Gerüstbaumeister:in (w/m/d)",
+      "company": "Enpal",
       "company_logo": "",
       "category": "tech",
-      "location": "Germany - Krumbach | Hybrid",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-28T00:40:11.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/everfield/it-cloud-manager-krumbach-165364",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/gerustbaumeisterin-berlin-258063",
       "tags": [
-        "SoCom"
+        "Installation PV"
       ],
-      "description": "IT &amp; Cloud Manager (m/w/d)Krumbach-Niederraunau, Bayern · Hybrid · Vollzeit, unbefristetÜber EverfieldEverfield übernimmt, entwickelt und skaliert europäisc...",
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-dachdeckerin-berlin-11652",
+      "title": "Dachdecker:in (w/m/d)",
+      "company": "Enpal",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/dachdeckerin-berlin-11652",
+      "tags": [
+        "Installation PV"
+      ],
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-zimmermannmeisterin-berlin-235660",
+      "title": "Zimmermannmeister:in (w/m/d)",
+      "company": "Enpal",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/zimmermannmeisterin-berlin-235660",
+      "tags": [
+        "Installation PV"
+      ],
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-gerustbauerin-berlin-367198",
+      "title": "Gerüstbauer:in (w/m/d)",
+      "company": "Enpal",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/gerustbauerin-berlin-367198",
+      "tags": [
+        "Installation PV"
+      ],
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-dachdeckermeisterin-berlin-335281",
+      "title": "Dachdeckermeister:in (w/m/d)",
+      "company": "Enpal",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/dachdeckermeisterin-berlin-335281",
+      "tags": [
+        "Installation PV"
+      ],
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-analyst-cgo-office-berlin-257574",
+      "title": "Analyst CGO Office  (w/m/d)",
+      "company": "Enpal",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/analyst-cgo-office-berlin-257574",
+      "tags": [
+        "Headquarter Growth"
+      ],
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-intern-strategic-projects-business-operations-berlin-250937",
+      "title": "Intern Strategic Projects & Business Operations (w/m/d)",
+      "company": "Enpal",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-strategic-projects-business-operations-berlin-250937",
+      "tags": [
+        "Installation PV"
+      ],
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-praktikantin-fur-strategische-projekte-business-analytics-berlin-237760",
+      "title": "Praktikant:in für Strategische Projekte & Business Analytics (w/m/d)",
+      "company": "Enpal",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/praktikantin-fur-strategische-projekte-business-analytics-berlin-237760",
+      "tags": [
+        "Installation PV"
+      ],
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-intern-automation-ai-data-analytics-berlin-400764",
+      "title": "Intern – Automation, AI & Data Analytics (w/m/d)",
+      "company": "Enpal",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2026-12-29T00:40:11.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-automation-ai-data-analytics-berlin-400764",
+      "tags": [
+        "Installation PV"
+      ],
+      "description": "Unser Ziel ist eine Solaranlage auf jedem Dach, ein Speicher in jedem Haus und ein E-Auto in jeder Garage. Enpal macht das möglich mit einer integrierten Gesamt...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
