@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T05:19:44.344Z",
-  "total_count": 28,
+  "updated_at": "2027-01-01T05:42:10.494Z",
+  "total_count": 27,
   "jobs": [
     {
       "id": "govt-ssc-cgl",
@@ -11,7 +11,7 @@
       "location": "Pan India / Central Govt Departments",
       "type": "Full Time (Govt)",
       "salary": "Pay Level 7 (₹44,900 - ₹1,42,400)",
-      "published_at": "2026-12-31T05:19:44.344Z",
+      "published_at": "2027-01-01T05:42:10.494Z",
       "url": "https://ssc.gov.in/",
       "tags": [
         "SSC CGL",
@@ -31,7 +31,7 @@
       "location": "All India Bank Branches",
       "type": "Full Time (Banking)",
       "salary": "Basic Pay ₹41,960 + DA, HRA, Perks",
-      "published_at": "2026-12-31T05:19:44.344Z",
+      "published_at": "2027-01-01T05:42:10.494Z",
       "url": "https://sbi.co.in/web/careers",
       "tags": [
         "Bank PO",
@@ -51,7 +51,7 @@
       "location": "Pan India Railway Zones",
       "type": "Govt Technical",
       "salary": "Level 6 CPC Matrix",
-      "published_at": "2026-12-31T05:19:44.344Z",
+      "published_at": "2027-01-01T05:42:10.494Z",
       "url": "https://indianrailways.gov.in/",
       "tags": [
         "RRB JE",
@@ -247,294 +247,273 @@
       "source": "Remotive Verified"
     },
     {
-      "id": "remotive-2091165",
-      "title": "Full-Stack Developer",
-      "company": "Fluence International, Inc.",
-      "company_logo": "https://remotive.com/job/2091165/logo",
-      "category": "tech",
-      "location": "Worldwide",
-      "type": "Remote",
-      "salary": "$3.5k–$5k/month",
-      "published_at": "2026-11-29T18:56:57",
-      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-      "tags": [
-        "admin",
-        "api",
-        "AWS",
-        "backend"
-      ],
-      "description": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organiza...",
-      "verified": true,
-      "source": "Remotive Verified"
-    },
-    {
-      "id": "arbeit-senior-manager-paid-social-489777",
-      "title": "Senior Manager, Paid Social",
-      "company": "Quince",
+      "id": "arbeit-software-entwickler-c-aalen-376581",
+      "title": "Software-Entwickler (m/w/d) C++",
+      "company": "encontec GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "Europe/Global",
+      "location": "Aalen, Baden-Württemberg, Deutschland",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T03:55:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/quince/senior-manager-paid-social-489777",
+      "published_at": "2027-01-01T03:52:28.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/encontec-gmbh/software-entwickler-c-aalen-376581",
       "tags": [
-        "International"
+        "AÜ-Hensoldt"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;&lt;strong&gt;ABOUT QUINCE&lt;/strong&gt;&lt;/span...",
+      "description": "Software-Entwickler (m/w/d) C++Willkommen in der faszinierenden Welt der Optronics!Komm in unser Team und profitiere von unseren zahlreichen Benefits!Dein zukün...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-crm-lifecycle-journeys-manager-498700",
-      "title": "Senior CRM Lifecycle + Journeys Manager",
-      "company": "Quince",
+      "id": "arbeit-installationskoordinator-dusseldorf-422950",
+      "title": "Installationskoordinator",
+      "company": "DeWarmte",
       "company_logo": "",
       "category": "tech",
-      "location": "Europe/Global",
+      "location": "Düsseldorf",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T03:55:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/quince/senior-crm-lifecycle-journeys-manager-498700",
+      "published_at": "2027-01-01T03:40:14.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/dewarmte/installationskoordinator-dusseldorf-422950",
       "tags": [
-        "International"
+        "Installations"
       ],
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;&lt;strong&gt;ABOUT QUINCE&lt;/strong&gt;&lt;/span...",
+      "description": "Unsere MissionWir bei DeWarmte sind davon überzeugt, dass die Energiewende nur dann funktioniert, wenn sie für alle zugänglich und attraktiv ist. Dieser Kernged...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-software-engineer-freiburg-im-breisgau-baden-wurttemberg-377238",
-      "title": "Senior Software Engineer m/w/d",
-      "company": "proalphagroup",
+      "id": "arbeit-communications-lead-berlin-289254",
+      "title": "Communications Lead",
+      "company": "Peec AI",
       "company_logo": "",
       "category": "tech",
-      "location": "Freiburg im Breisgau, Baden-Württemberg",
+      "location": "Berlin",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T03:55:16.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/proalphagroup/senior-software-engineer-freiburg-im-breisgau-baden-wurttemberg-377238",
+      "published_at": "2027-01-01T03:40:14.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/communications-lead-berlin-289254",
       "tags": [
-        "B&W - R&D"
+        "Growth"
       ],
-      "description": "&lt;p&gt;&lt;img style=&quot;max-width: 100%;&quot; src=&quot;https://5039277.fs1.hubspotusercontent-na1.net/hubfs/5039277/PA-Group/logos/group/100h/png/BW-Logo...",
+      "description": "About Peec AIAI search is changing how brands are discovered and chosen. People now ask ChatGPT, Gemini, Claude and Google’s AI answers what they used to search...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-remote-regional-sales-director-public-sector-488732",
-      "title": "Regional Sales Director - Public Sector",
-      "company": "Illumio",
+      "id": "arbeit-customer-support-manager-berlin-137056",
+      "title": "Customer Support Manager",
+      "company": "Peec AI",
       "company_logo": "",
-      "category": "marketing",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2027-01-01T03:40:14.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/customer-support-manager-berlin-137056",
+      "tags": [
+        "Customer Experience"
+      ],
+      "description": "About Peec AIAI search is changing how brands are discovered and chosen. People now ask ChatGPT, Gemini, Claude and Google’s AI answers what they used to search...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-forward-deployed-engineer-all-genders-munich-119270",
+      "title": "Forward Deployed Engineer (all genders)",
+      "company": "Lio",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich Office",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2027-01-01T03:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/forward-deployed-engineer-all-genders-munich-119270",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "Forward Deployed Engineer (all genders)Procurement touches every company, every product, every euro spent, and it’s still one of the most traditional spaces out...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-gtm-dach-berlin-223850",
+      "title": "GTM (DACH)",
+      "company": "Heidi",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Berlin",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2027-01-01T03:40:13.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/heidi/gtm-dach-berlin-223850",
+      "tags": [
+        "GTM"
+      ],
+      "description": "We’re Heidi.We're building the future of healthcare by giving every clinician the earth's finest AI Care Partner. Our platform has absorbed the administrative c...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-embedded-software-engineer-munich-germany-359430",
+      "title": "Senior Embedded Software Engineer",
+      "company": "CesiumAstro",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2027-01-01T03:08:01.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-embedded-software-engineer-munich-germany-359430",
+      "tags": [
+        "Engineering"
+      ],
+      "description": "At&nbsp;CesiumAstro, we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-director-of-human-resources-munich-germany-453147",
+      "title": "Director of Human Resources",
+      "company": "CesiumAstro",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Munich, Germany",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2027-01-01T03:08:01.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/director-of-human-resources-munich-germany-453147",
+      "tags": [
+        "Human Resources"
+      ],
+      "description": "At&nbsp;CesiumAstro, we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne ...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-ausbildung-zur-medizinischen-fachangestellten-bottrop-eigen-270881",
+      "title": "Ausbildung zur Medizinischen Fachangestellten (m/w/d)",
+      "company": "PraxisEins",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Bottrop-Eigen",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2027-01-01T00:40:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/praxiseins/ausbildung-zur-medizinischen-fachangestellten-bottrop-eigen-270881",
+      "tags": [
+        "MFA"
+      ],
+      "description": "DEIN START BEI PRAXISEINS. Lust auf einen Beruf, bei dem Du Menschen helfen kannst und gleichzeitig medizinisch gefordert bist? Dann starte Deine Zukunft in uns...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-founding-account-executive-dach-germany-376043",
+      "title": "Founding Account Executive (DACH)",
+      "company": "Condukt",
+      "company_logo": "",
+      "category": "tech",
       "location": "Germany",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T03:40:20.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/illumio/remote-regional-sales-director-public-sector-488732",
+      "published_at": "2027-01-01T00:40:10.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-376043",
       "tags": [
-        "Sales"
+        "GTM"
       ],
-      "description": "Onwards Together!Illumio is the leader in ransomware and breach containment, redefining how organizations contain cyberattacks and enable operational resilience...",
+      "description": "About UsCondukt is the next-generation compliance platform for financial services, offering an agentic solution powered by real-time data for business identity....",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-enterprise-account-executive-germany-209587",
-      "title": "(Senior) Enterprise Account Executive (f/d/m)",
-      "company": "Ceezer",
+      "id": "arbeit-senior-java-fullstack-developer-hamburg-484621",
+      "title": "Senior Java Fullstack Developer (m/w/d)",
+      "company": "virtual7 GmbH",
       "company_logo": "",
-      "category": "tech",
-      "location": "Germany",
+      "category": "finance",
+      "location": "Hamburg, Hamburg, Deutschland",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T03:40:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/ceezer/senior-enterprise-account-executive-germany-209587",
+      "published_at": "2027-01-01T00:31:54.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-484621",
       "tags": [
-        "Revenue"
+        "Customer Cluster Finance"
       ],
-      "description": "A definitive shift is currently happening. Global enterprises are moving beyond sustainability reporting, actively investing in it as a core financial and strat...",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir könn...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-founders-associate-intern-germany-munich-302807",
-      "title": "Founders Associate Intern - Germany",
-      "company": "Dryft",
+      "id": "arbeit-senior-java-fullstack-developer-hamburg-490584",
+      "title": "(Senior) Java Fullstack Developer (m/w/d)",
+      "company": "virtual7 GmbH",
       "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
+      "category": "finance",
+      "location": "Hamburg, Hamburg, Deutschland",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T03:40:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/dryft/founders-associate-intern-germany-munich-302807",
+      "published_at": "2027-01-01T00:31:54.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-java-fullstack-developer-hamburg-490584",
       "tags": [
-        "Business"
+        "Customer Cluster Finance"
       ],
-      "description": "DRYFTIdeas only change the world when you build them at scale. That’s what Dryft is here for.Dryft builds models that automate complex human decisions in manufa...",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir könn...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-talent-growth-intern-germany-munich-178875",
-      "title": "Talent & Growth Intern - Germany",
-      "company": "Dryft",
+      "id": "arbeit-senior-oracle-data-warehouse-bi-developer-karlsruhe-17738",
+      "title": "(Senior) Oracle Data Warehouse / BI-Developer (m/w/d)",
+      "company": "virtual7 GmbH",
       "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
+      "category": "finance",
+      "location": "Karlsruhe, Baden-Württemberg, Deutschland",
       "type": "Full Time",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T03:40:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/dryft/talent-growth-intern-germany-munich-178875",
+      "published_at": "2027-01-01T00:31:54.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-oracle-data-warehouse-bi-developer-karlsruhe-17738",
       "tags": [
-        "Business"
+        "Customer Cluster Finance"
       ],
-      "description": "DRYFTIdeas only change the world when you build them at scale. That’s what Dryft is here for.Dryft builds models that automate complex human decisions in manufa...",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir könn...",
       "verified": true,
       "source": "Arbeitnow Verified"
     },
     {
-      "id": "arbeit-senior-accountant-ai-native-steuerkanzlei-munich-70374",
-      "title": "Senior Accountant (w/m/d) - AI-native Steuerkanzlei",
-      "company": "Skalar",
+      "id": "arbeit-remote-data-analytics-engineer-bonn-237718",
+      "title": "Data Analytics Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
       "company_logo": "",
       "category": "tech",
-      "location": "München",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T03:40:19.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/skalar/senior-accountant-ai-native-steuerkanzlei-munich-70374",
-      "tags": [
-        "Tax Operations"
-      ],
-      "description": "DEINE ROLLEAls Senior Accountant bei Skalar verantwortest du die Buchhaltung und Abschlüsse unserer Mandanten: schnell wachsende und mittelständische Unternehme...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-senior-implementation-consultant-berlin-223444",
-      "title": "(Senior) Implementation Consultant (m/w/d)",
-      "company": "Cosuno",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Berlin (Hybrid)",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T03:40:18.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-implementation-consultant-berlin-223444",
-      "tags": [
-        "Customer Success I General Contractor"
-      ],
-      "description": "Die Baubranche ist eine 14-Billionen-Euro-Industrie, die noch immer auf E-Mails, Excel-Tabellen und eingescannten PDFs läuft. Cosuno ersetzt das durch KI. Gener...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-founding-robotics-engineer-navigation-autonomy-munich-205767",
-      "title": "Founding Robotics Engineer Navigation & Autonomy",
-      "company": "Matchmatch",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T03:40:17.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/matchmatch/founding-robotics-engineer-navigation-autonomy-munich-205767",
-      "tags": [
-        "Software Development"
-      ],
-      "description": "ABOUT NAXONNaxon Robotics deploys swarms of mobile robots, quadrupeds, wheeled robots and drones, for security and industrial inspection. The fleet patrols peri...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-principal-consultant-sap-ibp-heidelberg-germany-90483",
-      "title": "Principal Consultant (f/m/d) SAP IBP",
-      "company": "Westernacher",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Heidelberg, Germany",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T03:07:24.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/westernacher/principal-consultant-sap-ibp-heidelberg-germany-90483",
-      "tags": [
-        "Europe"
-      ],
-      "description": "\nWe are looking for a Principal SAP IBP Consultant (f/m/d) to join our Supply Chain Planning team in Germany. In this senior consulting role, you will lead comp...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-director-of-customer-success-dach-munich-54274",
-      "title": "Director of Customer Success (DACH)",
-      "company": "Creatio",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Munich",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T03:07:21.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/creatio/director-of-customer-success-dach-munich-54274",
-      "tags": [
-        "Customer Success: DACH",
-        "France & South"
-      ],
-      "description": "Creatio is an AI CRM and workflow platform where people and AI agents work together — with no limits on users, agents, or scale. We help midsize and large organ...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-youtube-praktikant-cologne-350649",
-      "title": "YouTube Praktikant (m/w/d)",
-      "company": "Mehlix GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Cologne",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T01:00:35.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/mehlix-gmbh/youtube-praktikant-cologne-350649",
-      "tags": [
-        "Social Media Manager"
-      ],
-      "description": "Mehlix GmbH, Köln1.000 €/MonatPraktikum, befristetÜber die Mehlix GmbHBei der Mehlix GmbH in Köln gestalten wir die Zukunft des Social Media Marketings und such...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-youtube-projektmanager-cologne-465364",
-      "title": "YouTube Projektmanager",
-      "company": "Mehlix GmbH",
-      "company_logo": "",
-      "category": "tech",
-      "location": "Cologne",
-      "type": "Full Time",
-      "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T01:00:35.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/mehlix-gmbh/youtube-projektmanager-cologne-465364",
-      "tags": [
-        "Social Media Manager"
-      ],
-      "description": "Über die Mehlix GmbHBei der Mehlix GmbH in Köln gestalten wir die Zukunft des Social Media Marketings und suchen drei engagierte YouTube Projektmanager für eine...",
-      "verified": true,
-      "source": "Arbeitnow Verified"
-    },
-    {
-      "id": "arbeit-remote-field-marketing-manager-495319",
-      "title": "Field Marketing Manager",
-      "company": "Artemis",
-      "company_logo": "",
-      "category": "marketing",
-      "location": "Remote",
+      "location": "Homeoffice",
       "type": "Remote",
       "salary": "As per Industry Standards",
-      "published_at": "2026-12-31T00:40:14.000Z",
-      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-field-marketing-manager-495319",
+      "published_at": "2027-01-01T00:31:54.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
       "tags": [
-        "Marketing"
+        "Customer Cluster Defense & Public Security",
+        "Remote"
       ],
-      "description": "Artemis is building the future of AI-driven cybersecurity, helping companies defend themselves in an era where AI is fighting AI on the cyber battlefield.Our pl...",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen scha...",
+      "verified": true,
+      "source": "Arbeitnow Verified"
+    },
+    {
+      "id": "arbeit-senior-devsecops-engineer-nurnberg-mittelfranken-470639",
+      "title": "Senior DevSecOps Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "company_logo": "",
+      "category": "tech",
+      "location": "Nürnberg, Mittelfranken, Bayern, Deutschland",
+      "type": "Full Time",
+      "salary": "As per Industry Standards",
+      "published_at": "2027-01-01T00:31:54.000Z",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-devsecops-engineer-nurnberg-mittelfranken-470639",
+      "tags": [
+        "Customer Cluster Defense & Public Security"
+      ],
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir könn...",
       "verified": true,
       "source": "Arbeitnow Verified"
     }
